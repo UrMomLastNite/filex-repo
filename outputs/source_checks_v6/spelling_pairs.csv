@@ -1,0 +1,71 @@
+pair,era_no,era,older,modern,older_share
+caniyang,1,The Philippines in the 19th Century,0,0,
+caniyang,2,Era of Reform and Revolution,969,666,0.593
+caniyang,3,American Colonial Era,56,1182,0.045
+caniyang,4,Commonwealth,0,1214,0.0
+caniyang,5,Japanese Occupation,0,971,0.0
+caniyang,6,Postwar & National Language Development Era,0,801,0.0
+caniyang,7,Martial Law Years & Bilingual Policy Era,1,915,0.001
+caniyang,8,Democratic Restoration & Constitutional Filipino Era,0,734,0.0
+caniyang,9,Rise of Digital Communication Era,0,496,0.0
+caniyang,10,Digital-Dominant Contemporary Era,0,441,0.0
+cung,1,The Philippines in the 19th Century,0,0,
+cung,2,Era of Reform and Revolution,696,310,0.692
+cung,3,American Colonial Era,186,901,0.171
+cung,4,Commonwealth,0,867,0.0
+cung,5,Japanese Occupation,0,724,0.0
+cung,6,Postwar & National Language Development Era,0,1020,0.0
+cung,7,Martial Law Years & Bilingual Policy Era,0,699,0.0
+cung,8,Democratic Restoration & Constitutional Filipino Era,0,1243,0.0
+cung,9,Rise of Digital Communication Era,0,640,0.0
+cung,10,Digital-Dominant Contemporary Era,0,639,0.0
+aco,1,The Philippines in the 19th Century,0,0,
+aco,2,Era of Reform and Revolution,238,9,0.964
+aco,3,American Colonial Era,51,718,0.066
+aco,4,Commonwealth,0,837,0.0
+aco,5,Japanese Occupation,0,1017,0.0
+aco,6,Postwar & National Language Development Era,1,733,0.001
+aco,7,Martial Law Years & Bilingual Policy Era,0,555,0.0
+aco,8,Democratic Restoration & Constitutional Filipino Era,0,1423,0.0
+aco,9,Rise of Digital Communication Era,0,484,0.0
+aco,10,Digital-Dominant Contemporary Era,0,834,0.0
+ualang,1,The Philippines in the 19th Century,0,0,
+ualang,2,Era of Reform and Revolution,328,314,0.511
+ualang,3,American Colonial Era,38,484,0.073
+ualang,4,Commonwealth,0,345,0.0
+ualang,5,Japanese Occupation,0,251,0.0
+ualang,6,Postwar & National Language Development Era,0,414,0.0
+ualang,7,Martial Law Years & Bilingual Policy Era,0,405,0.0
+ualang,8,Democratic Restoration & Constitutional Filipino Era,0,401,0.0
+ualang,9,Rise of Digital Communication Era,0,329,0.0
+ualang,10,Digital-Dominant Contemporary Era,0,250,0.0
+arao,1,The Philippines in the 19th Century,0,0,
+arao,2,Era of Reform and Revolution,241,93,0.722
+arao,3,American Colonial Era,19,211,0.083
+arao,4,Commonwealth,0,228,0.0
+arao,5,Japanese Occupation,0,182,0.0
+arao,6,Postwar & National Language Development Era,0,233,0.0
+arao,7,Martial Law Years & Bilingual Policy Era,0,178,0.0
+arao,8,Democratic Restoration & Constitutional Filipino Era,0,248,0.0
+arao,9,Rise of Digital Communication Era,0,127,0.0
+arao,10,Digital-Dominant Contemporary Era,0,125,0.0
+tauo,1,The Philippines in the 19th Century,0,0,
+tauo,2,Era of Reform and Revolution,153,65,0.702
+tauo,3,American Colonial Era,31,114,0.214
+tauo,4,Commonwealth,0,174,0.0
+tauo,5,Japanese Occupation,0,180,0.0
+tauo,6,Postwar & National Language Development Era,0,124,0.0
+tauo,7,Martial Law Years & Bilingual Policy Era,0,115,0.0
+tauo,8,Democratic Restoration & Constitutional Filipino Era,0,191,0.0
+tauo,9,Rise of Digital Communication Era,0,238,0.0
+tauo,10,Digital-Dominant Contemporary Era,0,568,0.0
+dios,1,The Philippines in the 19th Century,0,0,
+dios,2,Era of Reform and Revolution,228,0,1.0
+dios,3,American Colonial Era,133,24,0.847
+dios,4,Commonwealth,250,49,0.836
+dios,5,Japanese Occupation,104,14,0.881
+dios,6,Postwar & National Language Development Era,7,165,0.041
+dios,7,Martial Law Years & Bilingual Policy Era,7,55,0.113
+dios,8,Democratic Restoration & Constitutional Filipino Era,0,41,0.0
+dios,9,Rise of Digital Communication Era,2,96,0.02
+dios,10,Digital-Dominant Contemporary Era,8,665,0.012

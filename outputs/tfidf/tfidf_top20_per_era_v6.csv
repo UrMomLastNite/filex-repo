@@ -1,0 +1,181 @@
+era,term,tfidf
+Era of Reform and Revolution,manga,0.44493610581046694
+Era of Reform and Revolution,caniyang,0.43713056479077067
+Era of Reform and Revolution,cung,0.29521912964277386
+Era of Reform and Revolution,kaniyang,0.17226138492130477
+Era of Reform and Revolution,ualang,0.17017904134064993
+Era of Reform and Revolution,caya,0.14164292160365072
+Era of Reform and Revolution,datapoua,0.13645453619692358
+Era of Reform and Revolution,pagca,0.1291907966275056
+Era of Reform and Revolution,arao,0.1250400883021239
+Era of Reform and Revolution,lahat,0.11558660023857009
+Era of Reform and Revolution,niyang,0.11464495787410109
+Era of Reform and Revolution,aco,0.10736540187843491
+Era of Reform and Revolution,bagay,0.10216819654488679
+Era of Reform and Revolution,aquing,0.09909816126848824
+Era of Reform and Revolution,siyang,0.09745998472254179
+Era of Reform and Revolution,totoong,0.08804356107785176
+Era of Reform and Revolution,ama,0.08757273989561726
+Era of Reform and Revolution,caniya,0.08612719775167041
+Era of Reform and Revolution,cundi,0.08353300504830684
+Era of Reform and Revolution,maga,0.08074960897579768
+American Colonial Era,kung,0.3468309702391957
+American Colonial Era,kanyang,0.3106466070843851
+American Colonial Era,ako,0.27638694409738346
+American Colonial Era,ninay,0.20089542351797124
+American Colonial Era,walang,0.18631097624391868
+American Colonial Era,kong,0.1770724154384351
+American Colonial Era,lahat,0.1616748140959625
+American Colonial Era,kaniyang,0.15956156774821098
+American Colonial Era,niyang,0.15859529382746795
+American Colonial Era,loob,0.13896335211581537
+American Colonial Era,nguni,0.13318072188050678
+American Colonial Era,siyang,0.12626033100827547
+American Colonial Era,wala,0.11740671023635371
+American Colonial Era,kanilang,0.10778320939730832
+American Colonial Era,cun,0.10350447856251961
+American Colonial Era,puso,0.10123922882675745
+American Colonial Era,gayon,0.09931452865894838
+American Colonial Era,lalong,0.09508018828976841
+American Colonial Era,ibig,0.09315548812195934
+American Colonial Era,bahay,0.089691027819903
+Commonwealth,kanyang,0.4390197419951287
+Commonwealth,kung,0.3212068492065625
+Commonwealth,ako,0.31009242535858456
+Commonwealth,lahat,0.15745433784635418
+Commonwealth,siyang,0.13374356697066792
+Commonwealth,padre,0.12781587425174634
+Commonwealth,walang,0.12781587425174634
+Commonwealth,wika,0.12744539345681374
+Commonwealth,loob,0.12299962391762256
+Commonwealth,wala,0.11225568086457721
+Commonwealth,nguni,0.1113880371676209
+Commonwealth,saka,0.10855087291525123
+Commonwealth,dios,0.10237871063200449
+Commonwealth,anak,0.10225269940139707
+Commonwealth,kong,0.10040029542673408
+Commonwealth,huwag,0.09743644906727329
+Commonwealth,kapatid,0.0944726027078125
+Commonwealth,tila,0.0944726027078125
+Commonwealth,yaon,0.08669250601422795
+Commonwealth,kanya,0.08632202521929536
+Japanese Occupation,ako,0.4258208934368368
+Japanese Occupation,kanyang,0.4057231521536823
+Japanese Occupation,kung,0.30314093102091433
+Japanese Occupation,lakay,0.21316908697917164
+Japanese Occupation,kong,0.18716021569937666
+Japanese Occupation,siyang,0.13021661539710547
+Japanese Occupation,apo,0.12435477418951872
+Japanese Occupation,nguni,0.1087621598344113
+Japanese Occupation,akong,0.10593184467996039
+Japanese Occupation,walang,0.10509443879316228
+Japanese Occupation,lahat,0.10132611230257081
+Japanese Occupation,kanilang,0.09923259758557555
+Japanese Occupation,wala,0.09378945932138787
+Japanese Occupation,ngunit,0.09295205343458976
+Japanese Occupation,niyang,0.0925333504911907
+Japanese Occupation,saka,0.09085853871759449
+Japanese Occupation,kanyaw,0.09068408476791877
+Japanese Occupation,akoy,0.08834632105720017
+Japanese Occupation,bundok,0.08654691016610602
+Japanese Occupation,man-sip-ok,0.08412860876059933
+Postwar & National Language Development Era,kung,0.426322311982654
+Postwar & National Language Development Era,ako,0.30636691635616214
+Postwar & National Language Development Era,kanyang,0.2545394980367022
+Postwar & National Language Development Era,siyang,0.17303670309884192
+Postwar & National Language Development Era,walang,0.17303670309884192
+Postwar & National Language Development Era,nguni,0.16909194639520336
+Postwar & National Language Development Era,lahat,0.16509540513053758
+Postwar & National Language Development Era,kong,0.14503317868429505
+Postwar & National Language Development Era,mong,0.11034224545433398
+Postwar & National Language Development Era,wala,0.10825243019951705
+Postwar & National Language Development Era,niyang,0.10323687358795641
+Postwar & National Language Development Era,anak,0.09989316918024932
+Postwar & National Language Development Era,araw,0.097385390874469
+Postwar & National Language Development Era,kaniyang,0.08870397187945095
+Postwar & National Language Development Era,ama,0.08484649934556741
+Postwar & National Language Development Era,buhay,0.08317464714171387
+Postwar & National Language Development Era,pang,0.08275668409075049
+Postwar & National Language Development Era,kanilang,0.08192075798882371
+Postwar & National Language Development Era,ibig,0.08108483188689694
+Postwar & National Language Development Era,sapagka,0.08077415205480958
+Martial Law Years & Bilingual Policy Era,kanyang,0.4026406780039663
+Martial Law Years & Bilingual Policy Era,kung,0.30792760823279264
+Martial Law Years & Bilingual Policy Era,ako,0.24449187778140186
+Martial Law Years & Bilingual Policy Era,walang,0.1784129918945365
+Martial Law Years & Bilingual Policy Era,ngunit,0.1722456292117624
+Martial Law Years & Bilingual Policy Era,niyang,0.12290672774956958
+Martial Law Years & Bilingual Policy Era,kong,0.12026357231409497
+Martial Law Years & Bilingual Policy Era,siyang,0.11233410600767113
+Martial Law Years & Bilingual Policy Era,wala,0.10528569151307215
+Martial Law Years & Bilingual Policy Era,ilang,0.09779675111256075
+Martial Law Years & Bilingual Policy Era,kanilang,0.09779675111256075
+Martial Law Years & Bilingual Policy Era,parang,0.09515359567708613
+Martial Law Years & Bilingual Policy Era,mong,0.0850214998411001
+Martial Law Years & Bilingual Policy Era,lahat,0.08458097393518767
+Martial Law Years & Bilingual Policy Era,kanya,0.08193781849971306
+Martial Law Years & Bilingual Policy Era,habang,0.07929466306423845
+Martial Law Years & Bilingual Policy Era,araw,0.07841361125241357
+Martial Law Years & Bilingual Policy Era,buhay,0.07709203353467627
+Martial Law Years & Bilingual Policy Era,pang,0.07444887809920164
+Martial Law Years & Bilingual Policy Era,nasa,0.07400835219328922
+Democratic Restoration & Constitutional Filipino Era,ako,0.47457568184953736
+Democratic Restoration & Constitutional Filipino Era,kung,0.4145450263801651
+Democratic Restoration & Constitutional Filipino Era,kanyang,0.2447916728584402
+Democratic Restoration & Constitutional Filipino Era,wala,0.15207766052240973
+Democratic Restoration & Constitutional Filipino Era,kong,0.14974313503193412
+Democratic Restoration & Constitutional Filipino Era,walang,0.13373496024010154
+Democratic Restoration & Constitutional Filipino Era,kahit,0.13106693110812942
+Democratic Restoration & Constitutional Filipino Era,akong,0.1250638655611922
+Democratic Restoration & Constitutional Filipino Era,yong,0.12319269418775214
+Democratic Restoration & Constitutional Filipino Era,tano,0.10728744255819606
+Democratic Restoration & Constitutional Filipino Era,niyang,0.10038459609045028
+Democratic Restoration & Constitutional Filipino Era,parang,0.09905058152446422
+Democratic Restoration & Constitutional Filipino Era,nito,0.09538204146800258
+Democratic Restoration & Constitutional Filipino Era,saka,0.09538204146800258
+Democratic Restoration & Constitutional Filipino Era,yon,0.09341432771190478
+Democratic Restoration & Constitutional Filipino Era,kanilang,0.0927140123360305
+Democratic Restoration & Constitutional Filipino Era,gusto,0.08637744314759675
+Democratic Restoration & Constitutional Filipino Era,araw,0.08270890309113511
+Democratic Restoration & Constitutional Filipino Era,siyang,0.08237539944963859
+Democratic Restoration & Constitutional Filipino Era,lahat,0.07937386667616998
+Rise of Digital Communication Era,kung,0.2678966503663145
+Rise of Digital Communication Era,batas,0.23106086094094624
+Rise of Digital Communication Era,ako,0.20259684183952534
+Rise of Digital Communication Era,kanyang,0.19129495190219645
+Rise of Digital Communication Era,college,0.15304424997261032
+Rise of Digital Communication Era,walang,0.13771562182893354
+Rise of Digital Communication Era,kanilang,0.13018102853738095
+Rise of Digital Communication Era,mas,0.11868870731480098
+Rise of Digital Communication Era,rap,0.11347459782596346
+Rise of Digital Communication Era,wala,0.11260031085709156
+Rise of Digital Communication Era,fliptop,0.11255204012006133
+Rise of Digital Communication Era,lng,0.1051715784728442
+Rise of Digital Communication Era,city,0.10063993917403656
+Rise of Digital Communication Era,vs,0.09963623223743134
+Rise of Digital Communication Era,tao,0.0996240668549732
+Rise of Digital Communication Era,state,0.09786074987507208
+Rise of Digital Communication Era,gap,0.09705861258101411
+Rise of Digital Communication Era,silencer,0.09410088600201849
+Rise of Digital Communication Era,nito,0.09376382762821008
+Rise of Digital Communication Era,target,0.09224578881666631
+Digital-Dominant Contemporary Era,college,0.4299581130800834
+Digital-Dominant Contemporary Era,ako,0.28699368950431553
+Digital-Dominant Contemporary Era,diyos,0.2529483724136529
+Digital-Dominant Contemporary Era,kung,0.21989084843316264
+Digital-Dominant Contemporary Era,state,0.21893025336301955
+Digital-Dominant Contemporary Era,tao,0.19545853194058901
+Digital-Dominant Contemporary Era,university,0.16386613766700492
+Digital-Dominant Contemporary Era,kanyang,0.14177625908366667
+Digital-Dominant Contemporary Era,lahat,0.11527923978890373
+Digital-Dominant Contemporary Era,gawain,0.10194009595016387
+Digital-Dominant Contemporary Era,city,0.09730103943548636
+Digital-Dominant Contemporary Era,wala,0.09291162609851943
+Digital-Dominant Contemporary Era,mas,0.09197045333447283
+Digital-Dominant Contemporary Era,foundation,0.08638513009203481
+Digital-Dominant Contemporary Era,walang,0.08602928342455503
+Digital-Dominant Contemporary Era,sana,0.08121164355277995
+Digital-Dominant Contemporary Era,kanilang,0.07260871521032444
+Digital-Dominant Contemporary Era,ate,0.0665473258455268
+Digital-Dominant Contemporary Era,mag,0.06618498766913625
+Digital-Dominant Contemporary Era,im,0.06522453315891835

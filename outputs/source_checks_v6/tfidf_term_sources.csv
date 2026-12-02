@@ -1,0 +1,181 @@
+era,term,tfidf,count,n_sources,top_source,top_share,source_types
+Era of Reform and Revolution,manga,0.444936,1251,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.785,books=1251
+Era of Reform and Revolution,caniyang,0.437131,969,8,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.826,books=969
+Era of Reform and Revolution,cung,0.295219,569,8,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.722,books=569
+Era of Reform and Revolution,kaniyang,0.172261,662,1,gutenberg |  | 1891,1.0,books=662
+Era of Reform and Revolution,ualang,0.170179,328,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.61,books=328
+Era of Reform and Revolution,caya,0.141643,273,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.473,books=273
+Era of Reform and Revolution,datapoua,0.136455,263,3,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.932,books=263
+Era of Reform and Revolution,pagca,0.129191,249,6,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.888,books=249
+Era of Reform and Revolution,arao,0.12504,241,7,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.784,books=241
+Era of Reform and Revolution,lahat,0.115587,491,9,gutenberg |  | 1891,0.391,books=491
+Era of Reform and Revolution,niyang,0.114645,487,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.69,books=487
+Era of Reform and Revolution,aco,0.107365,238,7,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.542,books=238
+Era of Reform and Revolution,bagay,0.102168,434,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.509,books=434
+Era of Reform and Revolution,aquing,0.099098,191,6,gutenberg |  | 1885,0.435,books=191
+Era of Reform and Revolution,siyang,0.09746,414,9,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.493,books=414
+Era of Reform and Revolution,totoong,0.088044,374,7,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.939,books=374
+Era of Reform and Revolution,ama,0.087573,372,7,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.887,books=372
+Era of Reform and Revolution,caniya,0.086127,166,5,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.741,books=166
+Era of Reform and Revolution,cundi,0.083533,161,7,1879_Ang_Bagong_Robinson.txt.cleaned | Ang Bagong Robinson | 1879,0.453,books=161
+Era of Reform and Revolution,maga,0.08075,179,2,gutenberg |  | 1885,0.933,books=179
+American Colonial Era,kung,0.346831,901,34,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Hiwaga ng Puso | 1913,0.223,books=901
+American Colonial Era,kanyang,0.310647,807,25,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.405,books=807
+American Colonial Era,ako,0.276387,718,28,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Hiwaga ng Puso | 1913,0.364,books=718
+American Colonial Era,ninay,0.200895,200,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.915,books=200
+American Colonial Era,walang,0.186311,484,29,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.31,books=484
+American Colonial Era,kong,0.177072,460,27,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Hiwaga ng Puso | 1913,0.348,books=460
+American Colonial Era,lahat,0.161675,420,34,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.267,books=420
+American Colonial Era,kaniyang,0.159562,375,17,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.613,books=375
+American Colonial Era,niyang,0.158595,412,27,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.337,books=412
+American Colonial Era,loob,0.138963,361,32,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.222,books=361
+American Colonial Era,nguni,0.133181,313,28,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.284,books=313
+American Colonial Era,siyang,0.12626,328,31,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.216,books=328
+American Colonial Era,wala,0.117407,305,29,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Hiwaga ng Puso | 1913,0.266,books=305
+American Colonial Era,kanilang,0.107783,280,26,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.461,books=280
+American Colonial Era,cun,0.103504,122,6,gutenberg |  | 1916,0.574,books=122
+American Colonial Era,puso,0.101239,263,31,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Hiwaga ng Puso | 1913,0.297,books=263
+American Colonial Era,gayon,0.099315,258,31,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.24,books=258
+American Colonial Era,lalong,0.09508,247,27,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.336,books=247
+American Colonial Era,ibig,0.093155,242,32,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.227,books=242
+American Colonial Era,bahay,0.089691,233,28,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned | Ninay | 1908,0.356,books=233
+Commonwealth,kanyang,0.43902,1185,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.677,books=1185
+Commonwealth,kung,0.321207,867,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.527,books=867
+Commonwealth,ako,0.310092,837,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.741,books=837
+Commonwealth,lahat,0.157454,425,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.713,books=425
+Commonwealth,siyang,0.133744,361,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.734,books=361
+Commonwealth,padre,0.127816,345,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.913,books=345
+Commonwealth,walang,0.127816,345,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.62,books=345
+Commonwealth,wika,0.127445,344,5,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.84,books=344
+Commonwealth,loob,0.123,332,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.623,books=332
+Commonwealth,wala,0.112256,303,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.686,books=303
+Commonwealth,nguni,0.111388,272,4,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.912,books=272
+Commonwealth,saka,0.108551,293,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.833,books=293
+Commonwealth,dios,0.102379,250,4,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.852,books=250
+Commonwealth,anak,0.102253,276,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.601,books=276
+Commonwealth,kong,0.1004,271,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.694,books=271
+Commonwealth,huwag,0.097436,263,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.578,books=263
+Commonwealth,kapatid,0.094473,255,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.863,books=255
+Commonwealth,tila,0.094473,255,5,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.722,books=255
+Commonwealth,yaon,0.086693,234,6,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.761,books=234
+Commonwealth,kanya,0.086322,233,7,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned | LIHIM NG KUMPISALAN | 1937,0.678,books=233
+Japanese Occupation,ako,0.425821,1017,4,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned | Luha at lualhati | 1942,0.497,books=1017
+Japanese Occupation,kanyang,0.405723,969,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.566,books=969
+Japanese Occupation,kung,0.303141,724,4,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned | Luha at lualhati | 1942,0.351,books=724
+Japanese Occupation,lakay,0.213169,231,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.835,books=231
+Japanese Occupation,kong,0.18716,447,4,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned | Luha at lualhati | 1942,0.546,books=447
+Japanese Occupation,siyang,0.130217,311,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.534,books=311
+Japanese Occupation,apo,0.124355,297,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.842,books=297
+Japanese Occupation,nguni,0.108762,235,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.502,books=235
+Japanese Occupation,akong,0.105932,253,4,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned | Luha at lualhati | 1942,0.577,books=253
+Japanese Occupation,walang,0.105094,251,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.494,books=251
+Japanese Occupation,lahat,0.101326,242,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.504,books=242
+Japanese Occupation,kanilang,0.099233,237,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.599,books=237
+Japanese Occupation,wala,0.093789,224,4,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned | Luha at lualhati | 1942,0.366,books=224
+Japanese Occupation,ngunit,0.092952,222,4,100year |  | 1942,0.505,books=222
+Japanese Occupation,niyang,0.092533,221,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.452,books=221
+Japanese Occupation,saka,0.090859,217,4,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.71,books=217
+Japanese Occupation,kanyaw,0.090684,83,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.819,books=83
+Japanese Occupation,akoy,0.088346,211,3,100year |  | 1942,0.735,books=211
+Japanese Occupation,bundok,0.086547,187,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.813,books=187
+Japanese Occupation,man-sip-ok,0.084129,77,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned | ANG IGOROTA SA BAGUIO | 1945,0.909,books=77
+Postwar & National Language Development Era,kung,0.426322,1020,6,100year |  | 1959,0.37,books=1020
+Postwar & National Language Development Era,ako,0.306367,733,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.434,books=733
+Postwar & National Language Development Era,kanyang,0.254539,609,5,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.417,books=609
+Postwar & National Language Development Era,siyang,0.173037,414,5,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.391,books=414
+Postwar & National Language Development Era,walang,0.173037,414,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.418,books=414
+Postwar & National Language Development Era,nguni,0.169092,366,3,100year |  | 1959,0.385,books=366
+Postwar & National Language Development Era,lahat,0.165095,395,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.516,books=395
+Postwar & National Language Development Era,kong,0.145033,347,5,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.599,books=347
+Postwar & National Language Development Era,mong,0.110342,264,5,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.621,books=264
+Postwar & National Language Development Era,wala,0.108252,259,6,100year |  | 1959,0.402,books=259
+Postwar & National Language Development Era,niyang,0.103237,247,5,100year |  | 1959,0.36,books=247
+Postwar & National Language Development Era,anak,0.099893,239,5,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.331,books=239
+Postwar & National Language Development Era,araw,0.097385,233,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.365,books=233
+Postwar & National Language Development Era,kaniyang,0.088704,192,4,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned | Ang mahiwagang medalya | 1946,0.667,books=192
+Postwar & National Language Development Era,ama,0.084846,203,5,100year |  | 1959,0.365,books=203
+Postwar & National Language Development Era,buhay,0.083175,199,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.432,books=199
+Postwar & National Language Development Era,pang,0.082757,198,6,100year |  | 1959,0.485,books=198
+Postwar & National Language Development Era,kanilang,0.081921,196,6,100year |  | 1959,0.296,books=196
+Postwar & National Language Development Era,ibig,0.081085,194,6,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned | Mga Tula ni Rizal (translated) | 1960,0.309,books=194
+Postwar & National Language Development Era,sapagka,0.080774,158,3,100year |  | 1959,0.449,books=158
+Martial Law Years & Bilingual Policy Era,kanyang,0.402641,914,4,100year |  | 1976,0.536,books=914
+Martial Law Years & Bilingual Policy Era,kung,0.307928,699,4,100year |  | 1976,0.426,books=699
+Martial Law Years & Bilingual Policy Era,ako,0.244492,555,4,100year |  | 1976,0.528,books=555
+Martial Law Years & Bilingual Policy Era,walang,0.178413,405,4,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned | Antolohiya ng mga Piling Nagwaging Akda Dekada 80 | 1980,0.356,books=405
+Martial Law Years & Bilingual Policy Era,ngunit,0.172246,391,4,100year |  | 1976,0.437,books=391
+Martial Law Years & Bilingual Policy Era,niyang,0.122907,279,4,100year |  | 1976,0.57,books=279
+Martial Law Years & Bilingual Policy Era,kong,0.120264,273,4,100year |  | 1976,0.487,books=273
+Martial Law Years & Bilingual Policy Era,siyang,0.112334,255,4,100year |  | 1976,0.427,books=255
+Martial Law Years & Bilingual Policy Era,wala,0.105286,239,4,100year |  | 1976,0.485,books=239
+Martial Law Years & Bilingual Policy Era,ilang,0.097797,222,4,100year |  | 1974,0.333,books=222
+Martial Law Years & Bilingual Policy Era,kanilang,0.097797,222,4,100year |  | 1974,0.464,books=222
+Martial Law Years & Bilingual Policy Era,parang,0.095154,216,4,100year |  | 1976,0.611,books=216
+Martial Law Years & Bilingual Policy Era,mong,0.085021,193,4,100year |  | 1976,0.57,books=193
+Martial Law Years & Bilingual Policy Era,lahat,0.084581,192,4,100year |  | 1976,0.469,books=192
+Martial Law Years & Bilingual Policy Era,kanya,0.081938,186,4,100year |  | 1976,0.699,books=186
+Martial Law Years & Bilingual Policy Era,habang,0.079295,180,4,100year |  | 1976,0.433,books=180
+Martial Law Years & Bilingual Policy Era,araw,0.078414,178,4,100year |  | 1976,0.444,books=178
+Martial Law Years & Bilingual Policy Era,buhay,0.077092,175,4,100year |  | 1976,0.423,books=175
+Martial Law Years & Bilingual Policy Era,pang,0.074449,169,4,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned | Antolohiya ng mga Piling Nagwaging Akda Dekada 80 | 1980,0.373,books=169
+Martial Law Years & Bilingual Policy Era,nasa,0.074008,168,4,100year |  | 1976,0.577,books=168
+Democratic Restoration & Constitutional Filipino Era,ako,0.474576,1423,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.879,books=1423
+Democratic Restoration & Constitutional Filipino Era,kung,0.414545,1243,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.751,books=1243
+Democratic Restoration & Constitutional Filipino Era,kanyang,0.244792,734,3,100year |  | 1989,0.478,books=734
+Democratic Restoration & Constitutional Filipino Era,wala,0.152078,456,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.706,books=456
+Democratic Restoration & Constitutional Filipino Era,kong,0.149743,449,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.826,books=449
+Democratic Restoration & Constitutional Filipino Era,walang,0.133735,401,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.643,books=401
+Democratic Restoration & Constitutional Filipino Era,kahit,0.131067,393,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.883,books=393
+Democratic Restoration & Constitutional Filipino Era,akong,0.125064,375,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.904,books=375
+Democratic Restoration & Constitutional Filipino Era,yong,0.123193,302,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.725,books=302
+Democratic Restoration & Constitutional Filipino Era,tano,0.107287,190,1,100year |  | 1989,1.0,books=190
+Democratic Restoration & Constitutional Filipino Era,niyang,0.100385,301,3,100year |  | 1989,0.565,books=301
+Democratic Restoration & Constitutional Filipino Era,parang,0.099051,297,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.943,books=297
+Democratic Restoration & Constitutional Filipino Era,nito,0.095382,286,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.612,books=286
+Democratic Restoration & Constitutional Filipino Era,saka,0.095382,286,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.825,books=286
+Democratic Restoration & Constitutional Filipino Era,yon,0.093414,229,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.651,books=229
+Democratic Restoration & Constitutional Filipino Era,kanilang,0.092714,278,3,100year |  | 1989,0.536,books=278
+Democratic Restoration & Constitutional Filipino Era,gusto,0.086377,259,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.807,books=259
+Democratic Restoration & Constitutional Filipino Era,araw,0.082709,248,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.44,books=248
+Democratic Restoration & Constitutional Filipino Era,siyang,0.082375,247,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.514,books=247
+Democratic Restoration & Constitutional Filipino Era,lahat,0.079374,238,3,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned | Tutubi  Wag Kang Magpahuli sa Mamang Salbahe  | 1987,0.651,books=238
+Rise of Digital Communication Era,kung,0.267897,640,23,youtube |  | 2010,0.244,books=253; social_media=161; news_sites=124; wikipedia=102
+Rise of Digital Communication Era,batas,0.231061,552,14,youtube |  | 2010,0.835,social_media=461; wikipedia=42; news_sites=34; books=15
+Rise of Digital Communication Era,ako,0.202597,484,22,youtube |  | 2010,0.308,books=271; social_media=158; news_sites=47; wikipedia=6; online_forums=2
+Rise of Digital Communication Era,kanyang,0.191295,457,24,google_books |  | 1998,0.236,books=227; news_sites=131; wikipedia=91; social_media=8
+Rise of Digital Communication Era,college,0.153044,242,3,wikipedia |  | 2010,0.992,wikipedia=240; books=2
+Rise of Digital Communication Era,walang,0.137716,329,24,youtube |  | 2010,0.41,social_media=138; books=94; news_sites=57; wikipedia=40
+Rise of Digital Communication Era,kanilang,0.130181,311,23,google_books |  | 1998,0.309,books=143; news_sites=94; wikipedia=72; social_media=2
+Rise of Digital Communication Era,mas,0.118689,209,19,youtube |  | 2010,0.56,social_media=117; wikipedia=41; news_sites=27; books=24
+Rise of Digital Communication Era,rap,0.113475,123,1,youtube |  | 2010,1.0,social_media=123
+Rise of Digital Communication Era,wala,0.1126,269,23,youtube |  | 2010,0.502,social_media=137; books=76; news_sites=43; wikipedia=12; online_forums=1
+Rise of Digital Communication Era,fliptop,0.112552,122,1,youtube |  | 2010,1.0,social_media=122
+Rise of Digital Communication Era,lng,0.105172,114,2,youtube |  | 2010,0.991,social_media=114
+Rise of Digital Communication Era,city,0.10064,142,13,gma |  | 2009,0.246,news_sites=80; wikipedia=53; social_media=8; books=1
+Rise of Digital Communication Era,vs,0.099636,108,2,youtube |  | 2010,0.991,social_media=107; news_sites=1
+Rise of Digital Communication Era,tao,0.099624,238,23,google_books |  | 1998,0.345,books=122; wikipedia=57; social_media=34; news_sites=25
+Rise of Digital Communication Era,state,0.097861,122,4,wikipedia |  | 2010,0.967,wikipedia=118; news_sites=3; social_media=1
+Rise of Digital Communication Era,gap,0.097059,121,1,youtube |  | 2010,1.0,social_media=121
+Rise of Digital Communication Era,silencer,0.094101,102,1,youtube |  | 2010,1.0,social_media=102
+Rise of Digital Communication Era,nito,0.093764,224,23,gma |  | 2009,0.156,news_sites=89; wikipedia=70; books=52; social_media=13
+Rise of Digital Communication Era,target,0.092246,115,5,youtube |  | 2010,0.965,social_media=111; news_sites=3; wikipedia=1
+Digital-Dominant Contemporary Era,college,0.429958,827,7,wikipedia |  | 2021,0.987,wikipedia=817; online_forums=7; social_media=2; news_sites=1
+Digital-Dominant Contemporary Era,ako,0.286994,834,42,reddit |  | 2021,0.205,social_media=363; online_forums=322; books=91; news_sites=56; wikipedia=2
+Digital-Dominant Contemporary Era,diyos,0.252948,665,16,google_books |  | 2019,0.531,books=650; wikipedia=5; news_sites=4; social_media=4; online_forums=2
+Digital-Dominant Contemporary Era,kung,0.219891,639,70,google_books |  | 2019,0.175,books=215; social_media=135; news_sites=115; online_forums=108; wikipedia=66
+Digital-Dominant Contemporary Era,state,0.21893,332,3,wikipedia |  | 2021,0.994,wikipedia=330; news_sites=2
+Digital-Dominant Contemporary Era,tao,0.195459,568,35,google_books |  | 2019,0.458,books=479; social_media=42; news_sites=20; wikipedia=15; online_forums=12
+Digital-Dominant Contemporary Era,university,0.163866,351,12,wikipedia |  | 2021,0.96,wikipedia=339; news_sites=10; online_forums=2
+Digital-Dominant Contemporary Era,kanyang,0.141776,412,44,google_books |  | 2019,0.311,books=276; news_sites=98; wikipedia=36; online_forums=1; social_media=1
+Digital-Dominant Contemporary Era,lahat,0.115279,335,47,google_books |  | 2019,0.313,books=179; social_media=59; news_sites=45; online_forums=32; wikipedia=20
+Digital-Dominant Contemporary Era,gawain,0.10194,268,12,google_books |  | 2019,0.526,books=257; wikipedia=5; news_sites=2; online_forums=2; social_media=2
+Digital-Dominant Contemporary Era,city,0.097301,167,36,wikipedia |  | 2021,0.533,wikipedia=89; news_sites=53; online_forums=13; social_media=12
+Digital-Dominant Contemporary Era,wala,0.092912,270,43,reddit |  | 2021,0.159,social_media=88; online_forums=81; books=52; news_sites=47; wikipedia=2
+Digital-Dominant Contemporary Era,mas,0.09197,197,40,google_books |  | 2018,0.168,books=68; social_media=36; online_forums=34; news_sites=33; wikipedia=26
+Digital-Dominant Contemporary Era,foundation,0.086385,131,3,wikipedia |  | 2021,0.985,wikipedia=129; news_sites=1; social_media=1
+Digital-Dominant Contemporary Era,walang,0.086029,250,40,google_books |  | 2019,0.24,books=112; social_media=65; news_sites=31; online_forums=29; wikipedia=13
+Digital-Dominant Contemporary Era,sana,0.081212,236,29,youtube |  | 2021,0.157,social_media=150; online_forums=72; news_sites=8; books=4; wikipedia=2
+Digital-Dominant Contemporary Era,kanilang,0.072609,211,38,google_books |  | 2019,0.327,books=126; news_sites=62; wikipedia=18; social_media=4; online_forums=1
+Digital-Dominant Contemporary Era,ate,0.066547,128,11,youtube |  | 2020,0.289,social_media=126; news_sites=1; online_forums=1
+Digital-Dominant Contemporary Era,mag,0.066185,174,20,reddit |  | 2021,0.144,social_media=108; online_forums=61; news_sites=5
+Digital-Dominant Contemporary Era,im,0.065225,86,16,reddit |  | 2021,0.407,online_forums=67; social_media=10; news_sites=9

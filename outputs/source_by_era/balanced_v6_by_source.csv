@@ -1,0 +1,25 @@
+era,source_corpus,source_type,text_units,words,tokens
+Era of Reform and Revolution,corpus_b,books,1,56475,47769
+Era of Reform and Revolution,cohfie,books,3288,105767,90017
+American Colonial Era,cohfie,books,4033,93296,81714
+American Colonial Era,corpus_b,books,2,64457,55064
+Commonwealth,cohfie,books,2659,51398,45191
+Commonwealth,corpus_b,books,1,101158,81042
+Japanese Occupation,cohfie,books,2102,28546,24688
+Japanese Occupation,corpus_b,books,2,86748,69871
+Postwar & National Language Development Era,cohfie,books,3539,71872,63444
+Postwar & National Language Development Era,corpus_b,books,2,88128,68962
+Martial Law Years & Bilingual Policy Era,cohfie,books,6302,112970,97202
+Martial Law Years & Bilingual Policy Era,corpus_b,books,1,47030,39288
+Democratic Restoration & Constitutional Filipino Era,cohfie,books,4750,70516,61291
+Democratic Restoration & Constitutional Filipino Era,corpus_b,books,1,89482,73416
+Rise of Digital Communication Era,cohfie,books,2179,39880,34185
+Rise of Digital Communication Era,cohfie,wikipedia,1653,39880,35889
+Rise of Digital Communication Era,cohfie,news_sites,1544,39876,35183
+Rise of Digital Communication Era,cohfie,social_media,2999,39880,33754
+Rise of Digital Communication Era,cohfie,online_forums,45,480,338
+Digital-Dominant Contemporary Era,cohfie,news_sites,1342,31999,27736
+Digital-Dominant Contemporary Era,cohfie,online_forums,1991,31997,25940
+Digital-Dominant Contemporary Era,cohfie,social_media,2337,31999,28408
+Digital-Dominant Contemporary Era,cohfie,wikipedia,882,32000,28557
+Digital-Dominant Contemporary Era,cohfie,books,1221,31997,28642

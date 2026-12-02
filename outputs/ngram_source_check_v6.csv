@@ -1,0 +1,539 @@
+era,n,phrase,count,n_sources,top_source,top_share,single_source_flag
+Era of Reform and Revolution,2,ang caniyang,349,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.86,True
+Era of Reform and Revolution,2,ang ama,264,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.99,True
+Era of Reform and Revolution,2,bagay na,254,2,gutenberg,0.51,True
+Era of Reform and Revolution,2,sa caniyang,246,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.79,True
+Era of Reform and Revolution,2,sa pagca,233,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.94,True
+Era of Reform and Revolution,2,nang caniyang,230,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.76,True
+Era of Reform and Revolution,2,sa caniya,159,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.74,True
+Era of Reform and Revolution,2,ni robinson,114,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,2,si juan,110,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,2,si robinson,108,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,2,sa loob,98,2,gutenberg,0.62,True
+Era of Reform and Revolution,2,sa aquin,93,2,gutenberg,0.54,True
+Era of Reform and Revolution,2,ano ang,89,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.83,True
+Era of Reform and Revolution,2,na yaon,89,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.87,True
+Era of Reform and Revolution,2,co sa,89,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.69,True
+Era of Reform and Revolution,2,caniyang manga,85,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.99,True
+Era of Reform and Revolution,2,hayop na,83,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.98,True
+Era of Reform and Revolution,2,ang sabi,81,2,gutenberg,0.98,True
+Era of Reform and Revolution,2,ang sagot,76,2,gutenberg,0.84,True
+Era of Reform and Revolution,2,ni simoun,74,1,gutenberg,1.0,True
+Era of Reform and Revolution,2,manga hayop,73,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,2,sa dahilng,73,1,gutenberg,1.0,True
+Era of Reform and Revolution,2,si teodora,72,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,2,sa maynila,70,1,gutenberg,1.0,True
+Era of Reform and Revolution,2,cahoy na,69,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.97,True
+Era of Reform and Revolution,2,tunay na,65,2,gutenberg,0.72,True
+Era of Reform and Revolution,2,co ang,64,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.62,True
+Era of Reform and Revolution,2,na caniyang,64,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.95,True
+Era of Reform and Revolution,2,ay totoong,63,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.94,True
+Era of Reform and Revolution,2,sa bahay,62,2,gutenberg,0.65,True
+Era of Reform and Revolution,3,cung ano ang,45,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.89,True
+Era of Reform and Revolution,3,manga hayop na,44,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,bagay na ito,43,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.65,True
+Era of Reform and Revolution,3,ang caniyang manga,40,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.97,True
+Era of Reform and Revolution,3,hayop na llama,39,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,sa loob ng,39,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,manga bagay na,36,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.89,True
+Era of Reform and Revolution,3,ang bagay na,33,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.58,True
+Era of Reform and Revolution,3,sa bagay na,33,2,gutenberg,0.76,True
+Era of Reform and Revolution,3,sa gitna ng,33,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,isang bagay na,32,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.66,True
+Era of Reform and Revolution,3,na ang caniyang,32,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.88,True
+Era of Reform and Revolution,3,at sa dahilng,31,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,ang ama ang,30,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,ang sagot ni,30,2,gutenberg,0.97,True
+Era of Reform and Revolution,3,na yaon ay,28,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.96,True
+Era of Reform and Revolution,3,niya ang caniyang,28,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.86,True
+Era of Reform and Revolution,3,si robinson ay,28,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,ang sabi ni,27,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,manga anac co,27,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,at caya nga,26,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,ang sabi ng,26,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,co sa iyo,25,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.52,True
+Era of Reform and Revolution,3,sa harap ng,25,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,ni robinson na,25,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+Era of Reform and Revolution,3,sa caniya ang,25,2,1879_Ang_Bagong_Robinson.txt.cleaned,0.92,True
+Era of Reform and Revolution,3,ni cabezang angi,25,1,gutenberg,1.0,True
+Era of Reform and Revolution,3,ang tanong ni,25,2,gutenberg,0.84,True
+Era of Reform and Revolution,3,nang caniyang manga,24,1,1879_Ang_Bagong_Robinson.txt.cleaned,1.0,True
+American Colonial Era,2,sa loob,140,4,100year,0.36,False
+American Colonial Era,2,ano ang,106,4,100year,0.5,False
+American Colonial Era,2,sa bahay,91,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.34,False
+American Colonial Era,2,ni ninay,91,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.91,True
+American Colonial Era,2,loob ng,89,4,100year,0.35,False
+American Colonial Era,2,mga mata,81,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.44,False
+American Colonial Era,3,sa loob ng,79,4,100year,0.35,False
+American Colonial Era,2,bagay na,75,4,100year,0.48,False
+American Colonial Era,2,sa gayong,74,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.42,False
+American Colonial Era,2,ang gayong,73,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.44,False
+American Colonial Era,2,si carlos,70,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+American Colonial Era,2,ng boong,66,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.45,False
+American Colonial Era,2,araw na,66,4,100year,0.4,False
+American Colonial Era,2,ni carlos,65,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+American Colonial Era,2,ang sagot,60,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.61,True
+American Colonial Era,2,si ninay,59,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+American Colonial Era,2,aking puso,58,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.48,False
+American Colonial Era,2,kung ano,57,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.41,False
+American Colonial Era,2,sa harap,57,4,100year,0.44,False
+American Colonial Era,2,tunay na,53,4,100year,0.55,True
+American Colonial Era,2,sa maynila,52,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.38,False
+American Colonial Era,2,ng loob,50,4,100year,0.5,False
+American Colonial Era,2,sa gitna,49,4,100year,0.35,False
+American Colonial Era,2,ang lalong,47,4,100year,0.43,False
+American Colonial Era,2,ang sinabi,47,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.62,True
+American Colonial Era,2,sa sarili,47,4,100year,0.66,True
+American Colonial Era,2,harap ng,43,4,100year,0.49,False
+American Colonial Era,3,sa harap ng,43,4,100year,0.49,False
+American Colonial Era,2,bahay na,42,4,100year,0.45,False
+American Colonial Era,2,mga magulang,41,3,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.66,True
+American Colonial Era,2,ng dios,41,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.54,True
+American Colonial Era,2,ibig kong,40,3,100year,0.49,False
+American Colonial Era,3,sa gitna ng,40,4,100year,0.35,False
+American Colonial Era,3,kung ano ang,29,4,100year,0.41,False
+American Colonial Era,3,sa pamamagitan ng,26,4,100year,0.5,False
+American Colonial Era,3,sa aking puso,25,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.48,False
+American Colonial Era,3,sa piling ng,23,3,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.39,False
+American Colonial Era,3,kanyang mga mata,23,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.57,True
+American Colonial Era,3,si carlos ay,21,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.9,True
+American Colonial Era,3,sa ibabaw ng,20,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.45,False
+American Colonial Era,3,sa bahay ni,20,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.55,True
+American Colonial Era,3,sa bisa ng,20,2,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+American Colonial Era,3,ang aking puso,19,4,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.58,True
+American Colonial Era,3,ni ninay at,18,1,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+American Colonial Era,3,ang sagot ng,18,3,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+American Colonial Era,3,mga araw na,18,4,100year,0.39,False
+American Colonial Era,3,sa bahay ng,18,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.39,False
+American Colonial Era,3,at ang sinabi,17,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+American Colonial Era,3,ang sagot ni,17,3,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.67,True
+American Colonial Era,3,ni ninay na,16,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+American Colonial Era,3,sa tapat ng,16,4,100year,0.38,False
+American Colonial Era,3,ang mga mata,16,3,100year,0.56,True
+American Colonial Era,3,mga bagay na,15,3,100year,0.73,True
+American Colonial Era,3,ang tanong ni,15,3,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.47,False
+American Colonial Era,3,ng araw na,14,3,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.62,True
+American Colonial Era,3,ni ninay ang,13,2,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+American Colonial Era,3,sa mukha ng,13,2,100year,0.62,True
+American Colonial Era,3,mga mata ang,13,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.5,False
+American Colonial Era,3,aking mga mata,12,3,hiwaga ng puso.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.42,False
+American Colonial Era,3,mga mata at,12,4,ninay.odt.txt.noBlank.noHex.convHTML.tok.cleaned,0.33,False
+Commonwealth,2,padre alberto,256,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,2,ang wika,225,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Commonwealth,2,wika ng,168,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Commonwealth,2,si crispin,165,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,2,sa loob,158,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.71,True
+Commonwealth,2,loob ng,141,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.77,True
+Commonwealth,2,si padre,137,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Commonwealth,2,si isabelita,134,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.96,True
+Commonwealth,3,ang wika ng,126,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Commonwealth,3,si padre alberto,123,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,2,ano ang,118,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Commonwealth,2,ni crispin,118,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,3,sa loob ng,115,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.77,True
+Commonwealth,2,sa harap,111,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.7,True
+Commonwealth,2,ni isabelita,107,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.97,True
+Commonwealth,2,harap ng,103,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Commonwealth,2,ng dios,97,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Commonwealth,2,alberto ang,94,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+Commonwealth,3,sa harap ng,94,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.71,True
+Commonwealth,2,wika ni,90,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.71,True
+Commonwealth,2,sa maynila,89,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.9,True
+Commonwealth,2,crispin ang,87,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.98,True
+Commonwealth,2,ng pare,87,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,2,ni padre,83,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.89,True
+Commonwealth,2,ng dalaga,81,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Commonwealth,2,na yaon,80,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+Commonwealth,3,ni padre alberto,78,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Commonwealth,2,gitna ng,73,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Commonwealth,2,ang dalawang,73,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.59,True
+Commonwealth,2,ng kumpisalan,72,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+Commonwealth,2,sa gitna,71,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.77,True
+Commonwealth,2,alberto ay,70,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.93,True
+Commonwealth,2,malakas na,68,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Commonwealth,3,sa gitna ng,68,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Commonwealth,2,ng binata,68,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.54,True
+Commonwealth,2,lihim ng,67,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.82,True
+Commonwealth,3,ang wika ni,60,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Commonwealth,3,sa tabi ng,57,3,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Commonwealth,3,padre alberto ang,56,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+Commonwealth,3,padre alberto ay,51,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,3,lihim ng kumpisalan,51,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Commonwealth,3,si crispin ay,44,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+Commonwealth,3,ang malakas na,39,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+Commonwealth,3,at pagkatapos ay,38,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.68,True
+Commonwealth,3,ni crispin ang,37,1,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Commonwealth,3,sa kabila ng,35,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Commonwealth,3,sa pamamagitan ng,34,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+Commonwealth,3,si isabelita at,33,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.91,True
+Commonwealth,3,si isabelita ay,32,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,3,ang lihim ng,31,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Commonwealth,3,sa san diego,29,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.97,True
+Commonwealth,3,ni don ambrosio,29,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.97,True
+Commonwealth,3,kung ano ang,27,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.7,True
+Commonwealth,3,ang tanong ng,27,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.93,True
+Commonwealth,3,ang malungkot na,26,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.73,True
+Commonwealth,3,ni isabelita na,25,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.96,True
+Commonwealth,3,sa ibabaw ng,25,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.68,True
+Commonwealth,3,padre alberto sa,24,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+Commonwealth,3,ilang sandali pa,24,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+Commonwealth,3,si crispin sa,23,2,lihim ng kumpisalan.txt.noBlank.noHex.convHTML.tok.cleaned,0.96,True
+Japanese Occupation,2,apo lakay,224,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Japanese Occupation,2,ni serafin,209,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.81,True
+Japanese Occupation,2,si serafin,152,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.89,True
+Japanese Occupation,2,ano ang,112,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.45,False
+Japanese Occupation,2,si carlos,111,2,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.72,True
+Japanese Occupation,2,ni apo,97,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.89,True
+Japanese Occupation,2,ni imay,83,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.87,True
+Japanese Occupation,2,si imay,83,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+Japanese Occupation,2,serafin ang,82,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Japanese Occupation,3,ni apo lakay,79,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.91,True
+Japanese Occupation,2,ni carlos,79,2,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.65,True
+Japanese Occupation,2,ng binata,73,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Japanese Occupation,2,serafin na,72,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.76,True
+Japanese Occupation,2,ang ating,68,3,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.37,False
+Japanese Occupation,2,ng bundok,67,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.81,True
+Japanese Occupation,2,serafin ay,65,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.8,True
+Japanese Occupation,2,sa loob,63,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.6,True
+Japanese Occupation,2,sa tabi,63,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.73,True
+Japanese Occupation,2,si ulufa,59,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.81,True
+Japanese Occupation,2,malakas na,58,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Japanese Occupation,2,tabi ng,56,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.8,True
+Japanese Occupation,2,loob ng,55,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.64,True
+Japanese Occupation,2,na yaon,55,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.87,True
+Japanese Occupation,2,ibig kong,53,3,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.45,False
+Japanese Occupation,2,serafin sa,53,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.91,True
+Japanese Occupation,2,mga taong,52,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.69,True
+Japanese Occupation,2,ang pag-ibig,52,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.37,False
+Japanese Occupation,2,ang araw,51,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.61,True
+Japanese Occupation,2,na tila,51,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.82,True
+Japanese Occupation,2,si apo,50,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Japanese Occupation,2,mga mata,50,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.56,True
+Japanese Occupation,3,ni serafin na,49,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Japanese Occupation,3,sa loob ng,48,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.62,True
+Japanese Occupation,3,sa tabi ng,48,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Japanese Occupation,3,si serafin ay,46,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+Japanese Occupation,3,ng apo lakay,45,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Japanese Occupation,3,ni serafin ang,44,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.89,True
+Japanese Occupation,3,si apo lakay,43,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Japanese Occupation,3,sa harap ng,40,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.42,False
+Japanese Occupation,3,sa gitna ng,37,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.65,True
+Japanese Occupation,3,apo lakay ay,37,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Japanese Occupation,3,ng mga taong,35,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.63,True
+Japanese Occupation,3,sa gilid ng,33,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.73,True
+Japanese Occupation,3,ng mga igorote,33,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Japanese Occupation,3,si carlos ay,30,2,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.67,True
+Japanese Occupation,3,ang malakas na,30,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.8,True
+Japanese Occupation,3,si serafin sa,28,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.96,True
+Japanese Occupation,3,ang aking puso,28,2,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Japanese Occupation,3,sa ibabaw ng,27,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Japanese Occupation,3,apo lakay na,24,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Japanese Occupation,3,ano man ang,24,3,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.58,True
+Japanese Occupation,3,ato ni apo,23,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.96,True
+Japanese Occupation,3,apo lakay ang,23,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Japanese Occupation,3,ni serafin sa,22,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.91,True
+Japanese Occupation,3,kanyang mga mata,22,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.55,True
+Japanese Occupation,3,kung ano ang,21,3,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.52,True
+Japanese Occupation,3,sa kabila ng,20,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Japanese Occupation,3,si serafin at,19,2,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+Japanese Occupation,3,aking mga magulang,19,2,luha at luwalhati.txt.noBlank.noHex.convHTML.tok.cleaned,0.58,True
+Japanese Occupation,3,isang maliit na,18,3,Igorota sa Baguio.txt.noBlank.noHex.convHTML.tok.cleaned,0.61,True
+Postwar & National Language Development Era,2,ni don,129,3,100year,0.7,True
+Postwar & National Language Development Era,2,ano ang,96,3,100year,0.68,True
+Postwar & National Language Development Era,2,don ramon,96,1,100year,1.0,True
+Postwar & National Language Development Era,2,ni rizal,90,3,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,0.98,True
+Postwar & National Language Development Era,2,don dominador,85,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.82,True
+Postwar & National Language Development Era,2,ni juanita,76,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.76,True
+Postwar & National Language Development Era,2,bagay na,72,3,100year,0.69,True
+Postwar & National Language Development Era,2,ni delfin,70,1,100year,1.0,True
+Postwar & National Language Development Era,2,ni meni,69,1,100year,1.0,True
+Postwar & National Language Development Era,2,si don,69,3,100year,0.61,True
+Postwar & National Language Development Era,2,sa loob,67,3,100year,0.71,True
+Postwar & National Language Development Era,2,sa bahay,67,3,100year,0.78,True
+Postwar & National Language Development Era,2,ni mario,66,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Postwar & National Language Development Era,2,araw na,66,3,100year,0.57,True
+Postwar & National Language Development Era,2,ni bestoy,60,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+Postwar & National Language Development Era,2,tungkol sa,60,3,100year,0.55,True
+Postwar & National Language Development Era,2,ni felipe,59,1,100year,1.0,True
+Postwar & National Language Development Era,2,tunay na,58,3,100year,0.59,True
+Postwar & National Language Development Era,2,si meni,56,1,100year,1.0,True
+Postwar & National Language Development Era,2,sa gayong,55,3,100year,0.56,True
+Postwar & National Language Development Era,2,anak na,53,3,100year,0.5,False
+Postwar & National Language Development Era,3,ni don ramon,51,1,100year,1.0,True
+Postwar & National Language Development Era,2,loob ng,47,3,100year,0.61,True
+Postwar & National Language Development Era,2,si juanita,47,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+Postwar & National Language Development Era,2,si bestoy,47,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.79,True
+Postwar & National Language Development Era,2,tulang ito,46,1,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Postwar & National Language Development Era,2,si felipe,46,1,100year,1.0,True
+Postwar & National Language Development Era,2,si delfin,46,1,100year,1.0,True
+Postwar & National Language Development Era,2,ang ibig,45,3,100year,0.49,False
+Postwar & National Language Development Era,2,sa diyos,45,2,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,0.82,True
+Postwar & National Language Development Era,2,meni ay,45,1,100year,1.0,True
+Postwar & National Language Development Era,3,ni don dominador,45,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.8,True
+Postwar & National Language Development Era,3,sa loob ng,35,3,100year,0.54,True
+Postwar & National Language Development Era,3,sa harap ng,32,3,100year,0.47,False
+Postwar & National Language Development Era,3,si meni ay,26,1,100year,1.0,True
+Postwar & National Language Development Era,3,ang tulang ito,26,1,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Postwar & National Language Development Era,3,kung ano ang,25,3,100year,0.67,True
+Postwar & National Language Development Era,3,si don dominador,25,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.84,True
+Postwar & National Language Development Era,3,sinulat ni rizal,24,1,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Postwar & National Language Development Era,3,ang mga mata,22,3,100year,0.64,True
+Postwar & National Language Development Era,3,tulang ito ay,21,1,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Postwar & National Language Development Era,3,ni rizal sa,21,1,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Postwar & National Language Development Era,3,ang bagay na,21,3,100year,0.62,True
+Postwar & National Language Development Era,3,sa pamamagitan ng,21,3,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.38,False
+Postwar & National Language Development Era,3,don dominador na,20,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Postwar & National Language Development Era,3,si delfin ay,20,1,100year,1.0,True
+Postwar & National Language Development Era,3,sa gitna ng,20,3,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,0.55,True
+Postwar & National Language Development Era,3,si bestoy ay,19,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Postwar & National Language Development Era,3,at iba pang,19,2,100year,0.84,True
+Postwar & National Language Development Era,3,si don ramon,18,1,100year,1.0,True
+Postwar & National Language Development Era,3,sa ibabaw ng,18,3,100year,0.83,True
+Postwar & National Language Development Era,3,don ramon ay,18,1,100year,1.0,True
+Postwar & National Language Development Era,3,mga bagay na,17,1,100year,1.0,True
+Postwar & National Language Development Era,3,ang tunay na,17,3,100year,0.65,True
+Postwar & National Language Development Era,3,si mario ay,17,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.76,True
+Postwar & National Language Development Era,3,ni mang generoso,17,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.76,True
+Postwar & National Language Development Era,3,at sa gayo,16,2,Ang Mahiwagang Medalyon.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Postwar & National Language Development Era,3,sa tabi ng,16,3,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Postwar & National Language Development Era,3,na puno ng,16,3,Mga Tula ni Rizal.txt.noBlank.noHex.convHTML.tok.cleaned,0.69,True
+Martial Law Years & Bilingual Policy Era,2,ni bandong,66,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,ano ang,65,2,100year,0.87,True
+Martial Law Years & Bilingual Policy Era,2,mga mata,65,2,100year,0.86,True
+Martial Law Years & Bilingual Policy Era,2,sa loob,65,2,100year,0.76,True
+Martial Law Years & Bilingual Policy Era,2,iba pang,60,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.53,True
+Martial Law Years & Bilingual Policy Era,2,sa lupa,58,2,100year,0.69,True
+Martial Law Years & Bilingual Policy Era,2,donya leona,54,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,na parang,54,2,100year,0.85,True
+Martial Law Years & Bilingual Policy Era,2,bahay na,53,2,100year,0.81,True
+Martial Law Years & Bilingual Policy Era,3,at iba pang,48,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.52,True
+Martial Law Years & Bilingual Policy Era,2,sa bahay,47,2,100year,0.94,True
+Martial Law Years & Bilingual Policy Era,2,si bandong,47,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,loob ng,46,2,100year,0.81,True
+Martial Law Years & Bilingual Policy Era,2,ni dislaw,46,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,sa dibdib,46,2,100year,0.72,True
+Martial Law Years & Bilingual Policy Era,2,mang pablo,45,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,ng buhay,43,2,100year,0.64,True
+Martial Law Years & Bilingual Policy Era,2,tungkol sa,43,2,100year,0.86,True
+Martial Law Years & Bilingual Policy Era,2,ang dalawang,42,2,100year,0.98,True
+Martial Law Years & Bilingual Policy Era,2,ng ilang,42,2,100year,0.9,True
+Martial Law Years & Bilingual Policy Era,2,mga grande,42,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,ni mang,42,2,100year,0.93,True
+Martial Law Years & Bilingual Policy Era,3,sa loob ng,42,2,100year,0.81,True
+Martial Law Years & Bilingual Policy Era,2,mga tula,39,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.56,True
+Martial Law Years & Bilingual Policy Era,2,ng lunsod,39,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.64,True
+Martial Law Years & Bilingual Policy Era,2,ang mukha,38,2,100year,0.76,True
+Martial Law Years & Bilingual Policy Era,2,ang ating,38,2,100year,0.74,True
+Martial Law Years & Bilingual Policy Era,2,sa maynila,38,2,100year,0.89,True
+Martial Law Years & Bilingual Policy Era,2,sa kabila,37,2,100year,0.65,True
+Martial Law Years & Bilingual Policy Era,2,si dislaw,37,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,mang selo,37,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,2,kanyang ama,37,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,ng mga grande,33,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,ni donya leona,32,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,sa kabila ng,29,2,100year,0.66,True
+Martial Law Years & Bilingual Policy Era,3,sa gitna ng,28,2,100year,0.71,True
+Martial Law Years & Bilingual Policy Era,3,ang mga mata,26,2,100year,0.88,True
+Martial Law Years & Bilingual Policy Era,3,sa harap ng,25,2,100year,0.88,True
+Martial Law Years & Bilingual Policy Era,3,kung ano ang,24,2,100year,0.96,True
+Martial Law Years & Bilingual Policy Era,3,ng mga tula,23,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.57,True
+Martial Law Years & Bilingual Policy Era,3,sa bahay na,23,2,100year,0.96,True
+Martial Law Years & Bilingual Policy Era,3,ng kanyang ama,23,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,sa ilalim ng,21,2,100year,0.76,True
+Martial Law Years & Bilingual Policy Era,3,ni don severo,20,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,sa pagitan ng,20,2,100year,0.55,True
+Martial Law Years & Bilingual Policy Era,3,sa gilid ng,19,2,100year,0.79,True
+Martial Law Years & Bilingual Policy Era,3,sa oras na,17,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.88,True
+Martial Law Years & Bilingual Policy Era,3,iba pang tula,17,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.65,True
+Martial Law Years & Bilingual Policy Era,3,si mang pablo,17,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,ni mang pablo,16,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,ni ba inte,16,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,sa dibdib ng,16,2,100year,0.81,True
+Martial Law Years & Bilingual Policy Era,3,sa dulo ng,16,2,100year,0.69,True
+Martial Law Years & Bilingual Policy Era,3,bangungot ng lunsod,16,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.62,True
+Martial Law Years & Bilingual Policy Era,3,sa pamamagitan ng,15,2,100year,0.67,True
+Martial Law Years & Bilingual Policy Era,3,mang pablo at,15,1,100year,1.0,True
+Martial Law Years & Bilingual Policy Era,3,samahan ng mga,14,2,100year,0.93,True
+Martial Law Years & Bilingual Policy Era,3,sa panahon ng,14,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.64,True
+Martial Law Years & Bilingual Policy Era,3,man at umaraw,13,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.69,True
+Martial Law Years & Bilingual Policy Era,3,umulan man at,13,2,Antolohiya ng mga Piling Nagwaging Akda Dekada 80.txt.noBlank.noHex.convHTML.tok.cleaned,0.69,True
+Democratic Restoration & Constitutional Filipino Era,2,ni simon,117,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,si simon,98,2,100year,0.99,True
+Democratic Restoration & Constitutional Filipino Era,2,gusto kong,97,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.85,True
+Democratic Restoration & Constitutional Filipino Era,2,ni tano,97,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,kung ano,87,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+Democratic Restoration & Constitutional Filipino Era,2,sabi ni,78,2,100year,0.78,True
+Democratic Restoration & Constitutional Filipino Era,2,ni julio,69,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,kung bakit,67,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.87,True
+Democratic Restoration & Constitutional Filipino Era,2,gusto ko,63,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.86,True
+Democratic Restoration & Constitutional Filipino Era,2,ka tindeng,62,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,sa buhay,61,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.83,True
+Democratic Restoration & Constitutional Filipino Era,2,ano ang,61,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Democratic Restoration & Constitutional Filipino Era,2,tiyak na,60,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.95,True
+Democratic Restoration & Constitutional Filipino Era,2,si tano,60,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,sa maynila,57,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.77,True
+Democratic Restoration & Constitutional Filipino Era,2,sa loob,57,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.59,True
+Democratic Restoration & Constitutional Filipino Era,2,san roque,57,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,si julio,56,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,ni sikat,53,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,mga taong,52,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.93,True
+Democratic Restoration & Constitutional Filipino Era,2,sa bahay,52,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.58,True
+Democratic Restoration & Constitutional Filipino Era,2,ayaw ko,52,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Democratic Restoration & Constitutional Filipino Era,2,kahit na,51,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.94,True
+Democratic Restoration & Constitutional Filipino Era,2,tungkol sa,50,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.6,True
+Democratic Restoration & Constitutional Filipino Era,2,mga tao,48,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Democratic Restoration & Constitutional Filipino Era,2,ni pol,46,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,2,kung sino,45,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.78,True
+Democratic Restoration & Constitutional Filipino Era,2,sa labas,45,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.67,True
+Democratic Restoration & Constitutional Filipino Era,2,kung saan,44,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.65,True
+Democratic Restoration & Constitutional Filipino Era,2,iba pang,44,2,100year,0.52,True
+Democratic Restoration & Constitutional Filipino Era,3,kung ano ang,41,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.8,True
+Democratic Restoration & Constitutional Filipino Era,3,sa loob ng,37,2,100year,0.54,True
+Democratic Restoration & Constitutional Filipino Era,3,ni tano ang,36,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,sa pamamagitan ng,32,2,100year,0.75,True
+Democratic Restoration & Constitutional Filipino Era,3,sa harap ng,28,2,100year,0.89,True
+Democratic Restoration & Constitutional Filipino Era,3,sa boarding house,27,1,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,hindi ko alam,25,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.92,True
+Democratic Restoration & Constitutional Filipino Era,3,ni simon ang,25,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,sa san roque,25,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,ni ka tindeng,23,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,sa labas ng,22,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.64,True
+Democratic Restoration & Constitutional Filipino Era,3,sa tabi ng,21,2,100year,0.81,True
+Democratic Restoration & Constitutional Filipino Era,3,sa pagitan ng,21,2,100year,0.57,True
+Democratic Restoration & Constitutional Filipino Era,3,sa kabila ng,20,2,100year,0.75,True
+Democratic Restoration & Constitutional Filipino Era,3,kung sino ang,20,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.75,True
+Democratic Restoration & Constitutional Filipino Era,3,sa likod ng,19,2,100year,0.63,True
+Democratic Restoration & Constitutional Filipino Era,3,kuko ng liwanag,19,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,kahit na paano,19,1,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,sa mga kuko,19,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,mga kuko ng,19,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,ng mga tao,19,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.74,True
+Democratic Restoration & Constitutional Filipino Era,3,ang mga tao,18,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.72,True
+Democratic Restoration & Constitutional Filipino Era,3,ang laman ng,18,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.89,True
+Democratic Restoration & Constitutional Filipino Era,3,sa tapat ng,17,2,100year,0.76,True
+Democratic Restoration & Constitutional Filipino Era,3,at iba pang,16,2,100year,0.88,True
+Democratic Restoration & Constitutional Filipino Era,3,sa gitna ng,16,2,100year,0.88,True
+Democratic Restoration & Constitutional Filipino Era,3,ng mga taong,16,1,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,ni julio sa,16,1,100year,1.0,True
+Democratic Restoration & Constitutional Filipino Era,3,tulad ng dati,15,2,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,0.93,True
+Democratic Restoration & Constitutional Filipino Era,3,ang aking mata,15,1,tutubi april 28.txt.noBlank.noHex.convHTML.tok.cleaned,1.0,True
+Rise of Digital Communication Era,2,sinabi ni,111,6,gma,0.86,True
+Rise of Digital Communication Era,2,mga tao,99,6,google_books,0.59,True
+Rise of Digital Communication Era,2,si batas,95,1,youtube,1.0,True
+Rise of Digital Communication Era,2,ni batas,89,1,youtube,1.0,True
+Rise of Digital Communication Era,2,tang ina,87,1,youtube,1.0,True
+Rise of Digital Communication Era,2,college of,81,1,wikipedia,1.0,True
+Rise of Digital Communication Era,2,kung saan,80,5,wikipedia,0.43,False
+Rise of Digital Communication Era,2,ayon kay,79,4,gma,0.89,True
+Rise of Digital Communication Era,2,ayon sa,76,5,gma,0.51,True
+Rise of Digital Communication Era,2,tungkol sa,74,4,gma,0.59,True
+Rise of Digital Communication Era,2,bahagi ng,71,5,wikipedia,0.46,False
+Rise of Digital Communication Era,2,ni zaito,64,1,youtube,1.0,True
+Rise of Digital Communication Era,2,likod ni,64,1,youtube,1.0,True
+Rise of Digital Communication Era,2,sa pamamagitan,62,4,wikipedia,0.61,True
+Rise of Digital Communication Era,2,pamamagitan ng,60,4,wikipedia,0.62,True
+Rise of Digital Communication Era,3,sa pamamagitan ng,60,4,wikipedia,0.62,True
+Rise of Digital Communication Era,2,sa loob,59,4,wikipedia,0.34,False
+Rise of Digital Communication Era,2,loob ng,56,5,wikipedia,0.34,False
+Rise of Digital Communication Era,2,ina mo,55,1,youtube,1.0,True
+Rise of Digital Communication Era,2,iba pang,54,4,wikipedia,0.46,False
+Rise of Digital Communication Era,2,ni dello,53,1,youtube,1.0,True
+Rise of Digital Communication Era,2,putang ina,52,1,youtube,1.0,True
+Rise of Digital Communication Era,2,state university,50,1,wikipedia,1.0,True
+Rise of Digital Communication Era,2,sa likod,50,3,youtube,0.92,True
+Rise of Digital Communication Era,3,sa loob ng,50,4,wikipedia,0.36,False
+Rise of Digital Communication Era,2,ni loonie,49,1,youtube,1.0,True
+Rise of Digital Communication Era,2,sa buong,48,5,wikipedia,0.54,True
+Rise of Digital Communication Era,2,bagay na,45,6,google_books,0.58,True
+Rise of Digital Communication Era,2,sa pilipinas,44,3,gma,0.45,False
+Rise of Digital Communication Era,2,ng diyos,43,3,google_books,0.74,True
+Rise of Digital Communication Era,2,walang kwenta,41,1,youtube,1.0,True
+Rise of Digital Communication Era,2,si dello,40,1,youtube,1.0,True
+Rise of Digital Communication Era,3,ito ay nangyari,36,1,google_books,1.0,True
+Rise of Digital Communication Era,3,ay nangyari na,36,1,google_books,1.0,True
+Rise of Digital Communication Era,3,nangyari na na,34,1,google_books,1.0,True
+Rise of Digital Communication Era,3,sa mga tao,31,5,google_books,0.68,True
+Rise of Digital Communication Era,3,ng mga tao,30,6,google_books,0.37,False
+Rise of Digital Communication Era,3,mga bagay na,30,5,google_books,0.63,True
+Rise of Digital Communication Era,3,sa likod ni,29,1,youtube,1.0,True
+Rise of Digital Communication Era,3,sa pagitan ng,28,4,wikipedia,0.75,True
+Rise of Digital Communication Era,3,of the philippines,28,3,gma,0.58,True
+Rise of Digital Communication Era,3,sa ulat ng,27,1,gma,1.0,True
+Rise of Digital Communication Era,3,tang ina mo,27,1,youtube,1.0,True
+Rise of Digital Communication Era,3,nasa likod ni,25,1,youtube,1.0,True
+Rise of Digital Communication Era,3,pangulong gloria macapagal,25,1,gma,1.0,True
+Rise of Digital Communication Era,3,kung ano ang,25,5,100year,0.44,False
+Rise of Digital Communication Era,3,gloria macapagal arroyo,25,1,gma,1.0,True
+Rise of Digital Communication Era,3,ni pangulong gloria,23,1,gma,1.0,True
+Rise of Digital Communication Era,3,sa kabila ng,23,4,gma,0.7,True
+Rise of Digital Communication Era,3,putang ina mo,22,1,youtube,1.0,True
+Rise of Digital Communication Era,3,sa ilalim ng,21,4,gma,0.43,False
+Rise of Digital Communication Era,3,jh cerilles state,21,1,wikipedia,1.0,True
+Rise of Digital Communication Era,3,cerilles state college,21,1,wikipedia,1.0,True
+Rise of Digital Communication Era,3,likod ni dello,20,1,youtube,1.0,True
+Rise of Digital Communication Era,3,bagay na ito,19,3,google_books,0.84,True
+Rise of Digital Communication Era,3,ng department of,18,1,gma,1.0,True
+Rise of Digital Communication Era,3,sa buong mundo,18,4,wikipedia,0.61,True
+Rise of Digital Communication Era,3,bukidnon state university,18,1,wikipedia,1.0,True
+Rise of Digital Communication Era,3,of science and,18,1,wikipedia,1.0,True
+Rise of Digital Communication Era,3,mga sanggunian mga,17,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,2,ng diyos,365,6,google_books,0.98,True
+Digital-Dominant Contemporary Era,2,college of,252,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,2,ng tao,189,6,google_books,0.92,True
+Digital-Dominant Contemporary Era,2,state university,185,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,2,sa diyos,141,3,google_books,0.98,True
+Digital-Dominant Contemporary Era,2,mga tao,135,8,google_books,0.84,True
+Digital-Dominant Contemporary Era,2,gawain ng,121,2,google_books,0.99,True
+Digital-Dominant Contemporary Era,2,ang diyos,114,2,google_books,0.99,True
+Digital-Dominant Contemporary Era,2,university of,91,5,wikipedia,0.96,True
+Digital-Dominant Contemporary Era,2,diyos at,87,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,2,gusto ko,87,7,twitter,0.41,False
+Digital-Dominant Contemporary Era,2,ayon sa,86,9,google_books,0.26,False
+Digital-Dominant Contemporary Era,2,diyos ay,83,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,2,state college,77,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,2,mga salita,76,3,google_books,0.95,True
+Digital-Dominant Contemporary Era,2,ang gawain,75,2,google_books,0.99,True
+Digital-Dominant Contemporary Era,2,kung saan,75,11,wikipedia,0.39,False
+Digital-Dominant Contemporary Era,2,ang tao,75,3,google_books,0.95,True
+Digital-Dominant Contemporary Era,2,tao ay,72,4,google_books,0.93,True
+Digital-Dominant Contemporary Era,2,tunay na,71,7,google_books,0.79,True
+Digital-Dominant Contemporary Era,2,tungkol sa,69,10,google_books,0.59,True
+Digital-Dominant Contemporary Era,2,sa loob,68,11,google_books,0.4,False
+Digital-Dominant Contemporary Era,2,about me,65,1,reddit,1.0,True
+Digital-Dominant Contemporary Era,2,loob ng,64,10,google_books,0.34,False
+Digital-Dominant Contemporary Era,2,diyos ang,62,3,google_books,0.96,True
+Digital-Dominant Contemporary Era,2,tao at,61,3,google_books,0.93,True
+Digital-Dominant Contemporary Era,2,tao na,59,7,google_books,0.87,True
+Digital-Dominant Contemporary Era,2,diyos sa,59,4,google_books,0.96,True
+Digital-Dominant Contemporary Era,2,institute of,58,2,wikipedia,0.98,True
+Digital-Dominant Contemporary Era,3,sa loob ng,57,9,google_books,0.37,False
+Digital-Dominant Contemporary Era,2,tao sa,57,6,google_books,0.9,True
+Digital-Dominant Contemporary Era,3,ng mga tao,55,7,google_books,0.85,True
+Digital-Dominant Contemporary Era,3,ang gawain ng,55,2,google_books,0.98,True
+Digital-Dominant Contemporary Era,3,gawain ng diyos,53,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,university of the,52,4,wikipedia,0.94,True
+Digital-Dominant Contemporary Era,3,ng diyos at,50,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,ng diyos ang,48,2,google_books,0.98,True
+Digital-Dominant Contemporary Era,3,of science and,45,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,ang mga tao,43,5,google_books,0.88,True
+Digital-Dominant Contemporary Era,3,jh cerilles state,42,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,sa pamamagitan ng,42,6,google_books,0.69,True
+Digital-Dominant Contemporary Era,3,cerilles state college,42,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,of the philippines,40,7,wikipedia,0.79,True
+Digital-Dominant Contemporary Era,3,ng diyos sa,38,3,google_books,0.95,True
+Digital-Dominant Contemporary Era,3,science and technology,38,2,wikipedia,0.97,True
+Digital-Dominant Contemporary Era,3,bukidnon state university,36,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,salita ng diyos,36,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,mga bagay na,36,3,google_books,0.78,True
+Digital-Dominant Contemporary Era,3,college of science,34,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,ng diyos ay,34,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,banal na espiritu,33,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,ama computer college,33,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,mindanao state university,32,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,mga salita ng,31,2,google_books,0.97,True
+Digital-Dominant Contemporary Era,3,western mindanao state,30,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,external studies unit,30,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,ang diyos ay,29,1,google_books,1.0,True
+Digital-Dominant Contemporary Era,3,negros oriental state,28,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,institute of technology,27,1,wikipedia,1.0,True
+Digital-Dominant Contemporary Era,3,kung ano ang,27,6,google_books,0.59,True
