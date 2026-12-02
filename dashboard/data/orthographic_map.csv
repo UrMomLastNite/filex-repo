@@ -1,0 +1,25 @@
+rule,ilao_guevara_rule,older,modern,change,used_in
+c → k,1 (‹c› vs ‹k›),cung,kung,c → k,frequency
+c → k,1 (‹c› vs ‹k›),caniyang,kaniyang;kanyang,c → k,frequency
+c → k,1 (‹c› vs ‹k›),casaysayan,kasaysayan,c → k,frequency
+c → k,1 (‹c› vs ‹k›),aco,ako,c → k,frequency
+c → k,1 (‹c› vs ‹k›),caya,kaya,c → k,frequency
+c → k,1 (‹c› vs ‹k›),anac,anak,c → k,anchor words
+c → k,1 (‹c› vs ‹k›),caibigan,kaibigan,c → k,anchor words; homographs
+c → k,1 (‹c› vs ‹k›) and 28 (‹w› vs ‹u›),catauan,katawan,"c → k, u → w",anchor words
+c → k,1 (‹c› vs ‹k›),mucha,mukha,c → k,homographs
+qu → k,24 (‹qui› vs ‹ki›),lalaqui,lalaki,qu → k,homographs
+qu → k,"close to 24 (‹que› here, not ‹qui›)",querida,kerida,qu → k,anchor words
+u → w,28 (‹w› vs ‹u›),ualang,walang,u → w,frequency
+u → w,28 (‹w› vs ‹u›); ‹ou› → ‹u› not listed,houag,huwag,"ou → u, u → w",frequency
+o → w,not listed,arao,araw,o → w,frequency; anchor words; homographs
+dropped u,not listed,tauo,tao,dropped u,frequency; anchor words
+dropped u,not listed,tauon,taon,dropped u,anchor words
+i → y,not listed,buhai,buhay,i → y,anchor words
+i → y,not listed,baian,bayan,i → y,anchor words
+i → y,not listed,bahai,bahay,i → y,anchor words
+io → iyo,13 (‹iyo› vs ‹io›),dios,diyos,i → iy,frequency
+i → e,11 (‹i› vs ‹e›),babai,babae,i → e,anchor words
+e → i,11 (‹i› vs ‹e›),seguro,siguro,e → i,anchor words
+ye → e,not listed,babaye,babae,ye → e,anchor words
+manga → mga,not listed,manga,mga,manga → mga,frequency

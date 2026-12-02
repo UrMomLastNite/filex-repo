@@ -1,0 +1,148 @@
+anchor,era,era_order,label,kind,similarity,forms,x,y,projection,lookalikes
+papel,American Colonial Era,0,papel (American Colonial),target,1.0,papel,270.2275,-86.7708,tsne,removed
+papel,American Colonial Era,0,sobre,neighbour,0.713,,384.2159,-18.3405,tsne,removed
+papel,American Colonial Era,0,tiklop,neighbour,0.711,,393.4207,-112.2725,tsne,removed
+papel,American Colonial Era,0,tarheta,neighbour,0.698,,480.6117,-69.5544,tsne,removed
+papel,American Colonial Era,0,bulsa,neighbour,0.698,,422.757,-236.7774,tsne,removed
+papel,American Colonial Era,0,lapis,neighbour,0.697,,310.921,-221.85,tsne,removed
+papel,American Colonial Era,0,billete,neighbour,0.695,,452.5329,48.023,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,papel (Martial Law),target,1.0,papel,112.095,-127.0896,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,susulat,neighbour,0.532,,-78.8829,316.4253,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,pambili,neighbour,0.53,,179.6389,40.0098,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,lapis,neighbour,0.521,,-19.0281,-31.6095,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,tela,neighbour,0.517,,-268.9966,-302.2744,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,telang,neighbour,0.512,,-195.9332,-298.7899,tsne,removed
+papel,Martial Law Years & Bilingual Policy Era,1,pagsusulat,neighbour,0.507,,3.5974,-288.5764,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,papel (Contemporary),target,1.0,papel,-116.361,48.6027,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,bolpen,neighbour,0.762,,-157.3913,-34.0905,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,libro,neighbour,0.761,,-215.3306,103.0802,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,kapirasong,neighbour,0.736,,-51.2912,132.3194,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,kasulatang,neighbour,0.731,,-232.3055,199.1697,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,masulatan,neighbour,0.723,,-359.8139,192.341,tsne,removed
+papel,Digital-Dominant Contemporary Era,2,nasulatan,neighbour,0.718,,-318.902,262.5198,tsne,removed
+tao,American Colonial Era,0,tao (American Colonial),target,1.0,tao+tauo,-59.235,16.088,tsne,removed
+tao,American Colonial Era,0,sino-sino,neighbour,0.523,,-32.7977,71.8431,tsne,removed
+tao,American Colonial Era,0,signos,neighbour,0.509,,-40.0535,-22.4929,tsne,removed
+tao,American Colonial Era,0,tacsl,neighbour,0.503,,-45.1074,-34.9078,tsne,removed
+tao,American Colonial Era,0,sugalan,neighbour,0.503,,-16.8075,-34.3381,tsne,removed
+tao,American Colonial Era,0,tauhan,neighbour,0.496,,-7.6667,-17.7458,tsne,removed
+tao,American Colonial Era,0,tawo'y,neighbour,0.485,,-56.3578,-25.7783,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,tao (Martial Law),target,1.0,tao,28.1451,21.4819,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,hayop,neighbour,0.561,,25.4154,34.5288,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,tanikalang,neighbour,0.496,,29.5775,-2.0045,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,dakila,neighbour,0.49,,39.4286,-37.8634,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,taniw,neighbour,0.49,,14.4283,-1.7166,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,taksi,neighbour,0.484,,-18.683,82.6492,tsne,removed
+tao,Martial Law Years & Bilingual Policy Era,1,dakilang,neighbour,0.473,,43.8646,-27.4586,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,tao (Contemporary),target,1.0,tao+tauo,-43.528,32.7965,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,nilalang,neighbour,0.734,,-54.8567,39.8521,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,babae,neighbour,0.705,,-19.8394,50.631,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,lalaki,neighbour,0.699,,-24.1229,39.5463,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,nakasalamuhang,neighbour,0.693,,-41.0446,54.4398,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,mamamayan,neighbour,0.693,,-24.6043,5.9673,tsne,removed
+tao,Digital-Dominant Contemporary Era,2,mamayan,neighbour,0.692,,-36.3411,4.9982,tsne,removed
+siguro,American Colonial Era,0,siguro (American Colonial),target,1.0,siguro,33.5826,-65.124,tsne,removed
+siguro,American Colonial Era,0,komare,neighbour,0.792,,37.0441,-47.3484,tsne,removed
+siguro,American Colonial Era,0,komareng,neighbour,0.784,,24.5638,-38.9156,tsne,removed
+siguro,American Colonial Era,0,pareng,neighbour,0.75,,35.2041,-22.8267,tsne,removed
+siguro,American Colonial Era,0,komusta,neighbour,0.714,,47.155,-83.683,tsne,removed
+siguro,American Colonial Era,0,kumpareng,neighbour,0.714,,20.3028,-19.4951,tsne,removed
+siguro,American Colonial Era,0,ire,neighbour,0.71,,52.7898,-36.0907,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,siguro (Martial Law),target,1.0,siguro,-19.9985,-49.9119,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,sine,neighbour,0.562,,-26.75,-31.3854,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,maestro,neighbour,0.561,,2.9768,-46.9854,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,attorney,neighbour,0.554,,56.0121,-61.9296,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,tin-edyer,neighbour,0.551,,-17.1847,-74.4048,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,cotabato,neighbour,0.547,,11.6416,-82.9276,tsne,removed
+siguro,Martial Law Years & Bilingual Policy Era,1,puro,neighbour,0.545,,-39.5118,-60.89,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,siguro (Contemporary),target,1.0,siguro+seguro,10.3611,76.0865,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,yata,neighbour,0.746,,15.4991,92.7868,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,ata,neighbour,0.71,,2.181,97.1866,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,kasi,neighbour,0.695,,-19.5396,70.1976,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,eh,neighbour,0.683,,-9.3524,60.2408,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,diba,neighbour,0.682,,2.6746,48.9661,tsne,removed
+siguro,Digital-Dominant Contemporary Era,2,talaga,neighbour,0.675,,-20.7049,86.9214,tsne,removed
+bayan,American Colonial Era,0,bayan (American Colonial),target,1.0,bayan,-13.1476,-12.2141,tsne,removed
+bayan,American Colonial Era,0,lalawigan,neighbour,0.707,,-14.4794,-21.8149,tsne,removed
+bayan,American Colonial Era,0,manirahan,neighbour,0.689,,-7.2156,-28.5733,tsne,removed
+bayan,American Colonial Era,0,digmaan,neighbour,0.683,,-10.9086,-3.0293,tsne,removed
+bayan,American Colonial Era,0,lupan,neighbour,0.675,,-21.5487,-11.3612,tsne,removed
+bayan,American Colonial Era,0,sakop,neighbour,0.669,,-8.6143,6.1296,tsne,removed
+bayan,American Colonial Era,0,pamanahan,neighbour,0.666,,-14.8591,-30.3271,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,bayan (Martial Law),target,1.0,bayan,-23.9053,1.2327,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,bansa,neighbour,0.55,,-4.6111,-13.4483,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,pamilyang,neighbour,0.519,,20.5119,13.1053,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,sakahan,neighbour,0.469,,35.1249,14.8641,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,kahayupan,neighbour,0.469,,36.0695,8.5245,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,kakahuyan,neighbour,0.467,,-44.37,4.8491,tsne,removed
+bayan,Martial Law Years & Bilingual Policy Era,1,duyan,neighbour,0.467,,-42.6625,-0.516,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,bayan (Contemporary),target,1.0,bayan,10.7029,-10.6574,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,kaban,neighbour,0.762,,16.1187,-14.9102,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,kaunlaran,neighbour,0.735,,4.1021,-0.5529,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,kinasasakupan,neighbour,0.733,,19.9166,2.8846,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,paghahalal,neighbour,0.725,,19.4077,-4.2248,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,kaunlarang,neighbour,0.722,,9.2921,2.2992,tsne,removed
+bayan,Digital-Dominant Contemporary Era,2,serbisyon,neighbour,0.722,,25.6772,-8.0808,tsne,removed
+panahon,American Colonial Era,0,panahon (American Colonial),target,1.0,panahon,28.2161,-5.1734,tsne,removed
+panahon,American Colonial Era,0,pamumuhay,neighbour,0.581,,30.2092,20.5993,tsne,removed
+panahon,American Colonial Era,0,mabubuhay,neighbour,0.574,,58.8708,31.6421,tsne,removed
+panahon,American Colonial Era,0,baubuhay,neighbour,0.572,,45.4461,30.2673,tsne,removed
+panahon,American Colonial Era,0,búhay,neighbour,0.563,,38.4209,47.4553,tsne,removed
+panahon,American Colonial Era,0,mabuhay,neighbour,0.546,,57.9787,19.7484,tsne,removed
+panahon,American Colonial Era,0,uhay,neighbour,0.542,,34.4334,34.6194,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,panahon (Martial Law),target,1.0,panahon,-45.8669,-13.959,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,muhon,neighbour,0.546,,-58.7659,-11.8717,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,digmaang,neighbour,0.528,,-31.8973,15.1013,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,tiburcio,neighbour,0.494,,-64.0141,-0.9464,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,ligalig,neighbour,0.48,,-33.9513,-23.4473,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,digma,neighbour,0.477,,-24.8657,21.7242,tsne,removed
+panahon,Martial Law Years & Bilingual Policy Era,1,baon,neighbour,0.468,,-61.0909,-27.6837,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,panahon (Contemporary),target,1.0,panahon,12.7498,-17.9425,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,nagdaan,neighbour,0.745,,18.746,-30.3045,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,kalakarang,neighbour,0.736,,-0.0377,-9.5988,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,pagkatanto,neighbour,0.736,,-4.444,-20.6622,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,paglipas,neighbour,0.726,,6.0124,-32.9696,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,taglamig,neighbour,0.72,,-7.3558,-47.4155,tsne,removed
+panahon,Digital-Dominant Contemporary Era,2,tag-init,neighbour,0.717,,4.0135,-49.949,tsne,removed
+kaibigan,American Colonial Era,0,kaibigan (American Colonial),target,1.0,kaibigan+caibigan,17.2751,19.0456,tsne,removed
+kaibigan,American Colonial Era,0,katipan,neighbour,0.654,,16.5813,5.5545,tsne,removed
+kaibigan,American Colonial Era,0,kakilala,neighbour,0.635,,24.0804,38.1023,tsne,removed
+kaibigan,American Colonial Era,0,kasamahan,neighbour,0.627,,45.4756,16.4306,tsne,removed
+kaibigan,American Colonial Era,0,pakisamahan,neighbour,0.611,,40.0301,2.4032,tsne,removed
+kaibigan,American Colonial Era,0,kasama,neighbour,0.611,,51.9189,31.0612,tsne,removed
+kaibigan,American Colonial Era,0,kasama-sama,neighbour,0.608,,40.2833,30.5363,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,kaibigan (Martial Law),target,1.0,kaibigan,-16.8925,14.8066,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,kamag-anak,neighbour,0.568,,-40.9856,-36.217,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,biyenan,neighbour,0.522,,33.5329,-12.9093,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,albino,neighbour,0.504,,-13.4208,-13.8278,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,suliranin,neighbour,0.499,,-1.7978,-24.7864,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,kamag-aaral,neighbour,0.485,,-42.936,-47.4174,tsne,removed
+kaibigan,Martial Law Years & Bilingual Policy Era,1,demanda,neighbour,0.481,,-9.0931,38.0696,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,kaibigan (Contemporary),target,1.0,kaibigan,-46.9453,-7.4794,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,kababata,neighbour,0.802,,-38.2072,6.0996,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,pinsan,neighbour,0.793,,-50.6572,6.9854,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,kapatid,neighbour,0.785,,-31.1866,-8.0747,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,tropa,neighbour,0.782,,-76.5391,-4.4315,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,bespren,neighbour,0.764,,-63.3652,-12.2387,tsne,removed
+kaibigan,Digital-Dominant Contemporary Era,2,kaklase,neighbour,0.757,,-64.1055,9.5121,tsne,removed
+araw,American Colonial Era,0,araw (American Colonial),target,1.0,araw+arao,-27.3596,-54.8009,tsne,removed
+araw,American Colonial Era,0,buwan,neighbour,0.672,,-22.0065,-79.1181,tsne,removed
+araw,American Colonial Era,0,linggo,neighbour,0.67,,3.8268,-58.9945,tsne,removed
+araw,American Colonial Era,0,buwan-buwan,neighbour,0.652,,-30.9676,-91.3621,tsne,removed
+araw,American Colonial Era,0,linggong,neighbour,0.614,,18.2564,-60.7367,tsne,removed
+araw,American Colonial Era,0,buwang,neighbour,0.608,,-14.0735,-98.6807,tsne,removed
+araw,American Colonial Era,0,sisikat,neighbour,0.604,,-41.9811,-26.7676,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,araw (Martial Law),target,1.0,araw,11.1346,29.1716,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,linggo,neighbour,0.543,,53.7764,20.7844,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,linggoy,neighbour,0.523,,67.1904,18.7077,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,sabado,neighbour,0.513,,42.3886,61.2696,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,sarap,neighbour,0.502,,-19.2429,82.2926,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,samonte,neighbour,0.486,,29.3624,67.9884,tsne,removed
+araw,Martial Law Years & Bilingual Policy Era,1,masarap,neighbour,0.478,,-31.6948,87.5752,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,araw (Contemporary),target,1.0,araw+arao,-22.198,-9.9529,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,buwan,neighbour,0.792,,-1.8327,-15.2462,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,linggo,neighbour,0.787,,2.4034,3.9675,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,gabi,neighbour,0.72,,-27.8862,23.0838,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,umaga,neighbour,0.716,,-42.0524,18.4921,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,linggong,neighbour,0.711,,16.6721,-22.0887,tsne,removed
+araw,Digital-Dominant Contemporary Era,2,lingo,neighbour,0.707,,18.3957,-1.4914,tsne,removed

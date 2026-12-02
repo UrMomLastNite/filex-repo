@@ -1,0 +1,110 @@
+﻿word,era,lines_checked,duplicates_excluded,senses,main_sense,main_share_pct
+araw,The Philippines in the 19th Century,15,0,day 12; sun 3,day,80
+araw,Era of Reform and Revolution,29,1,day 24; sun 3; unclear 2,day,83
+araw,American Colonial Era,30,0,day 27; sun 3,day,90
+araw,Commonwealth,15,0,day 14; sun 1,day,93
+araw,Japanese Occupation,15,0,sun 9; day 6,sun,60
+araw,Postwar & National Language Development Era,15,0,day 14; sun 1,day,93
+araw,Martial Law Years & Bilingual Policy Era,15,0,day 12; sun 2; unclear 1,day,80
+araw,Democratic Restoration & Constitutional Filipino Era,15,0,sun 8; day 7,sun,53
+araw,Rise of Digital Communication Era,15,0,day 8; sun 7,day,53
+araw,Digital-Dominant Contemporary Era,15,0,day 15,day,100
+ate,Era of Reform and Revolution,1,0,sister 1,sister,100
+ate,American Colonial Era,11,4,sister 11,sister,100
+ate,Commonwealth,3,2,sister 3,sister,100
+ate,Japanese Occupation,8,7,sister 8,sister,100
+ate,Postwar & National Language Development Era,1,5,sister 1,sister,100
+ate,Martial Law Years & Bilingual Policy Era,13,2,sister 13,sister,100
+ate,Rise of Digital Communication Era,15,0,sister 15,sister,100
+ate,Digital-Dominant Contemporary Era,15,0,sister 15,sister,100
+bata,The Philippines in the 19th Century,2,0,child 2,child,100
+bata,Era of Reform and Revolution,13,2,child 13,child,100
+bata,American Colonial Era,14,1,child 13; robe 1,child,93
+bata,Commonwealth,15,0,child 15,child,100
+bata,Japanese Occupation,13,2,child 13,child,100
+bata,Postwar & National Language Development Era,15,0,child 15,child,100
+bata,Martial Law Years & Bilingual Policy Era,15,0,child 14; unclear 1,child,93
+bata,Democratic Restoration & Constitutional Filipino Era,14,1,child 14,child,100
+bata,Rise of Digital Communication Era,15,0,child 15,child,100
+bata,Digital-Dominant Contemporary Era,15,0,child 15,child,100
+gabi,The Philippines in the 19th Century,15,0,night 15,night,100
+gabi,Era of Reform and Revolution,13,2,night 13,night,100
+gabi,American Colonial Era,15,0,night 15,night,100
+gabi,Commonwealth,15,0,night 15,night,100
+gabi,Japanese Occupation,14,1,night 14,night,100
+gabi,Postwar & National Language Development Era,15,0,night 15,night,100
+gabi,Martial Law Years & Bilingual Policy Era,15,0,night 15,night,100
+gabi,Democratic Restoration & Constitutional Filipino Era,15,0,night 15,night,100
+gabi,Rise of Digital Communication Era,15,0,night 15,night,100
+gabi,Digital-Dominant Contemporary Era,15,0,night 14; unclear 1,night,93
+hapon,The Philippines in the 19th Century,13,1,afternoon 13,afternoon,100
+hapon,Era of Reform and Revolution,11,4,afternoon 11,afternoon,100
+hapon,American Colonial Era,15,0,afternoon 15,afternoon,100
+hapon,Commonwealth,14,1,afternoon 14,afternoon,100
+hapon,Japanese Occupation,9,6,afternoon 9,afternoon,100
+hapon,Postwar & National Language Development Era,15,0,afternoon 8; japanese 7,afternoon,53
+hapon,Martial Law Years & Bilingual Policy Era,15,0,japanese 10; afternoon 5,japanese,67
+hapon,Democratic Restoration & Constitutional Filipino Era,13,2,afternoon 9; japanese 4,afternoon,69
+hapon,Rise of Digital Communication Era,15,0,japanese 7; afternoon 7; unclear 1,japanese,47
+hapon,Digital-Dominant Contemporary Era,15,0,afternoon 11; japanese 4,afternoon,73
+lalaki,The Philippines in the 19th Century,5,0,male 5,male,100
+lalaki,Era of Reform and Revolution,26,4,male 26,male,100
+lalaki,American Colonial Era,29,1,male 29,male,100
+lalaki,Commonwealth,15,0,male 15,male,100
+lalaki,Japanese Occupation,12,3,male 12,male,100
+lalaki,Postwar & National Language Development Era,15,0,male 14; grow 1,male,93
+lalaki,Martial Law Years & Bilingual Policy Era,14,1,male 14,male,100
+lalaki,Democratic Restoration & Constitutional Filipino Era,14,1,male 14,male,100
+lalaki,Rise of Digital Communication Era,15,0,male 15,male,100
+lalaki,Digital-Dominant Contemporary Era,15,0,male 15,male,100
+manga,Era of Reform and Revolution,15,0,plural 14; unclear 1,plural,93
+manga,American Colonial Era,15,0,plural 15,plural,100
+manga,Commonwealth,15,0,plural 15,plural,100
+manga,Rise of Digital Communication Era,6,2,comics 2; plural 2; unclear 1; other 1,comics,33
+manga,Digital-Dominant Contemporary Era,15,0,plural 8; other 2; comics 2; mango 2; unclear 1,plural,53
+me,Era of Reform and Revolution,2,0,other 2,other,100
+me,American Colonial Era,14,1,other 13; english 1,other,93
+me,Commonwealth,7,2,other 6; unclear 1,other,86
+me,Postwar & National Language Development Era,12,3,may 10; other 2,may,83
+me,Martial Law Years & Bilingual Policy Era,15,0,may 15,may,100
+me,Democratic Restoration & Constitutional Filipino Era,15,0,may 14; english 1,may,93
+me,Rise of Digital Communication Era,14,1,english 8; may 5; other 1,english,57
+me,Digital-Dominant Contemporary Era,15,0,english 14; may 1,english,93
+mukha,Era of Reform and Revolution,3,0,face 3,face,100
+mukha,American Colonial Era,28,2,face 28,face,100
+mukha,Commonwealth,15,0,face 15,face,100
+mukha,Japanese Occupation,13,2,face 13,face,100
+mukha,Postwar & National Language Development Era,15,0,face 15,face,100
+mukha,Martial Law Years & Bilingual Policy Era,14,1,face 14,face,100
+mukha,Democratic Restoration & Constitutional Filipino Era,15,0,face 13; seems 2,face,87
+mukha,Rise of Digital Communication Era,15,0,face 14; seems 1,face,93
+mukha,Digital-Dominant Contemporary Era,15,0,face 15,face,100
+panahon,The Philippines in the 19th Century,15,0,time 12; weather 3,time,80
+panahon,Era of Reform and Revolution,13,2,time 12; weather 1,time,92
+panahon,American Colonial Era,14,1,time 12; weather 2,time,86
+panahon,Commonwealth,15,0,time 14; weather 1,time,93
+panahon,Japanese Occupation,13,2,time 11; weather 2,time,85
+panahon,Postwar & National Language Development Era,14,1,time 12; weather 2,time,86
+panahon,Martial Law Years & Bilingual Policy Era,14,1,time 10; weather 3; unclear 1,time,71
+panahon,Democratic Restoration & Constitutional Filipino Era,15,0,time 14; weather 1,time,93
+panahon,Rise of Digital Communication Era,15,0,time 14; other 1,time,93
+panahon,Digital-Dominant Contemporary Era,15,0,time 15,time,100
+tubo,Era of Reform and Revolution,8,0,native 5; pipe 2; growth 1,native,62
+tubo,American Colonial Era,15,0,native 7; sugarcane 4; profit 2; growth 1; pipe 1,native,47
+tubo,Commonwealth,6,4,profit 4; native 2,profit,67
+tubo,Japanese Occupation,1,0,native 1,native,100
+tubo,Postwar & National Language Development Era,12,3,profit 7; sugarcane 3; native 2,profit,58
+tubo,Martial Law Years & Bilingual Policy Era,12,3,pipe 6; profit 3; sugarcane 3,pipe,50
+tubo,Democratic Restoration & Constitutional Filipino Era,9,6,pipe 5; profit 2; growth 2,pipe,56
+tubo,Rise of Digital Communication Era,14,1,sugarcane 5; native 3; pipe 3; profit 3,sugarcane,36
+tubo,Digital-Dominant Contemporary Era,7,0,pipe 6; unclear 1,pipe,86
+wika,Era of Reform and Revolution,1,0,unclear 1,unclear,100
+wika,American Colonial Era,15,0,said 14; language 1,said,93
+wika,Commonwealth,15,0,said 14; language 1,said,93
+wika,Japanese Occupation,15,0,said 14; language 1,said,93
+wika,Postwar & National Language Development Era,15,0,said 14; language 1,said,93
+wika,Martial Law Years & Bilingual Policy Era,15,0,said 7; language 7; unclear 1,said,47
+wika,Democratic Restoration & Constitutional Filipino Era,13,2,said 11; language 2,said,85
+wika,Rise of Digital Communication Era,15,0,language 11; said 4,language,73
+wika,Digital-Dominant Contemporary Era,13,0,language 8; said 5,language,62
+DRAFT: sense tags still under review. Yellow rows in each word tab are marked 'check'. Sample: up to 15 random sentences per word per era from clean_texts (before OCR repair); duplicates excluded from Summary counts.,,,,,,

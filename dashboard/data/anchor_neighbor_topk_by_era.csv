@@ -1,0 +1,731 @@
+AnchorGroup,Era,CanonicalAnchor,NeighborWord,Similarity
+same,Era of Reform and Revolution,anak,manacanac,0.6533359289169312
+same,Era of Reform and Revolution,anak,pagcupas,0.6471720337867737
+same,Era of Reform and Revolution,anak,cabugtungan,0.643417239189148
+same,Era of Reform and Revolution,anak,macaoui,0.6185190081596375
+same,Era of Reform and Revolution,anak,caruc-haa,0.615181565284729
+same,Era of Reform and Revolution,buhay,quitil,0.5616257786750793
+same,Era of Reform and Revolution,buhay,panlagot,0.5577958226203918
+same,Era of Reform and Revolution,buhay,buhad,0.5564017295837402
+same,Era of Reform and Revolution,buhay,nalagot,0.55539870262146
+same,Era of Reform and Revolution,buhay,nala-lagac,0.5531988143920898
+same,Era of Reform and Revolution,araw,icaanim,0.6193668842315674
+same,Era of Reform and Revolution,araw,icadalauang,0.6082633137702942
+same,Era of Reform and Revolution,araw,bouan,0.6032186150550842
+same,Era of Reform and Revolution,araw,tacda,0.6026433110237122
+same,Era of Reform and Revolution,araw,bouang,0.5968385934829712
+same,Era of Reform and Revolution,tubig,buluwk,0.6063650250434875
+same,Era of Reform and Revolution,tubig,lulog,0.5925568342208862
+same,Era of Reform and Revolution,tubig,mati-timbulang,0.5882614850997925
+same,Era of Reform and Revolution,tubig,toong,0.5747439861297607
+same,Era of Reform and Revolution,tubig,namumukd,0.5656495094299316
+same,Era of Reform and Revolution,langit,matingcalang,0.6056652665138245
+same,Era of Reform and Revolution,langit,matingcala,0.597457230091095
+same,Era of Reform and Revolution,langit,niyuyurac,0.5848151445388794
+same,Era of Reform and Revolution,langit,payurac,0.5826470851898193
+same,Era of Reform and Revolution,langit,lang,0.5519646406173706
+same,Era of Reform and Revolution,gabi,gabi'y,0.6122520565986633
+same,Era of Reform and Revolution,gabi,gabit,0.5794554948806763
+same,Era of Reform and Revolution,gabi,padilim,0.5780598521232605
+same,Era of Reform and Revolution,gabi,lumiligao,0.5546606183052063
+same,Era of Reform and Revolution,gabi,bucsan,0.548527717590332
+same,Era of Reform and Revolution,katawan,catauang,0.6846200823783875
+same,Era of Reform and Revolution,katawan,cataua'y,0.6576259136199951
+same,Era of Reform and Revolution,katawan,cataua,0.6309742331504822
+same,Era of Reform and Revolution,katawan,cacatauanin,0.6218152642250061
+same,Era of Reform and Revolution,katawan,ihauan,0.6191346049308777
+same,Era of Reform and Revolution,taon,taon-taon,0.7784848213195801
+same,Era of Reform and Revolution,taon,taontaon,0.7043933272361755
+same,Era of Reform and Revolution,taon,noviembre,0.6289855241775513
+same,Era of Reform and Revolution,taon,82,0.6225379109382629
+same,Era of Reform and Revolution,taon,icapitong,0.6219800710678101
+changed,Era of Reform and Revolution,tao,tauo'y,0.6850451231002808
+changed,Era of Reform and Revolution,tao,tauong,0.6825591921806335
+changed,Era of Reform and Revolution,tao,catastro,0.6368427276611328
+changed,Era of Reform and Revolution,tao,casmn,0.6286872625350952
+changed,Era of Reform and Revolution,tao,carruage,0.6162434816360474
+changed,Era of Reform and Revolution,babae,babai'y,0.7108544707298279
+changed,Era of Reform and Revolution,babae,babaiy,0.6604310870170593
+changed,Era of Reform and Revolution,babae,babaing,0.6358265280723572
+changed,Era of Reform and Revolution,babae,artistang,0.6356909275054932
+changed,Era of Reform and Revolution,babae,babait,0.6156245470046997
+changed,Era of Reform and Revolution,panahon,panaho,0.6684057116508484
+changed,Era of Reform and Revolution,panahon,pag-aaksay,0.6408735513687134
+changed,Era of Reform and Revolution,panahon,colchon,0.6259214282035828
+changed,Era of Reform and Revolution,panahon,panaho'y,0.6177738308906555
+changed,Era of Reform and Revolution,panahon,mag-aksay,0.6131712198257446
+changed,Era of Reform and Revolution,bayan,bayan-bayan,0.6959655284881592
+changed,Era of Reform and Revolution,bayan,bayang,0.6520501375198364
+changed,Era of Reform and Revolution,bayan,bayann,0.6483911275863647
+changed,Era of Reform and Revolution,bayan,bayan-bayang,0.6176168322563171
+changed,Era of Reform and Revolution,bayan,magkababayan,0.5872536301612854
+changed,Era of Reform and Revolution,kaibigan,maibigan,0.782436192035675
+changed,Era of Reform and Revolution,kaibigan,kaibigang,0.7745994925498962
+changed,Era of Reform and Revolution,kaibigan,naibigan,0.7662447094917297
+changed,Era of Reform and Revolution,kaibigan,mibigan,0.6843116283416748
+changed,Era of Reform and Revolution,kaibigan,caibigang,0.6792322397232056
+changed,Era of Reform and Revolution,bahay,pangbahay,0.6050037145614624
+changed,Era of Reform and Revolution,bahay,kapit-bahay,0.5792800784111023
+changed,Era of Reform and Revolution,bahay,tahanang,0.5533137321472168
+changed,Era of Reform and Revolution,bahay,bahay-par,0.551698625087738
+changed,Era of Reform and Revolution,bahay,tahanan,0.5355268716812134
+same,American Colonial Era,anak,-anak,0.8477746844291687
+same,American Colonial Era,anak,iaanak,0.823230504989624
+same,American Colonial Era,anak,aanak,0.8188842535018921
+same,American Colonial Era,anak,tianak,0.8062711954116821
+same,American Colonial Era,anak,inanak,0.8049183487892151
+same,American Colonial Era,buhay,buhaybuhay,0.9556923508644104
+same,American Colonial Era,buhay,"""buhay",0.9374939203262329
+same,American Colonial Era,buhay,"buhay""",0.9257179498672485
+same,American Colonial Era,buhay,ibuhay,0.9012597799301147
+same,American Colonial Era,buhay,buhay-buhay,0.8908214569091797
+same,American Colonial Era,araw,"araw""",0.9120872020721436
+same,American Colonial Era,araw,arawy,0.8393418192863464
+same,American Colonial Era,araw,arawaraw,0.7819710373878479
+same,American Colonial Era,araw,araw-araw,0.778373122215271
+same,American Colonial Era,araw,araw-arawy,0.7196807265281677
+same,American Colonial Era,tubig,tubigm,0.9108911752700806
+same,American Colonial Era,tubig,maytubig,0.8656718134880066
+same,American Colonial Era,tubig,tubiug,0.8646292686462402
+same,American Colonial Era,tubig,patubig,0.8612042665481567
+same,American Colonial Era,tubig,matubig,0.8324254751205444
+same,American Colonial Era,langit,langitlangitan,0.882082998752594
+same,American Colonial Era,langit,bulangit,0.8571745753288269
+same,American Colonial Era,langit,langitan,0.8515071272850037
+same,American Colonial Era,langit,langi,0.833514392375946
+same,American Colonial Era,langit,may-langit,0.8314685225486755
+same,American Colonial Era,gabi,gabi7,0.9070912599563599
+same,American Colonial Era,gabi,gabigabi,0.9047313332557678
+same,American Colonial Era,gabi,gabipo,0.8774911761283875
+same,American Colonial Era,gabi,gabiy,0.8678921461105347
+same,American Colonial Era,gabi,gabi-gabi,0.8647264242172241
+same,American Colonial Era,gutom,patay-gutom,0.8207163214683533
+same,American Colonial Era,gutom,gútom,0.7597672343254089
+same,American Colonial Era,gutom,mangagugutom,0.7494673132896423
+same,American Colonial Era,gutom,magutom,0.7358764410018921
+same,American Colonial Era,gutom,gtom,0.7343330383300781
+same,American Colonial Era,katawan,katauan,0.8843846917152405
+same,American Colonial Era,katawan,catawan,0.8109577298164368
+same,American Colonial Era,katawan,katauanin,0.8063850402832031
+same,American Colonial Era,katawan,kataway,0.7788453102111816
+same,American Colonial Era,katawan,maykatawan,0.7710310220718384
+same,American Colonial Era,ilog,luglog,0.7581055760383606
+same,American Colonial Era,ilog,tlog,0.7427554130554199
+same,American Colonial Era,ilog,log,0.7422415018081665
+same,American Colonial Era,ilog,irig,0.7312097549438477
+same,American Colonial Era,ilog,bilog,0.7303897142410278
+same,American Colonial Era,taon,taontaon,0.9245243668556213
+same,American Colonial Era,taon,taon-taon,0.8822708129882812
+same,American Colonial Era,taon,taontao,0.8299134969711304
+same,American Colonial Era,taon,taongtao,0.7390820384025574
+same,American Colonial Era,taon,dantaon,0.7320113182067871
+changed,American Colonial Era,tao,taou,0.8112484216690063
+changed,American Colonial Era,tao,taongtao,0.7557238340377808
+changed,American Colonial Era,tao,taontao,0.7546938061714172
+changed,American Colonial Era,tao,taol,0.7336207628250122
+changed,American Colonial Era,tao,atao,0.6924371123313904
+changed,American Colonial Era,babae,babaet,0.9657749533653259
+changed,American Colonial Era,babae,babaey,0.9567296504974365
+changed,American Colonial Era,babae,babaen,0.9213399291038513
+changed,American Colonial Era,babae,babaiy,0.9186208844184875
+changed,American Colonial Era,babae,babae't,0.9149269461631775
+changed,American Colonial Era,panahon,panahonng,0.9442043304443359
+changed,American Colonial Era,panahon,panapanahon,0.9391417503356934
+changed,American Colonial Era,panahon,panaho,0.9279013276100159
+changed,American Colonial Era,panahon,panahog,0.9146509170532227
+changed,American Colonial Era,panahon,panahoy,0.8996586203575134
+changed,American Colonial Era,bayan,bayanbayan,0.948966383934021
+changed,American Colonial Era,bayan,bayan-bayan,0.9040830731391907
+changed,American Colonial Era,bayan,"""bayan",0.8796325325965881
+changed,American Colonial Era,bayan,"bayan""",0.8714417219161987
+changed,American Colonial Era,bayan,bayanan,0.8535252809524536
+changed,American Colonial Era,kaibigan,kaikaibigan,0.9253033995628357
+changed,American Colonial Era,kaibigan,--kaibigan,0.9244123697280884
+changed,American Colonial Era,kaibigan,kaibiganani,0.8877545595169067
+changed,American Colonial Era,kaibigan,kaibiganin,0.8735606074333191
+changed,American Colonial Era,kaibigan,kaibigananya,0.8711020350456238
+changed,American Colonial Era,bahay,bahaybahay,0.9492614269256592
+changed,American Colonial Era,bahay,bahay.,0.943522572517395
+changed,American Colonial Era,bahay,bahay-,0.8845185041427612
+changed,American Colonial Era,bahay,bahay-bahay,0.8827316164970398
+changed,American Colonial Era,bahay,taumbahay,0.846401035785675
+changed,American Colonial Era,papel,papeles,0.8700533509254456
+changed,American Colonial Era,papel,sapapel,0.808273434638977
+changed,American Colonial Era,papel,salaping-papel,0.7411534190177917
+changed,American Colonial Era,papel,panyoleta,0.7332185506820679
+changed,American Colonial Era,papel,sobre,0.7134959697723389
+changed,American Colonial Era,siguro,sigurung-siguro,0.9161981344223022
+changed,American Colonial Era,siguro,siguroy,0.8955628275871277
+changed,American Colonial Era,siguro,sisiguro,0.8636756539344788
+changed,American Colonial Era,siguro,sigurong,0.8460882306098938
+changed,American Colonial Era,siguro,sigurdo,0.8221937417984009
+same,Commonwealth,anak,magulang,0.5953202843666077
+same,Commonwealth,anak,inianak,0.5885606408119202
+same,Commonwealth,anak,kaanak,0.5818526744842529
+same,Commonwealth,anak,ipahintulot,0.5814424157142639
+same,Commonwealth,anak,kaisa-isanganak,0.5641487240791321
+same,Commonwealth,buhay,buhayin,0.6659365892410278
+same,Commonwealth,buhay,bumubuhay,0.6481308937072754
+same,Commonwealth,buhay,ibinubuhay,0.6314646601676941
+same,Commonwealth,buhay,bubay-buhay,0.615851879119873
+same,Commonwealth,buhay,luhay,0.614605188369751
+same,Commonwealth,araw,linggo,0.5986788868904114
+same,Commonwealth,araw,226,0.571372389793396
+same,Commonwealth,araw,228,0.5665079951286316
+same,Commonwealth,araw,paglubog,0.561149001121521
+same,Commonwealth,araw,araw-gabi,0.5606951117515564
+same,Commonwealth,tubig,tubigan,0.7198918461799622
+same,Commonwealth,tubig,yamungmong,0.6855623722076416
+same,Commonwealth,tubig,nanubig,0.6568096876144409
+same,Commonwealth,tubig,linaw,0.6107465624809265
+same,Commonwealth,tubig,lundoy,0.5852100253105164
+same,Commonwealth,langit,langit-langitan,0.8294333219528198
+same,Commonwealth,langit,sumalangit,0.7014139294624329
+same,Commonwealth,langit,nilalangit,0.6519281268119812
+same,Commonwealth,langit,langis,0.646344006061554
+same,Commonwealth,langit,sumasalangit,0.6265857815742493
+same,Commonwealth,gabi,gabi-gabi,0.8469968438148499
+same,Commonwealth,gabi,hatinprgabi,0.7013842463493347
+same,Commonwealth,gabi,gabiy,0.6687887907028198
+same,Commonwealth,gabi,gabinete,0.6604464650154114
+same,Commonwealth,gabi,kadiliman,0.6373657584190369
+same,Commonwealth,katawan,katawa,0.8461045026779175
+same,Commonwealth,katawan,katawanin,0.8299996256828308
+same,Commonwealth,katawan,katawang,0.8140285611152649
+same,Commonwealth,katawan,kataway,0.8099076151847839
+same,Commonwealth,katawan,katatawan,0.7531198859214783
+same,Commonwealth,taon,nataon,0.6136988997459412
+same,Commonwealth,taon,tauntaon,0.6030974388122559
+same,Commonwealth,taon,taong,0.5983785390853882
+same,Commonwealth,taon,anim,0.5820403695106506
+same,Commonwealth,taon,taun-taon,0.5778422951698303
+changed,Commonwealth,tao,taoy,0.62263423204422
+changed,Commonwealth,tao,taot,0.6122826337814331
+changed,Commonwealth,tao,taong,0.5317067503929138
+changed,Commonwealth,tao,gabinlid,0.5181912779808044
+changed,Commonwealth,tao,nagsisipag-ulong,0.5132973790168762
+changed,Commonwealth,babae,babait,0.7628874182701111
+changed,Commonwealth,babae,babaiy,0.7494509816169739
+changed,Commonwealth,babae,babaey,0.7136648893356323
+changed,Commonwealth,babae,babaing,0.6435844898223877
+changed,Commonwealth,babae,pangbabae,0.6222649216651917
+changed,Commonwealth,panahon,panahonng,0.8823440074920654
+changed,Commonwealth,panahon,panaho,0.847551167011261
+changed,Commonwealth,panahon,kapanahon,0.8314774632453918
+changed,Commonwealth,panahon,panahog,0.8042595386505127
+changed,Commonwealth,panahon,panahoy,0.8038731813430786
+changed,Commonwealth,bayan,tibayan,0.6806010007858276
+changed,Commonwealth,bayan,patnubayan,0.6751044392585754
+changed,Commonwealth,bayan,bayang,0.673874020576477
+changed,Commonwealth,bayan,tagabayan,0.6704100370407104
+changed,Commonwealth,bayan,babayan,0.6698567271232605
+changed,Commonwealth,kaibigan,--kaibigan,0.9034959077835083
+changed,Commonwealth,kaibigan,kaibigang,0.8624938726425171
+changed,Commonwealth,kaibigan,magkaibigan,0.7504346966743469
+changed,Commonwealth,kaibigan,nakakaibigan,0.7255635857582092
+changed,Commonwealth,kaibigan,kaibig-ibig,0.6861202120780945
+changed,Commonwealth,bahay,bahaybahayan,0.7098973989486694
+changed,Commonwealth,bahay,pasa-bahay,0.6827558875083923
+changed,Commonwealth,bahay,kalapitbahay,0.6402994394302368
+changed,Commonwealth,bahay,kapitbahay,0.6383953094482422
+changed,Commonwealth,bahay,kasambahay,0.6296050548553467
+changed,Commonwealth,papel,tiniklop,0.6102737784385681
+changed,Commonwealth,papel,itititik,0.6092752814292908
+changed,Commonwealth,papel,bulatlatin,0.6018803119659424
+changed,Commonwealth,papel,kutsarang,0.5914372205734253
+changed,Commonwealth,papel,gagamitan,0.5810899138450623
+same,Japanese Occupation,anak,--anak,0.7637986540794373
+same,Japanese Occupation,anak,pad-leng,0.6067255735397339
+same,Japanese Occupation,anak,pagbubuhatan,0.5796453952789307
+same,Japanese Occupation,anak,gumamot,0.5636642575263977
+same,Japanese Occupation,anak,susulatan,0.5594817996025085
+same,Japanese Occupation,buhay,ibubuhay,0.6717947125434875
+same,Japanese Occupation,buhay,luhay,0.6668769121170044
+same,Japanese Occupation,buhay,mabuhay,0.6106767058372498
+same,Japanese Occupation,buhay,nabubuhay,0.6089850664138794
+same,Japanese Occupation,buhay,ikabubuhay,0.6081953644752502
+same,Japanese Occupation,araw,araw-araw,0.73332679271698
+same,Japanese Occupation,araw,sumikat,0.5907040238380432
+same,Japanese Occupation,araw,sikat,0.5778468251228333
+same,Japanese Occupation,araw,paraw,0.5576313138008118
+same,Japanese Occupation,araw,pagsikat,0.5543285608291626
+same,Japanese Occupation,tubig,tubg,0.6268630027770996
+same,Japanese Occupation,tubig,lubig,0.6258965730667114
+same,Japanese Occupation,tubig,gumiwang,0.5827317833900452
+same,Japanese Occupation,tubig,tuyong,0.5649449229240417
+same,Japanese Occupation,tubig,talon,0.5591456890106201
+same,Japanese Occupation,langit,sumasalangit,0.6545455455780029
+same,Japanese Occupation,langit,idinadalangin,0.62994384765625
+same,Japanese Occupation,langit,lang,0.6266493797302246
+same,Japanese Occupation,langit,mahawi,0.5954189300537109
+same,Japanese Occupation,langit,dagundong,0.588563859462738
+same,Japanese Occupation,gabi,gabi-gabi,0.8260394930839539
+same,Japanese Occupation,gabi,gabiy,0.7802315950393677
+same,Japanese Occupation,gabi,gabiat,0.6796929240226746
+same,Japanese Occupation,gabi,hating-gabi,0.6337628960609436
+same,Japanese Occupation,gabi,doong,0.6256653070449829
+same,Japanese Occupation,katawan,katawa,0.8454384803771973
+same,Japanese Occupation,katawan,kataway,0.8246551156044006
+same,Japanese Occupation,katawan,katawang,0.8207323551177979
+same,Japanese Occupation,katawan,nakatawang,0.6727436780929565
+same,Japanese Occupation,katawan,katapid,0.65069580078125
+changed,Japanese Occupation,tao,taoy,0.6332650184631348
+changed,Japanese Occupation,tao,taos,0.6313672661781311
+changed,Japanese Occupation,tao,--isa,0.5454089045524597
+changed,Japanese Occupation,tao,--isang,0.5451706647872925
+changed,Japanese Occupation,tao,tubg,0.4896831810474396
+changed,Japanese Occupation,babae,babaiy,0.8215963840484619
+changed,Japanese Occupation,babae,bababa,0.7197046279907227
+changed,Japanese Occupation,babae,babaing,0.6938963532447815
+changed,Japanese Occupation,babae,mababait,0.6423730254173279
+changed,Japanese Occupation,babae,mabababa,0.6172621250152588
+changed,Japanese Occupation,bahay,nanahanan,0.6262328624725342
+changed,Japanese Occupation,bahay,silong,0.5770717859268188
+changed,Japanese Occupation,bahay,manahi,0.5709153413772583
+changed,Japanese Occupation,bahay,nanahi,0.570222795009613
+changed,Japanese Occupation,bahay,tumugtog,0.5553871393203735
+same,Postwar & National Language Development Era,anak,kaanak-anak,0.5701822638511658
+same,Postwar & National Language Development Era,anak,inaanak,0.5608904361724854
+same,Postwar & National Language Development Era,anak,kaanak,0.5512862205505371
+same,Postwar & National Language Development Era,anak,pagkaanak,0.5449169278144836
+same,Postwar & National Language Development Era,anak,nagkaanak,0.5305530428886414
+same,Postwar & National Language Development Era,buhay,buhay-buhay,0.7187429070472717
+same,Postwar & National Language Development Era,buhay,buhayin,0.7183400392532349
+same,Postwar & National Language Development Era,buhay,uhay,0.6731535196304321
+same,Postwar & National Language Development Era,buhay,pagkabuhay,0.6089935898780823
+same,Postwar & National Language Development Era,buhay,nabuhay,0.6069067716598511
+same,Postwar & National Language Development Era,araw,ma-araw,0.5983112454414368
+same,Postwar & National Language Development Era,araw,araw-gabi,0.589072585105896
+same,Postwar & National Language Development Era,araw,bagong-araw,0.544681966304779
+same,Postwar & National Language Development Era,araw,araw-araw,0.5391422510147095
+same,Postwar & National Language Development Era,araw,mag-iika-7,0.5330967307090759
+same,Postwar & National Language Development Era,tubig,tubigan,0.7764948606491089
+same,Postwar & National Language Development Era,tubig,tubig-dagat,0.6200883984565735
+same,Postwar & National Language Development Era,tubig,taboy,0.6126829981803894
+same,Postwar & National Language Development Era,tubig,tuba,0.6102322340011597
+same,Postwar & National Language Development Era,tubig,natutubigan,0.5726050734519958
+same,Postwar & National Language Development Era,langit,langit-langitan,0.8284898996353149
+same,Postwar & National Language Development Era,langit,sumalangit,0.7913748025894165
+same,Postwar & National Language Development Era,langit,kalangitan,0.745637834072113
+same,Postwar & National Language Development Era,langit,langis,0.7348971366882324
+same,Postwar & National Language Development Era,langit,kalangitang,0.7177188992500305
+same,Postwar & National Language Development Era,gabi,gabi-gabi,0.6883536577224731
+same,Postwar & National Language Development Era,gabi,ma-gabi,0.656089723110199
+same,Postwar & National Language Development Era,gabi,pa-gabi,0.6170831918716431
+same,Postwar & National Language Development Era,gabi,mag-iika-7,0.6165825128555298
+same,Postwar & National Language Development Era,gabi,iika-6,0.6056867837905884
+same,Postwar & National Language Development Era,katawan,katawang,0.8263788223266602
+same,Postwar & National Language Development Era,katawan,katawa,0.8123721480369568
+same,Postwar & National Language Development Era,katawan,kataway,0.8042479157447815
+same,Postwar & National Language Development Era,katawan,hatawan,0.7105587124824524
+same,Postwar & National Language Development Era,katawan,kumakatawan,0.6604100465774536
+same,Postwar & National Language Development Era,taon,taun-taon,0.630969762802124
+same,Postwar & National Language Development Era,taon,dantaon,0.6169949173927307
+same,Postwar & National Language Development Era,taon,lalabindalawahin,0.6048384308815002
+same,Postwar & National Language Development Era,taon,1905,0.6025496125221252
+same,Postwar & National Language Development Era,taon,tatlumpu,0.6008126735687256
+changed,Postwar & National Language Development Era,tao,taoy,0.6195909976959229
+changed,Postwar & National Language Development Era,tao,maginhawa,0.5477533340454102
+changed,Postwar & National Language Development Era,tao,kapwa-tao,0.5388067364692688
+changed,Postwar & National Language Development Era,tao,individuo,0.5367879867553711
+changed,Postwar & National Language Development Era,tao,indibidwalista,0.5359815359115601
+changed,Postwar & National Language Development Era,babae,babaiy,0.7871285080909729
+changed,Postwar & National Language Development Era,babae,babaing,0.6620587706565857
+changed,Postwar & National Language Development Era,babae,katsa,0.6434683799743652
+changed,Postwar & National Language Development Era,babae,pagkababae,0.6064969897270203
+changed,Postwar & National Language Development Era,babae,babaw,0.6013726592063904
+changed,Postwar & National Language Development Era,panahon,pana-panahon,0.8653779625892639
+changed,Postwar & National Language Development Era,panahon,panahonay,0.8269567489624023
+changed,Postwar & National Language Development Era,panahon,panaho,0.826452910900116
+changed,Postwar & National Language Development Era,panahon,panahoy,0.8227900266647339
+changed,Postwar & National Language Development Era,panahon,kapanahon,0.7899278402328491
+changed,Postwar & National Language Development Era,bayan,bayang,0.7286068797111511
+changed,Postwar & National Language Development Era,bayan,taumbayan,0.6690165996551514
+changed,Postwar & National Language Development Era,bayan,bagumbayan,0.6687973737716675
+changed,Postwar & National Language Development Era,bayan,umbayan,0.6545566320419312
+changed,Postwar & National Language Development Era,bayan,bayani,0.654411256313324
+changed,Postwar & National Language Development Era,kaibigan,kaibiga,0.8816354870796204
+changed,Postwar & National Language Development Era,kaibigan,kaibiganin,0.814333438873291
+changed,Postwar & National Language Development Era,kaibigan,kaibigang,0.8077754974365234
+changed,Postwar & National Language Development Era,kaibigan,naibigan,0.7545248866081238
+changed,Postwar & National Language Development Era,kaibigan,ibigan,0.6814303398132324
+changed,Postwar & National Language Development Era,bahay,bahay-bahayan,0.6656701564788818
+changed,Postwar & National Language Development Era,bahay,baha,0.6313318014144897
+changed,Postwar & National Language Development Era,bahay,bahayan,0.6179348230361938
+changed,Postwar & National Language Development Era,bahay,kinatitirahang,0.6146824955940247
+changed,Postwar & National Language Development Era,bahay,taumbahay,0.6133406758308411
+changed,Postwar & National Language Development Era,papel,paper,0.8297027349472046
+changed,Postwar & National Language Development Era,papel,papeles,0.8052474856376648
+changed,Postwar & National Language Development Era,papel,kapirasong,0.6254934668540955
+changed,Postwar & National Language Development Era,papel,serbilyetang,0.6152955293655396
+changed,Postwar & National Language Development Era,papel,pahid,0.6078844666481018
+same,Martial Law Years & Bilingual Policy Era,anak,anak-anak,0.8327648043632507
+same,Martial Law Years & Bilingual Policy Era,anak,paanak,0.7132276892662048
+same,Martial Law Years & Bilingual Policy Era,anak,danak,0.690760612487793
+same,Martial Law Years & Bilingual Policy Era,anak,anak-maykaya,0.6798849105834961
+same,Martial Law Years & Bilingual Policy Era,anak,kaanak,0.6776645183563232
+same,Martial Law Years & Bilingual Policy Era,buhay,buhay-buhay,0.9225584864616394
+same,Martial Law Years & Bilingual Policy Era,buhay,bubuhay,0.8205229640007019
+same,Martial Law Years & Bilingual Policy Era,buhay,ngbuhay,0.7855877876281738
+same,Martial Law Years & Bilingual Policy Era,buhay,nuhay,0.7627636194229126
+same,Martial Law Years & Bilingual Policy Era,buhay,nabuhay,0.7419901490211487
+same,Martial Law Years & Bilingual Policy Era,araw,naaraw,0.7530730962753296
+same,Martial Law Years & Bilingual Policy Era,araw,naraw,0.7431138753890991
+same,Martial Law Years & Bilingual Policy Era,araw,araw-araw,0.7274072170257568
+same,Martial Law Years & Bilingual Policy Era,araw,maaraw,0.718011736869812
+same,Martial Law Years & Bilingual Policy Era,araw,sunog-araw,0.7055646777153015
+same,Martial Law Years & Bilingual Policy Era,tubig,tubig-apoy,0.7637074589729309
+same,Martial Law Years & Bilingual Policy Era,tubig,tubig-bukal,0.7581543326377869
+same,Martial Law Years & Bilingual Policy Era,tubig,tubigan,0.7579903602600098
+same,Martial Law Years & Bilingual Policy Era,tubig,tubit,0.7325196266174316
+same,Martial Law Years & Bilingual Policy Era,tubig,tubig-itim,0.7287173867225647
+same,Martial Law Years & Bilingual Policy Era,langit,langit-gettysburg,0.8636167645454407
+same,Martial Law Years & Bilingual Policy Era,langit,langit-hudea,0.8630179762840271
+same,Martial Law Years & Bilingual Policy Era,langit,langitngit,0.8570552468299866
+same,Martial Law Years & Bilingual Policy Era,langit,abot-langit,0.8375187516212463
+same,Martial Law Years & Bilingual Policy Era,langit,tagalangit,0.7540524005889893
+same,Martial Law Years & Bilingual Policy Era,gabi,gabi-gabi,0.8157870173454285
+same,Martial Law Years & Bilingual Policy Era,gabi,gabit,0.786530077457428
+same,Martial Law Years & Bilingual Policy Era,gabi,gabiy,0.7809957265853882
+same,Martial Law Years & Bilingual Policy Era,gabi,gabinlid,0.7451143264770508
+same,Martial Law Years & Bilingual Policy Era,gabi,gabing-gabi,0.7176675200462341
+same,Martial Law Years & Bilingual Policy Era,gutom,tag-gutom,0.7752591371536255
+same,Martial Law Years & Bilingual Policy Era,gutom,pataygutom,0.7526635527610779
+same,Martial Law Years & Bilingual Policy Era,gutom,taggutom,0.7381060719490051
+same,Martial Law Years & Bilingual Policy Era,gutom,patay-gutom,0.7365590333938599
+same,Martial Law Years & Bilingual Policy Era,gutom,magutom,0.7068942785263062
+same,Martial Law Years & Bilingual Policy Era,katawan,katawanin,0.8812373280525208
+same,Martial Law Years & Bilingual Policy Era,katawan,katawang,0.8766481280326843
+same,Martial Law Years & Bilingual Policy Era,katawan,hubad-katawan,0.8613713383674622
+same,Martial Law Years & Bilingual Policy Era,katawan,kataway,0.8490965366363525
+same,Martial Law Years & Bilingual Policy Era,katawan,katawa,0.8480538725852966
+same,Martial Law Years & Bilingual Policy Era,ilog,bilog,0.7469558715820312
+same,Martial Law Years & Bilingual Policy Era,ilog,bumibilog,0.7410848140716553
+same,Martial Law Years & Bilingual Policy Era,ilog,pabilog,0.7290225625038147
+same,Martial Law Years & Bilingual Policy Era,ilog,bilug-bilog,0.6662117838859558
+same,Martial Law Years & Bilingual Policy Era,ilog,iloilo,0.6588131189346313
+same,Martial Law Years & Bilingual Policy Era,taon,taong,0.7319130301475525
+same,Martial Law Years & Bilingual Policy Era,taon,taun-taon,0.7004578709602356
+same,Martial Law Years & Bilingual Policy Era,taon,tatlumput,0.6891196370124817
+same,Martial Law Years & Bilingual Policy Era,taon,tatlumpu,0.658628523349762
+same,Martial Law Years & Bilingual Policy Era,taon,taot,0.648163914680481
+changed,Martial Law Years & Bilingual Policy Era,tao,taoy,0.6639849543571472
+changed,Martial Law Years & Bilingual Policy Era,tao,taob,0.6417112946510315
+changed,Martial Law Years & Bilingual Policy Era,tao,taot,0.633965790271759
+changed,Martial Law Years & Bilingual Policy Era,tao,taos,0.6226420402526855
+changed,Martial Law Years & Bilingual Policy Era,tao,taxi,0.5683048367500305
+changed,Martial Law Years & Bilingual Policy Era,babae,babaet,0.9066517353057861
+changed,Martial Law Years & Bilingual Policy Era,babae,babaey,0.9013888835906982
+changed,Martial Law Years & Bilingual Policy Era,babae,babaeng,0.830383837223053
+changed,Martial Law Years & Bilingual Policy Era,babae,babaiy,0.6755200028419495
+changed,Martial Law Years & Bilingual Policy Era,babae,baba,0.6746092438697815
+changed,Martial Law Years & Bilingual Policy Era,panahon,ngpanahon,0.9186868667602539
+changed,Martial Law Years & Bilingual Policy Era,panahon,panaho,0.9022505283355713
+changed,Martial Law Years & Bilingual Policy Era,panahon,pana-panahon,0.8997300267219543
+changed,Martial Law Years & Bilingual Policy Era,panahon,panahong,0.8548793196678162
+changed,Martial Law Years & Bilingual Policy Era,panahon,mgapanahon,0.840100109577179
+changed,Martial Law Years & Bilingual Policy Era,bayan,bayani,0.8180651664733887
+changed,Martial Law Years & Bilingual Policy Era,bayan,akbayan,0.7649083733558655
+changed,Martial Law Years & Bilingual Policy Era,bayan,bayanihan,0.7471713423728943
+changed,Martial Law Years & Bilingual Policy Era,bayan,bayang,0.7346241474151611
+changed,Martial Law Years & Bilingual Policy Era,bayan,tinibayan,0.7208829522132874
+changed,Martial Law Years & Bilingual Policy Era,kaibigan,kaibiga,0.9021627306938171
+changed,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigang,0.894747793674469
+changed,Martial Law Years & Bilingual Policy Era,kaibigan,mag-kaibigan,0.8283370733261108
+changed,Martial Law Years & Bilingual Policy Era,kaibigan,naibigan,0.8218569159507751
+changed,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigat,0.804294764995575
+changed,Martial Law Years & Bilingual Policy Era,bahay,bahay-bahay,0.8441336750984192
+changed,Martial Law Years & Bilingual Policy Era,bahay,tongbahay,0.8011482357978821
+changed,Martial Law Years & Bilingual Policy Era,bahay,likodbahay,0.7779392600059509
+changed,Martial Law Years & Bilingual Policy Era,bahay,bahaykubo,0.7381747961044312
+changed,Martial Law Years & Bilingual Policy Era,bahay,bahay-paupahan,0.7256211638450623
+changed,Martial Law Years & Bilingual Policy Era,papel,isapapel,0.7674842476844788
+changed,Martial Law Years & Bilingual Policy Era,papel,pape-papeles,0.7589272856712341
+changed,Martial Law Years & Bilingual Policy Era,papel,chapel,0.7483896613121033
+changed,Martial Law Years & Bilingual Policy Era,papel,papel-de-liha,0.7418309450149536
+changed,Martial Law Years & Bilingual Policy Era,papel,papeles,0.7155542969703674
+changed,Martial Law Years & Bilingual Policy Era,siguro,siguroy,0.8765215277671814
+changed,Martial Law Years & Bilingual Policy Era,siguro,sigurong,0.815976619720459
+changed,Martial Law Years & Bilingual Policy Era,siguro,makasiguro,0.7894179224967957
+changed,Martial Law Years & Bilingual Policy Era,siguro,nasisiguro,0.7480840682983398
+changed,Martial Law Years & Bilingual Policy Era,siguro,pasiguro,0.7389687895774841
+same,Democratic Restoration & Constitutional Filipino Era,anak,anak-anak,0.7439050078392029
+same,Democratic Restoration & Constitutional Filipino Era,anak,kaanak,0.6272541880607605
+same,Democratic Restoration & Constitutional Filipino Era,anak,anak-anakan,0.6011572480201721
+same,Democratic Restoration & Constitutional Filipino Era,anak,nag-aanak,0.5939640402793884
+same,Democratic Restoration & Constitutional Filipino Era,anak,inaanak,0.5745673179626465
+same,Democratic Restoration & Constitutional Filipino Era,buhay,hanapbuhay,0.7244601845741272
+same,Democratic Restoration & Constitutional Filipino Era,buhay,buhayin,0.6775795221328735
+same,Democratic Restoration & Constitutional Filipino Era,buhay,mabuhay,0.6389805674552917
+same,Democratic Restoration & Constitutional Filipino Era,buhay,magkabuhay,0.6184973120689392
+same,Democratic Restoration & Constitutional Filipino Era,buhay,pagkabuhay,0.586321234703064
+same,Democratic Restoration & Constitutional Filipino Era,araw,mangabu-ngabo,0.5920779705047607
+same,Democratic Restoration & Constitutional Filipino Era,araw,arawan,0.5859473943710327
+same,Democratic Restoration & Constitutional Filipino Era,araw,araw-araw,0.5764284729957581
+same,Democratic Restoration & Constitutional Filipino Era,araw,mapulang-mapula,0.5622501373291016
+same,Democratic Restoration & Constitutional Filipino Era,araw,lumulubog,0.5532568097114563
+same,Democratic Restoration & Constitutional Filipino Era,tubig,katubig-tubig,0.7682101130485535
+same,Democratic Restoration & Constitutional Filipino Era,tubig,tubig-ilog,0.7569671273231506
+same,Democratic Restoration & Constitutional Filipino Era,tubig,tubig-kanal,0.7185561656951904
+same,Democratic Restoration & Constitutional Filipino Era,tubig,tub,0.6823002696037292
+same,Democratic Restoration & Constitutional Filipino Era,tubig,nagtubig,0.6644246578216553
+same,Democratic Restoration & Constitutional Filipino Era,langit,tubig-langit,0.7961660623550415
+same,Democratic Restoration & Constitutional Filipino Era,langit,langis,0.7084439992904663
+same,Democratic Restoration & Constitutional Filipino Era,langit,sumasalangit,0.697422206401825
+same,Democratic Restoration & Constitutional Filipino Era,langit,pangit,0.6786518692970276
+same,Democratic Restoration & Constitutional Filipino Era,langit,mangitim-ngitim,0.652977705001831
+same,Democratic Restoration & Constitutional Filipino Era,gabi,gabiy,0.7985795140266418
+same,Democratic Restoration & Constitutional Filipino Era,gabi,gabi-gabi,0.7595444917678833
+same,Democratic Restoration & Constitutional Filipino Era,gabi,gabit,0.6797994375228882
+same,Democratic Restoration & Constitutional Filipino Era,gabi,kagabi,0.6329241991043091
+same,Democratic Restoration & Constitutional Filipino Era,gabi,kapatagang,0.6263513565063477
+same,Democratic Restoration & Constitutional Filipino Era,katawan,katawang,0.8648351430892944
+same,Democratic Restoration & Constitutional Filipino Era,katawan,kakatawan,0.827487051486969
+same,Democratic Restoration & Constitutional Filipino Era,katawan,kinakatawan,0.7485432624816895
+same,Democratic Restoration & Constitutional Filipino Era,katawan,kumatawan,0.7244592905044556
+same,Democratic Restoration & Constitutional Filipino Era,katawan,kasingkatawan,0.7126099467277527
+same,Democratic Restoration & Constitutional Filipino Era,ilog,pampanga,0.7413548827171326
+same,Democratic Restoration & Constitutional Filipino Era,ilog,tubig-ilog,0.7038562297821045
+same,Democratic Restoration & Constitutional Filipino Era,ilog,mabilog,0.6926442980766296
+same,Democratic Restoration & Constitutional Filipino Era,ilog,namilog,0.6905164122581482
+same,Democratic Restoration & Constitutional Filipino Era,ilog,bilog,0.6727290749549866
+same,Democratic Restoration & Constitutional Filipino Era,taon,labing-anim,0.6665239930152893
+same,Democratic Restoration & Constitutional Filipino Era,taon,apatnapung,0.6167271733283997
+same,Democratic Restoration & Constitutional Filipino Era,taon,labing-apat,0.6081153750419617
+same,Democratic Restoration & Constitutional Filipino Era,taon,maskulado,0.5992650985717773
+same,Democratic Restoration & Constitutional Filipino Era,taon,nataon,0.570817768573761
+changed,Democratic Restoration & Constitutional Filipino Era,tao,air-raid,0.6484769582748413
+changed,Democratic Restoration & Constitutional Filipino Era,tao,talsik,0.596089243888855
+changed,Democratic Restoration & Constitutional Filipino Era,tao,shelter,0.5952615141868591
+changed,Democratic Restoration & Constitutional Filipino Era,tao,silyar,0.58779376745224
+changed,Democratic Restoration & Constitutional Filipino Era,tao,napakapilosopong,0.5748918652534485
+changed,Democratic Restoration & Constitutional Filipino Era,babae,babay,0.6823986172676086
+changed,Democratic Restoration & Constitutional Filipino Era,babae,baba,0.6359374523162842
+changed,Democratic Restoration & Constitutional Filipino Era,babae,kotso,0.6190598011016846
+changed,Democratic Restoration & Constitutional Filipino Era,babae,usig,0.6157673001289368
+changed,Democratic Restoration & Constitutional Filipino Era,babae,babad,0.5778779983520508
+changed,Democratic Restoration & Constitutional Filipino Era,panahon,panaho,0.8608204126358032
+changed,Democratic Restoration & Constitutional Filipino Era,panahon,panahoy,0.8366565704345703
+changed,Democratic Restoration & Constitutional Filipino Era,panahon,panahong,0.7266268134117126
+changed,Democratic Restoration & Constitutional Filipino Era,panahon,pananakop,0.6122307777404785
+changed,Democratic Restoration & Constitutional Filipino Era,panahon,aahon,0.6116589903831482
+changed,Democratic Restoration & Constitutional Filipino Era,bayan,bayang,0.7406076192855835
+changed,Democratic Restoration & Constitutional Filipino Era,bayan,bayaning,0.6697635650634766
+changed,Democratic Restoration & Constitutional Filipino Era,bayan,may-kaya,0.64573734998703
+changed,Democratic Restoration & Constitutional Filipino Era,bayan,inakbayan,0.6450314521789551
+changed,Democratic Restoration & Constitutional Filipino Era,bayan,kababayan,0.6368609070777893
+changed,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigang,0.9213338494300842
+changed,Democratic Restoration & Constitutional Filipino Era,kaibigan,magkaibigan,0.7763272523880005
+changed,Democratic Restoration & Constitutional Filipino Era,kaibigan,pagkakaibigan,0.753713846206665
+changed,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaiba,0.6152316331863403
+changed,Democratic Restoration & Constitutional Filipino Era,kaibigan,kalituhan,0.600489616394043
+changed,Democratic Restoration & Constitutional Filipino Era,bahay,bahay-bahay,0.8028611540794373
+changed,Democratic Restoration & Constitutional Filipino Era,bahay,bahay-kastila,0.6613640189170837
+changed,Democratic Restoration & Constitutional Filipino Era,bahay,bahayan,0.6455458998680115
+changed,Democratic Restoration & Constitutional Filipino Era,bahay,capitan,0.6348442435264587
+changed,Democratic Restoration & Constitutional Filipino Era,bahay,martin,0.6245346069335938
+changed,Democratic Restoration & Constitutional Filipino Era,siguro,siguroy,0.8437066674232483
+changed,Democratic Restoration & Constitutional Filipino Era,siguro,sigurong,0.754328191280365
+changed,Democratic Restoration & Constitutional Filipino Era,siguro,sigurado,0.6425553560256958
+changed,Democratic Restoration & Constitutional Filipino Era,siguro,iisiping,0.6026558876037598
+changed,Democratic Restoration & Constitutional Filipino Era,siguro,naroroon,0.5934705138206482
+same,Rise of Digital Communication Era,anak,anak-anak,0.8617819547653198
+same,Rise of Digital Communication Era,anak,"""anak",0.7976916432380676
+same,Rise of Digital Communication Era,anak,asawa,0.7903850078582764
+same,Rise of Digital Communication Era,anak,kapatid,0.7855901718139648
+same,Rise of Digital Communication Era,anak,may-anak,0.742216169834137
+same,Rise of Digital Communication Era,buhay,uhay,0.8594396710395813
+same,Rise of Digital Communication Era,buhay,buhay-buhay,0.8557105660438538
+same,Rise of Digital Communication Era,buhay,suhay,0.781004786491394
+same,Rise of Digital Communication Era,buhay,kabuhay,0.7711189389228821
+same,Rise of Digital Communication Era,buhay,kabuhay-buhay,0.7708755135536194
+same,Rise of Digital Communication Era,araw,arawaraw,0.794715404510498
+same,Rise of Digital Communication Era,araw,arawy,0.7472904920578003
+same,Rise of Digital Communication Era,araw,11-araw,0.7374155521392822
+same,Rise of Digital Communication Era,araw,buwan,0.7323123812675476
+same,Rise of Digital Communication Era,araw,15-araw,0.7269017696380615
+same,Rise of Digital Communication Era,tubig,tubig-ilog,0.8665931820869446
+same,Rise of Digital Communication Era,tubig,maytubig,0.8545532822608948
+same,Rise of Digital Communication Era,tubig,painom-tubig,0.8343645334243774
+same,Rise of Digital Communication Era,tubig,tubigon,0.8316311240196228
+same,Rise of Digital Communication Era,tubig,tubig-baha,0.8262006640434265
+same,Rise of Digital Communication Era,langit,"langit""",0.9175114631652832
+same,Rise of Digital Communication Era,langit,abut-langit,0.8560279607772827
+same,Rise of Digital Communication Era,langit,langitngit,0.8233557939529419
+same,Rise of Digital Communication Era,langit,langingit,0.8115218281745911
+same,Rise of Digital Communication Era,langit,may-langit,0.7959039807319641
+same,Rise of Digital Communication Era,gabi,gab-gabi,0.8412837386131287
+same,Rise of Digital Communication Era,gabi,gabing-gabi,0.8159041404724121
+same,Rise of Digital Communication Era,gabi,umaga,0.8116164803504944
+same,Rise of Digital Communication Era,gabi,gabiy,0.807449996471405
+same,Rise of Digital Communication Era,gabi,hatinggabi,0.8011112809181213
+same,Rise of Digital Communication Era,gutom,nagugutom-gutom,0.8222343921661377
+same,Rise of Digital Communication Era,gutom,taggutom,0.8194113969802856
+same,Rise of Digital Communication Era,gutom,magugutom,0.799193799495697
+same,Rise of Digital Communication Era,gutom,gutommy,0.7973968386650085
+same,Rise of Digital Communication Era,gutom,nagugutom,0.7723006010055542
+same,Rise of Digital Communication Era,katawan,katawat,0.8374568819999695
+same,Rise of Digital Communication Era,katawan,katawanin,0.8133368492126465
+same,Rise of Digital Communication Era,katawan,katawang,0.7847219705581665
+same,Rise of Digital Communication Era,katawan,katawhan,0.7775697708129883
+same,Rise of Digital Communication Era,katawan,katawa,0.7586713433265686
+same,Rise of Digital Communication Era,ilog,tubig-ilog,0.8458318710327148
+same,Rise of Digital Communication Era,ilog,ilog-yawa,0.8155987858772278
+same,Rise of Digital Communication Era,ilog,ilog-pasig,0.7847743034362793
+same,Rise of Digital Communication Era,ilog,baybaying-ilog,0.7778304219245911
+same,Rise of Digital Communication Era,ilog,ilog-ilugan,0.7753547430038452
+same,Rise of Digital Communication Era,taon,taon-taon,0.8067424297332764
+same,Rise of Digital Communication Era,taon,35-taon,0.7986168265342712
+same,Rise of Digital Communication Era,taon,17-taon,0.796635091304779
+same,Rise of Digital Communication Era,taon,22-taon,0.7807282209396362
+same,Rise of Digital Communication Era,taon,13-taon,0.7772948145866394
+changed,Rise of Digital Communication Era,tao,taong-hayop,0.6927392482757568
+changed,Rise of Digital Communication Era,tao,taoy,0.6794587969779968
+changed,Rise of Digital Communication Era,tao,tao'y,0.644249677658081
+changed,Rise of Digital Communication Era,tao,taot,0.6294998526573181
+changed,Rise of Digital Communication Era,tao,satao,0.6204426288604736
+changed,Rise of Digital Communication Era,babae,lalaki,0.8816181421279907
+changed,Rise of Digital Communication Era,babae,babaet,0.8712451457977295
+changed,Rise of Digital Communication Era,babae,lalaki't,0.8199149370193481
+changed,Rise of Digital Communication Era,babae,lalakit,0.8003420233726501
+changed,Rise of Digital Communication Era,babae,lalakiy,0.7991594076156616
+changed,Rise of Digital Communication Era,panahon,panaho,0.9267221689224243
+changed,Rise of Digital Communication Era,panahon,panahog,0.896132230758667
+changed,Rise of Digital Communication Era,panahon,panapanahon,0.8953061103820801
+changed,Rise of Digital Communication Era,panahon,oraspanahon,0.8681414723396301
+changed,Rise of Digital Communication Era,panahon,panahonang,0.8654369711875916
+changed,Rise of Digital Communication Era,bayan,bayan-bayan,0.8394913673400879
+changed,Rise of Digital Communication Era,bayan,bayangan,0.8024816513061523
+changed,Rise of Digital Communication Era,bayan,pa-bayan,0.7649773359298706
+changed,Rise of Digital Communication Era,bayan,bayan-bayanan,0.7635460495948792
+changed,Rise of Digital Communication Era,bayan,lubayan,0.753654420375824
+changed,Rise of Digital Communication Era,kaibigan,"kaibigan""",0.9439048171043396
+changed,Rise of Digital Communication Era,kaibigan,kaibi-kaibigan,0.9403026103973389
+changed,Rise of Digital Communication Era,kaibigan,kaibiga,0.9385727047920227
+changed,Rise of Digital Communication Era,kaibigan,kai-kaibigan,0.9189435243606567
+changed,Rise of Digital Communication Era,kaibigan,kaibiganin,0.8890182375907898
+changed,Rise of Digital Communication Era,bahay,bahay-bahay,0.801365852355957
+changed,Rise of Digital Communication Era,bahay,bahay-uod,0.7705939412117004
+changed,Rise of Digital Communication Era,bahay,bahay-kubo,0.7469875812530518
+changed,Rise of Digital Communication Era,bahay,akyat-bahay,0.7203260064125061
+changed,Rise of Digital Communication Era,bahay,bahay-bahayan,0.7191980481147766
+changed,Rise of Digital Communication Era,papel,papelerya,0.7452380061149597
+changed,Rise of Digital Communication Era,papel,papel-de-hapon,0.6936726570129395
+changed,Rise of Digital Communication Era,papel,papeles,0.6683413982391357
+changed,Rise of Digital Communication Era,papel,paper,0.6481776833534241
+changed,Rise of Digital Communication Era,papel,ispirasyon,0.6298863887786865
+changed,Rise of Digital Communication Era,libre,libre-libre,0.9362500905990601
+changed,Rise of Digital Communication Era,libre,libres,0.8325079679489136
+changed,Rise of Digital Communication Era,libre,libreta,0.8141279816627502
+changed,Rise of Digital Communication Era,libre,libreto,0.8122333884239197
+changed,Rise of Digital Communication Era,libre,ilibre,0.786861002445221
+changed,Rise of Digital Communication Era,siguro,"""siguro",0.9434123039245605
+changed,Rise of Digital Communication Era,siguro,siguroy,0.8982636332511902
+changed,Rise of Digital Communication Era,siguro,sigurohin,0.8249742388725281
+changed,Rise of Digital Communication Era,siguro,nasiguro,0.7730323076248169
+changed,Rise of Digital Communication Era,siguro,nakakasiguro,0.7498060464859009
+same,Digital-Dominant Contemporary Era,anak,kapatid,0.8130550980567932
+same,Digital-Dominant Contemporary Era,anak,panganay,0.7995748519897461
+same,Digital-Dominant Contemporary Era,anak,asawat,0.7993015646934509
+same,Digital-Dominant Contemporary Era,anak,asawa,0.7957524061203003
+same,Digital-Dominant Contemporary Era,anak,anakan,0.7809009552001953
+same,Digital-Dominant Contemporary Era,buhay,bubay,0.8348339200019836
+same,Digital-Dominant Contemporary Era,buhay,huhay,0.7492240071296692
+same,Digital-Dominant Contemporary Era,buhay,bohai,0.7386090755462646
+same,Digital-Dominant Contemporary Era,buhay,buhayy,0.7352485060691833
+same,Digital-Dominant Contemporary Era,buhay,pamumuhay,0.7340425848960876
+same,Digital-Dominant Contemporary Era,araw,buwan,0.7920836806297302
+same,Digital-Dominant Contemporary Era,araw,linggo,0.787030816078186
+same,Digital-Dominant Contemporary Era,araw,arawa,0.7555805444717407
+same,Digital-Dominant Contemporary Era,araw,araww,0.7236418724060059
+same,Digital-Dominant Contemporary Era,araw,gabi,0.7196980118751526
+same,Digital-Dominant Contemporary Era,tubig,tubing,0.8483993411064148
+same,Digital-Dominant Contemporary Era,tubig,gripo,0.841066300868988
+same,Digital-Dominant Contemporary Era,tubig,tubigan,0.8144776225090027
+same,Digital-Dominant Contemporary Era,tubig,yelo,0.8055241703987122
+same,Digital-Dominant Contemporary Era,tubig,chlorine,0.7891230583190918
+same,Digital-Dominant Contemporary Era,langit,langitan,0.7994644641876221
+same,Digital-Dominant Contemporary Era,langit,kalangitan,0.7706301808357239
+same,Digital-Dominant Contemporary Era,langit,"langit""",0.7653343081474304
+same,Digital-Dominant Contemporary Era,langit,makalangit,0.7613711357116699
+same,Digital-Dominant Contemporary Era,langit,sangkalangitan,0.7609937787055969
+same,Digital-Dominant Contemporary Era,gabi,tanghali,0.9010210633277893
+same,Digital-Dominant Contemporary Era,gabi,umaga,0.8794068098068237
+same,Digital-Dominant Contemporary Era,gabi,hapon,0.8482901453971863
+same,Digital-Dominant Contemporary Era,gabi,gabe,0.8444465398788452
+same,Digital-Dominant Contemporary Era,gabi,hatinggabi,0.8275716304779053
+same,Digital-Dominant Contemporary Era,gutom,gutum,0.8358073234558105
+same,Digital-Dominant Contemporary Era,gutom,gugutom,0.8154348134994507
+same,Digital-Dominant Contemporary Era,gutom,nagugutom,0.7844294309616089
+same,Digital-Dominant Contemporary Era,gutom,gotom,0.7555056810379028
+same,Digital-Dominant Contemporary Era,gutom,magugutom,0.7468189001083374
+same,Digital-Dominant Contemporary Era,katawan,katwan,0.8673612475395203
+same,Digital-Dominant Contemporary Era,katawan,ktawan,0.808259904384613
+same,Digital-Dominant Contemporary Era,katawan,binti,0.801805317401886
+same,Digital-Dominant Contemporary Era,katawan,balakang,0.7953281998634338
+same,Digital-Dominant Contemporary Era,katawan,hita,0.7788220047950745
+same,Digital-Dominant Contemporary Era,ilog,dagat,0.865928053855896
+same,Digital-Dominant Contemporary Era,ilog,bundok,0.8580164909362793
+same,Digital-Dominant Contemporary Era,ilog,sapa,0.8296005129814148
+same,Digital-Dominant Contemporary Era,ilog,patubigan,0.8157936334609985
+same,Digital-Dominant Contemporary Era,ilog,bukid,0.8140067458152771
+same,Digital-Dominant Contemporary Era,taon,buwan,0.8858481049537659
+same,Digital-Dominant Contemporary Era,taon,nakakaraan,0.8166319727897644
+same,Digital-Dominant Contemporary Era,taon,dekada,0.8087537884712219
+same,Digital-Dominant Contemporary Era,taon,nakalipas,0.8071800470352173
+same,Digital-Dominant Contemporary Era,taon,nakalilipas,0.7927343845367432
+changed,Digital-Dominant Contemporary Era,tao,taong,0.7580510973930359
+changed,Digital-Dominant Contemporary Era,tao,nilalang,0.7341707944869995
+changed,Digital-Dominant Contemporary Era,tao,taoo,0.7076894640922546
+changed,Digital-Dominant Contemporary Era,tao,babae,0.7053794860839844
+changed,Digital-Dominant Contemporary Era,tao,taoong,0.698771595954895
+changed,Digital-Dominant Contemporary Era,babae,lalaki,0.973442792892456
+changed,Digital-Dominant Contemporary Era,babae,lalake,0.9633880257606506
+changed,Digital-Dominant Contemporary Era,babae,lakaki,0.8603407144546509
+changed,Digital-Dominant Contemporary Era,babae,bababe,0.8505213856697083
+changed,Digital-Dominant Contemporary Era,babae,babaeng,0.8500875234603882
+changed,Digital-Dominant Contemporary Era,panahon,panaho,0.8937293291091919
+changed,Digital-Dominant Contemporary Era,panahon,panahaon,0.864457905292511
+changed,Digital-Dominant Contemporary Era,panahon,panahun,0.8419329524040222
+changed,Digital-Dominant Contemporary Era,panahon,panahin,0.8340672850608826
+changed,Digital-Dominant Contemporary Era,panahon,panahonn,0.8301406502723694
+changed,Digital-Dominant Contemporary Era,bayan,bayang,0.7998026013374329
+changed,Digital-Dominant Contemporary Era,bayan,bayanan,0.7896181344985962
+changed,Digital-Dominant Contemporary Era,bayan,kabayanan,0.7822434306144714
+changed,Digital-Dominant Contemporary Era,bayan,mamayan,0.7701712846755981
+changed,Digital-Dominant Contemporary Era,bayan,kaban,0.7620958685874939
+changed,Digital-Dominant Contemporary Era,kaibigan,kaybigan,0.8698369860649109
+changed,Digital-Dominant Contemporary Era,kaibigan,kaibiga,0.827471137046814
+changed,Digital-Dominant Contemporary Era,kaibigan,kabigan,0.821273922920227
+changed,Digital-Dominant Contemporary Era,kaibigan,kaibigang,0.8153704404830933
+changed,Digital-Dominant Contemporary Era,kaibigan,kaibingan,0.8047850728034973
+changed,Digital-Dominant Contemporary Era,kerida,kabit,0.8053624629974365
+changed,Digital-Dominant Contemporary Era,kerida,kabet,0.7881132960319519
+changed,Digital-Dominant Contemporary Era,kerida,kirida,0.7731133103370667
+changed,Digital-Dominant Contemporary Era,kerida,kabitch,0.759250283241272
+changed,Digital-Dominant Contemporary Era,kerida,mistress,0.7353944778442383
+changed,Digital-Dominant Contemporary Era,bahay,apartment,0.8286260962486267
+changed,Digital-Dominant Contemporary Era,bahay,sabahay,0.8162276744842529
+changed,Digital-Dominant Contemporary Era,bahay,kabahay,0.8144434094429016
+changed,Digital-Dominant Contemporary Era,bahay,tinitirahan,0.8027180433273315
+changed,Digital-Dominant Contemporary Era,bahay,tinitirhan,0.8026068210601807
+changed,Digital-Dominant Contemporary Era,patong,patongpatong,0.8390358686447144
+changed,Digital-Dominant Contemporary Era,patong,patung,0.8158705234527588
+changed,Digital-Dominant Contemporary Era,patong,nagpatong,0.797236442565918
+changed,Digital-Dominant Contemporary Era,patong,pagpatong,0.7795729637145996
+changed,Digital-Dominant Contemporary Era,patong,magpatong,0.773171603679657
+changed,Digital-Dominant Contemporary Era,papel,papeles,0.7642565369606018
+changed,Digital-Dominant Contemporary Era,papel,bolpen,0.7620912194252014
+changed,Digital-Dominant Contemporary Era,papel,libro,0.7611875534057617
+changed,Digital-Dominant Contemporary Era,papel,paperang,0.7460696697235107
+changed,Digital-Dominant Contemporary Era,papel,papelis,0.7457050085067749
+changed,Digital-Dominant Contemporary Era,libre,lebre,0.815311074256897
+changed,Digital-Dominant Contemporary Era,libre,libri,0.7950195670127869
+changed,Digital-Dominant Contemporary Era,libre,libreng,0.7935940623283386
+changed,Digital-Dominant Contemporary Era,libre,palibreng,0.7833886742591858
+changed,Digital-Dominant Contemporary Era,libre,palibre,0.7765138745307922
+changed,Digital-Dominant Contemporary Era,siguro,sguro,0.7791109681129456
+changed,Digital-Dominant Contemporary Era,siguro,sigur,0.7608951926231384
+changed,Digital-Dominant Contemporary Era,siguro,siguru,0.7572182416915894
+changed,Digital-Dominant Contemporary Era,siguro,cguro,0.7546883821487427
+changed,Digital-Dominant Contemporary Era,siguro,yata,0.7460758686065674

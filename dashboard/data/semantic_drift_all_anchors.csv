@@ -1,0 +1,757 @@
+AnchorGroup,EraPrev,EraCur,CanonicalAnchor,MembersPrevInVocab,MembersCurInVocab,CosineSimilarity,SemanticDrift,AlignmentMethod,SharedAlignmentVocabulary,MissingCentroidsEras,CountPrev,CountCur,ScoreStatus,ExclusionReason
+same,Era of Reform and Revolution,American Colonial Era,anak,anak;anac,anak;anac,0.5428010168272303,0.45719898317276975,orthogonal_procrustes,5000,,468,5781,scored,
+same,Era of Reform and Revolution,American Colonial Era,buhay,buhay,buhay,0.5498815930291011,0.4501184069708989,orthogonal_procrustes,5000,,423,5484,scored,
+same,Era of Reform and Revolution,American Colonial Era,araw,araw;arao,araw;arao,0.5736001673338319,0.4263998326661681,orthogonal_procrustes,5000,,568,6596,scored,
+same,Era of Reform and Revolution,American Colonial Era,tubig,tubig,tubig,0.5506986677140603,0.4493013322859397,orthogonal_procrustes,5000,,121,1380,scored,
+same,Era of Reform and Revolution,American Colonial Era,langit,langit,langit,0.5512168716726765,0.4487831283273235,orthogonal_procrustes,5000,,175,2066,scored,
+same,Era of Reform and Revolution,American Colonial Era,gabi,gabi,gabi,0.4747768799857102,0.5252231200142898,orthogonal_procrustes,5000,,129,2330,scored,
+same,Era of Reform and Revolution,American Colonial Era,gutom,,gutom,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,29,289,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50)
+same,Era of Reform and Revolution,American Colonial Era,katawan,katawan;catauan,katawan;catauan,0.6850626010538906,0.3149373989461094,orthogonal_procrustes,5000,,98,1953,scored,
+same,Era of Reform and Revolution,American Colonial Era,ilog,,ilog,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,48,536,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50)
+same,Era of Reform and Revolution,American Colonial Era,taon,taon,taon,0.5470084451759882,0.45299155482401177,orthogonal_procrustes,5000,,64,1064,scored,
+changed,Era of Reform and Revolution,American Colonial Era,tao,tao;tauo,tao;tauo,0.5008799440594341,0.49912005594056585,orthogonal_procrustes,5000,,444,5205,scored,
+changed,Era of Reform and Revolution,American Colonial Era,babae,babai;babaye,babae;babai;babaye,0.5203124313410528,0.47968756865894724,orthogonal_procrustes,5000,,103,3163,scored,
+changed,Era of Reform and Revolution,American Colonial Era,panahon,panahon,panahon,0.4796655680144564,0.5203344319855436,orthogonal_procrustes,5000,,159,2375,scored,
+changed,Era of Reform and Revolution,American Colonial Era,bayan,bayan,bayan,0.559575061170285,0.440424938829715,orthogonal_procrustes,5000,,523,3300,scored,
+changed,Era of Reform and Revolution,American Colonial Era,kaibigan,kaibigan;caibigan,kaibigan;caibigan,0.5047010638699013,0.4952989361300987,orthogonal_procrustes,5000,,124,2785,scored,
+changed,Era of Reform and Revolution,American Colonial Era,kerida,,,,,orthogonal_procrustes,5000,"Era_of_Reform_and_Revolution,American_Colonial_Era",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; American_Colonial_Era: not_in_vocab
+changed,Era of Reform and Revolution,American Colonial Era,bahay,bahay,bahay,0.4819118542889223,0.5180881457110778,orthogonal_procrustes,5000,,394,6261,scored,
+changed,Era of Reform and Revolution,American Colonial Era,patong,,,,,orthogonal_procrustes,5000,"Era_of_Reform_and_Revolution,American_Colonial_Era",8,12,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); American_Colonial_Era: below_min_count(12<50)
+changed,Era of Reform and Revolution,American Colonial Era,papel,,papel,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,47,496,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,American Colonial Era,libre,,,,,orthogonal_procrustes,5000,"Era_of_Reform_and_Revolution,American_Colonial_Era",0,7,excluded,Era_of_Reform_and_Revolution: not_in_vocab; American_Colonial_Era: below_min_count(7<50)
+changed,Era of Reform and Revolution,American Colonial Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,17,101,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50)
+same,Era of Reform and Revolution,Commonwealth,anak,anak;anac,anak,0.461823274804942,0.538176725195058,orthogonal_procrustes,4158,,468,976,scored,
+same,Era of Reform and Revolution,Commonwealth,buhay,buhay,buhay,0.3599045362048948,0.6400954637951052,orthogonal_procrustes,4158,,423,723,scored,
+same,Era of Reform and Revolution,Commonwealth,araw,araw;arao,araw,0.5173012330549499,0.4826987669450501,orthogonal_procrustes,4158,,568,872,scored,
+same,Era of Reform and Revolution,Commonwealth,tubig,tubig,tubig,0.4740053422311533,0.5259946577688467,orthogonal_procrustes,4158,,121,151,scored,
+same,Era of Reform and Revolution,Commonwealth,langit,langit,langit,0.45847011121992215,0.5415298887800779,orthogonal_procrustes,4158,,175,243,scored,
+same,Era of Reform and Revolution,Commonwealth,gabi,gabi,gabi,0.5624027945786105,0.43759720542138947,orthogonal_procrustes,4158,,129,326,scored,
+same,Era of Reform and Revolution,Commonwealth,gutom,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",29,32,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50); Commonwealth: below_min_count(32<50)
+same,Era of Reform and Revolution,Commonwealth,katawan,katawan;catauan,katawan,0.4332033211795931,0.5667966788204069,orthogonal_procrustes,4158,,98,280,scored,
+same,Era of Reform and Revolution,Commonwealth,ilog,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",48,38,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50); Commonwealth: below_min_count(38<50)
+same,Era of Reform and Revolution,Commonwealth,taon,taon,taon,0.342811171931315,0.6571888280686851,orthogonal_procrustes,4158,,64,131,scored,
+changed,Era of Reform and Revolution,Commonwealth,tao,tao;tauo,tao,0.3551652228385823,0.6448347771614177,orthogonal_procrustes,4158,,444,627,scored,
+changed,Era of Reform and Revolution,Commonwealth,babae,babai;babaye,babae;babai,0.5315887841828751,0.46841121581712486,orthogonal_procrustes,4158,,103,349,scored,
+changed,Era of Reform and Revolution,Commonwealth,panahon,panahon,panahon,0.3287068960563137,0.6712931039436862,orthogonal_procrustes,4158,,159,323,scored,
+changed,Era of Reform and Revolution,Commonwealth,bayan,bayan,bayan,0.40483429241563396,0.595165707584366,orthogonal_procrustes,4158,,523,559,scored,
+changed,Era of Reform and Revolution,Commonwealth,kaibigan,kaibigan;caibigan,kaibigan,0.41473186877213786,0.5852681312278621,orthogonal_procrustes,4158,,124,286,scored,
+changed,Era of Reform and Revolution,Commonwealth,kerida,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Commonwealth: not_in_vocab
+changed,Era of Reform and Revolution,Commonwealth,bahay,bahay,bahay,0.5515736699332282,0.4484263300667718,orthogonal_procrustes,4158,,394,525,scored,
+changed,Era of Reform and Revolution,Commonwealth,patong,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",8,2,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Commonwealth: below_min_count(2<50)
+changed,Era of Reform and Revolution,Commonwealth,papel,,papel,,,orthogonal_procrustes,4158,Era_of_Reform_and_Revolution,47,56,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,Commonwealth,libre,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Commonwealth: not_in_vocab
+changed,Era of Reform and Revolution,Commonwealth,siguro,,,,,orthogonal_procrustes,4158,"Era_of_Reform_and_Revolution,Commonwealth",17,2,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50); Commonwealth: below_min_count(2<50)
+same,Era of Reform and Revolution,Japanese Occupation,anak,anak;anac,anak,0.4617039479761625,0.5382960520238376,orthogonal_procrustes,2082,,468,118,scored,
+same,Era of Reform and Revolution,Japanese Occupation,buhay,buhay,buhay,0.3133676554319209,0.6866323445680791,orthogonal_procrustes,2082,,423,125,scored,
+same,Era of Reform and Revolution,Japanese Occupation,araw,araw;arao,araw,0.4211220638160283,0.5788779361839718,orthogonal_procrustes,2082,,568,183,scored,
+same,Era of Reform and Revolution,Japanese Occupation,tubig,tubig,tubig,0.37581695067831933,0.6241830493216807,orthogonal_procrustes,2082,,121,93,scored,
+same,Era of Reform and Revolution,Japanese Occupation,langit,langit,langit,0.3564351646883358,0.6435648353116642,orthogonal_procrustes,2082,,175,68,scored,
+same,Era of Reform and Revolution,Japanese Occupation,gabi,gabi,gabi,0.5605616152976514,0.43943838470234864,orthogonal_procrustes,2082,,129,57,scored,
+same,Era of Reform and Revolution,Japanese Occupation,gutom,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",29,6,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50); Japanese_Occupation: below_min_count(6<50)
+same,Era of Reform and Revolution,Japanese Occupation,katawan,katawan;catauan,katawan,0.43068110442165675,0.5693188955783433,orthogonal_procrustes,2082,,98,144,scored,
+same,Era of Reform and Revolution,Japanese Occupation,ilog,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",48,4,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50); Japanese_Occupation: below_min_count(4<50)
+same,Era of Reform and Revolution,Japanese Occupation,taon,taon,,,,orthogonal_procrustes,2082,Japanese_Occupation,64,21,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Era of Reform and Revolution,Japanese Occupation,tao,tao;tauo,tao,0.19118703454905892,0.8088129654509411,orthogonal_procrustes,2082,,444,181,scored,
+changed,Era of Reform and Revolution,Japanese Occupation,babae,babai;babaye,babae;babai,0.499027410433102,0.5009725895668979,orthogonal_procrustes,2082,,103,83,scored,
+changed,Era of Reform and Revolution,Japanese Occupation,panahon,panahon,,,,orthogonal_procrustes,2082,Japanese_Occupation,159,34,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Era of Reform and Revolution,Japanese Occupation,bayan,bayan,,,,orthogonal_procrustes,2082,Japanese_Occupation,523,20,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Era of Reform and Revolution,Japanese Occupation,kaibigan,kaibigan;caibigan,,,,orthogonal_procrustes,2082,Japanese_Occupation,124,49,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Era of Reform and Revolution,Japanese Occupation,kerida,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Japanese_Occupation: not_in_vocab
+changed,Era of Reform and Revolution,Japanese Occupation,bahay,bahay,bahay,0.26061585390874925,0.7393841460912507,orthogonal_procrustes,2082,,394,58,scored,
+changed,Era of Reform and Revolution,Japanese Occupation,patong,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",8,0,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Japanese_Occupation: not_in_vocab
+changed,Era of Reform and Revolution,Japanese Occupation,papel,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",47,5,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50); Japanese_Occupation: below_min_count(5<50)
+changed,Era of Reform and Revolution,Japanese Occupation,libre,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Japanese_Occupation: not_in_vocab
+changed,Era of Reform and Revolution,Japanese Occupation,siguro,,,,,orthogonal_procrustes,2082,"Era_of_Reform_and_Revolution,Japanese_Occupation",17,0,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50); Japanese_Occupation: not_in_vocab
+same,Era of Reform and Revolution,Postwar & National Language Development Era,anak,anak;anac,anak,0.3548521057143709,0.645147894285629,orthogonal_procrustes,4101,,468,919,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,buhay,buhay,buhay,0.27136566386613686,0.7286343361338632,orthogonal_procrustes,4101,,423,636,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,araw,araw;arao,araw,0.3861817719609487,0.6138182280390513,orthogonal_procrustes,4101,,568,693,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,tubig,tubig,tubig,0.313815880200152,0.686184119799848,orthogonal_procrustes,4101,,121,124,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,langit,langit,langit,0.37694641310079335,0.6230535868992066,orthogonal_procrustes,4101,,175,194,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,gabi,gabi,gabi,0.3832867237491842,0.6167132762508158,orthogonal_procrustes,4101,,129,226,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,gutom,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",29,33,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Era of Reform and Revolution,Postwar & National Language Development Era,katawan,katawan;catauan,katawan,0.43162501504375994,0.5683749849562401,orthogonal_procrustes,4101,,98,175,scored,
+same,Era of Reform and Revolution,Postwar & National Language Development Era,ilog,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",48,33,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Era of Reform and Revolution,Postwar & National Language Development Era,taon,taon,taon,0.47150530007891894,0.5284946999210811,orthogonal_procrustes,4101,,64,140,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,tao,tao;tauo,tao,0.33569260941485896,0.6643073905851411,orthogonal_procrustes,4101,,444,477,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,babae,babai;babaye,babae;babai,0.32235318844202865,0.6776468115579714,orthogonal_procrustes,4101,,103,329,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,panahon,panahon,panahon,0.4277825650661766,0.5722174349338234,orthogonal_procrustes,4101,,159,245,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,bayan,bayan,bayan,0.449634342828223,0.550365657171777,orthogonal_procrustes,4101,,523,420,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,kaibigan,kaibigan;caibigan,kaibigan,0.5116306600537802,0.4883693399462198,orthogonal_procrustes,4101,,124,281,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,kerida,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,bahay,bahay,bahay,0.4713184683200378,0.5286815316799622,orthogonal_procrustes,4101,,394,823,scored,
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,patong,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",8,5,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Postwar___National_Language_Development_Era: below_min_count(5<50)
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,papel,,papel,,,orthogonal_procrustes,4101,Era_of_Reform_and_Revolution,47,59,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,libre,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Era of Reform and Revolution,Postwar & National Language Development Era,siguro,,,,,orthogonal_procrustes,4101,"Era_of_Reform_and_Revolution,Postwar___National_Language_Development_Era",17,8,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50); Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,anak,anak;anac,anak,0.37443041876222366,0.6255695812377764,orthogonal_procrustes,4456,,468,750,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,buhay,buhay,buhay,0.43716904837856013,0.5628309516214398,orthogonal_procrustes,4456,,423,729,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,araw,araw;arao,araw,0.36654618377765097,0.6334538162223491,orthogonal_procrustes,4456,,568,703,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,tubig,tubig,tubig,0.41108434075253264,0.5889156592474674,orthogonal_procrustes,4456,,121,293,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,langit,langit,langit,0.5103699799617772,0.48963002003822276,orthogonal_procrustes,4456,,175,229,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,gabi,gabi,gabi,0.3585140522518681,0.6414859477481318,orthogonal_procrustes,4456,,129,496,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,gutom,,gutom,,,orthogonal_procrustes,4456,Era_of_Reform_and_Revolution,29,78,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50)
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,katawan,katawan;catauan,katawan,0.44920580262410564,0.5507941973758943,orthogonal_procrustes,4456,,98,436,scored,
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,ilog,,ilog,,,orthogonal_procrustes,4456,Era_of_Reform_and_Revolution,48,92,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50)
+same,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,taon,taon,taon,0.41112548806939275,0.5888745119306072,orthogonal_procrustes,4456,,64,341,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,tao,tao;tauo,tao,0.36415338995414287,0.6358466100458571,orthogonal_procrustes,4456,,444,615,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,babae,babai;babaye,babae;babai,0.534398765624103,0.46560123437589696,orthogonal_procrustes,4456,,103,513,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,panahon,panahon,panahon,0.47178478896213005,0.52821521103787,orthogonal_procrustes,4456,,159,549,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,bayan,bayan,bayan,0.36487372837862114,0.6351262716213788,orthogonal_procrustes,4456,,523,312,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigan;caibigan,kaibigan,0.5025603116935108,0.4974396883064892,orthogonal_procrustes,4456,,124,192,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,kerida,,,,,orthogonal_procrustes,4456,"Era_of_Reform_and_Revolution,Martial_Law_Years___Bilingual_Policy_Era",0,8,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,bahay,bahay,bahay,0.37144250798920997,0.62855749201079,orthogonal_procrustes,4456,,394,720,scored,
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,patong,,,,,orthogonal_procrustes,4456,"Era_of_Reform_and_Revolution,Martial_Law_Years___Bilingual_Policy_Era",8,14,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,papel,,papel,,,orthogonal_procrustes,4456,Era_of_Reform_and_Revolution,47,105,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,libre,,,,,orthogonal_procrustes,4456,"Era_of_Reform_and_Revolution,Martial_Law_Years___Bilingual_Policy_Era",0,13,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Era of Reform and Revolution,Martial Law Years & Bilingual Policy Era,siguro,,siguro;seguro,,,orthogonal_procrustes,4456,Era_of_Reform_and_Revolution,17,175,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50)
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,anak,anak;anac,anak,0.39989110273348155,0.6001088972665185,orthogonal_procrustes,2886,,468,328,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.15914528443629983,0.8408547155637002,orthogonal_procrustes,2886,,423,255,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,araw,araw;arao,araw,0.3255485599080434,0.6744514400919566,orthogonal_procrustes,2886,,568,451,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.3101670808139545,0.6898329191860455,orthogonal_procrustes,2886,,121,109,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.3893702551711901,0.6106297448288098,orthogonal_procrustes,2886,,175,95,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.36113018642408135,0.6388698135759187,orthogonal_procrustes,2886,,129,189,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,gutom,,,,,orthogonal_procrustes,2886,"Era_of_Reform_and_Revolution,Democratic_Restoration___Constitutional_Filipino_Era",29,36,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,katawan,katawan;catauan,katawan,0.5171131649730405,0.4828868350269595,orthogonal_procrustes,2886,,98,117,scored,
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,ilog,,ilog,,,orthogonal_procrustes,2886,Era_of_Reform_and_Revolution,48,75,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50)
+same,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,taon,taon,taon,0.39418778792316067,0.6058122120768393,orthogonal_procrustes,2886,,64,129,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,tao,tao;tauo,tao,0.32828001709648885,0.6717199829035112,orthogonal_procrustes,2886,,444,258,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,babae,babai;babaye,babae,0.5653349307371645,0.43466506926283555,orthogonal_procrustes,2886,,103,129,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,panahon,panahon,panahon,0.4408882125727781,0.5591117874272219,orthogonal_procrustes,2886,,159,142,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,bayan,bayan,bayan,0.5911728833808249,0.40882711661917515,orthogonal_procrustes,2886,,523,116,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigan;caibigan,kaibigan,0.466579027750962,0.533420972249038,orthogonal_procrustes,2886,,124,59,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,2886,"Era_of_Reform_and_Revolution,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.4344020044160611,0.565597995583939,orthogonal_procrustes,2886,,394,319,scored,
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,2886,"Era_of_Reform_and_Revolution,Democratic_Restoration___Constitutional_Filipino_Era",8,0,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,papel,,,,,orthogonal_procrustes,2886,"Era_of_Reform_and_Revolution,Democratic_Restoration___Constitutional_Filipino_Era",47,28,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,2886,"Era_of_Reform_and_Revolution,Democratic_Restoration___Constitutional_Filipino_Era",0,19,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Era of Reform and Revolution,Democratic Restoration & Constitutional Filipino Era,siguro,,siguro,,,orthogonal_procrustes,2886,Era_of_Reform_and_Revolution,17,245,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50)
+same,Era of Reform and Revolution,Rise of Digital Communication Era,anak,anak;anac,anak;anac,0.44891975006676266,0.5510802499332373,orthogonal_procrustes,5000,,468,5819,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,buhay,buhay,buhay,0.42884236113902063,0.5711576388609794,orthogonal_procrustes,5000,,423,4994,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,araw,araw;arao,araw,0.47204276154371994,0.5279572384562801,orthogonal_procrustes,5000,,568,6390,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,tubig,tubig,tubig,0.48138973134469915,0.5186102686553009,orthogonal_procrustes,5000,,121,2000,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,langit,langit,langit,0.4568612214961498,0.5431387785038502,orthogonal_procrustes,5000,,175,687,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,gabi,gabi,gabi,0.5732341763788881,0.42676582362111193,orthogonal_procrustes,5000,,129,2107,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,gutom,,gutom,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,29,297,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50)
+same,Era of Reform and Revolution,Rise of Digital Communication Era,katawan,katawan;catauan,katawan,0.5341653687714926,0.46583463122850743,orthogonal_procrustes,5000,,98,2086,scored,
+same,Era of Reform and Revolution,Rise of Digital Communication Era,ilog,,ilog,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,48,950,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50)
+same,Era of Reform and Revolution,Rise of Digital Communication Era,taon,taon,taon,0.5175754677884954,0.4824245322115046,orthogonal_procrustes,5000,,64,4309,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,tao,tao;tauo,tao,0.29804934424925195,0.701950655750748,orthogonal_procrustes,5000,,444,9692,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,babae,babai;babaye,babae;babai;babaye,0.5226700140174042,0.4773299859825958,orthogonal_procrustes,5000,,103,3574,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,panahon,panahon,panahon,0.4375653221641993,0.5624346778358007,orthogonal_procrustes,5000,,159,3514,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,bayan,bayan,bayan,0.4958795308476739,0.5041204691523261,orthogonal_procrustes,5000,,523,2919,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,kaibigan,kaibigan;caibigan,kaibigan,0.492261685378271,0.507738314621729,orthogonal_procrustes,5000,,124,1640,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"Era_of_Reform_and_Revolution,Rise_of_Digital_Communication_Era",0,4,excluded,Era_of_Reform_and_Revolution: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,bahay,bahay,bahay,0.5533247612141764,0.4466752387858236,orthogonal_procrustes,5000,,394,5085,scored,
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"Era_of_Reform_and_Revolution,Rise_of_Digital_Communication_Era",8,29,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50); Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,papel,,papel,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,47,796,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,0,199,excluded,Era_of_Reform_and_Revolution: not_in_vocab
+changed,Era of Reform and Revolution,Rise of Digital Communication Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,17,1680,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50)
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,anak,anak;anac,anak;anac,0.5549468021789005,0.44505319782109953,orthogonal_procrustes,5000,,468,1390206,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.4255040484992996,0.5744959515007004,orthogonal_procrustes,5000,,423,705462,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,araw,araw;arao,araw;arao,0.59305050038239,0.40694949961760996,orthogonal_procrustes,5000,,568,524705,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.5043271483603557,0.49567285163964425,orthogonal_procrustes,5000,,121,84096,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,langit,langit,langit,0.5251219972200587,0.4748780027799413,orthogonal_procrustes,5000,,175,44500,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.555404112886495,0.44459588711350495,orthogonal_procrustes,5000,,129,127624,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,gutom,,gutom,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,29,36848,excluded,Era_of_Reform_and_Revolution: below_min_count(29<50)
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,katawan,katawan;catauan,katawan,0.564079342894715,0.43592065710528505,orthogonal_procrustes,5000,,98,107154,scored,
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,ilog,,ilog,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,48,19557,excluded,Era_of_Reform_and_Revolution: below_min_count(48<50)
+same,Era of Reform and Revolution,Digital-Dominant Contemporary Era,taon,taon,taon,0.5369167788470772,0.4630832211529228,orthogonal_procrustes,5000,,64,143218,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,tao,tao;tauo,tao;tauo,0.47724947643650506,0.5227505235634949,orthogonal_procrustes,5000,,444,943511,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,babae,babai;babaye,babae;babai;babaye,0.5909687395336437,0.4090312604663563,orthogonal_procrustes,5000,,103,881441,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.42143319112667665,0.5785668088733233,orthogonal_procrustes,5000,,159,180270,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.5130565901922314,0.4869434098077686,orthogonal_procrustes,5000,,523,151780,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,kaibigan,kaibigan;caibigan,kaibigan,0.55166088824898,0.44833911175102004,orthogonal_procrustes,5000,,124,148603,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,0,464,excluded,Era_of_Reform_and_Revolution: not_in_vocab
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.5241257989397771,0.47587420106022293,orthogonal_procrustes,5000,,394,532514,scored,
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,8,6732,excluded,Era_of_Reform_and_Revolution: below_min_count(8<50)
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,papel,,papel,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,47,25338,excluded,Era_of_Reform_and_Revolution: below_min_count(47<50)
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,0,34912,excluded,Era_of_Reform_and_Revolution: not_in_vocab
+changed,Era of Reform and Revolution,Digital-Dominant Contemporary Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Era_of_Reform_and_Revolution,17,272220,excluded,Era_of_Reform_and_Revolution: below_min_count(17<50)
+same,American Colonial Era,Commonwealth,anak,anak;anac,anak,0.5915352755269213,0.4084647244730787,orthogonal_procrustes,5000,,5781,976,scored,
+same,American Colonial Era,Commonwealth,buhay,buhay,buhay,0.4809307781970859,0.519069221802914,orthogonal_procrustes,5000,,5484,723,scored,
+same,American Colonial Era,Commonwealth,araw,araw;arao,araw,0.5168775494535565,0.48312245054644354,orthogonal_procrustes,5000,,6596,872,scored,
+same,American Colonial Era,Commonwealth,tubig,tubig,tubig,0.5965701435328644,0.4034298564671356,orthogonal_procrustes,5000,,1380,151,scored,
+same,American Colonial Era,Commonwealth,langit,langit,langit,0.6534185352034731,0.34658146479652685,orthogonal_procrustes,5000,,2066,243,scored,
+same,American Colonial Era,Commonwealth,gabi,gabi,gabi,0.5597856145551878,0.4402143854448122,orthogonal_procrustes,5000,,2330,326,scored,
+same,American Colonial Era,Commonwealth,gutom,gutom,,,,orthogonal_procrustes,5000,Commonwealth,289,32,excluded,Commonwealth: below_min_count(32<50)
+same,American Colonial Era,Commonwealth,katawan,katawan;catauan,katawan,0.6354749860711498,0.3645250139288502,orthogonal_procrustes,5000,,1953,280,scored,
+same,American Colonial Era,Commonwealth,ilog,ilog,,,,orthogonal_procrustes,5000,Commonwealth,536,38,excluded,Commonwealth: below_min_count(38<50)
+same,American Colonial Era,Commonwealth,taon,taon,taon,0.579073212930027,0.420926787069973,orthogonal_procrustes,5000,,1064,131,scored,
+changed,American Colonial Era,Commonwealth,tao,tao;tauo,tao,0.5424658266720128,0.4575341733279872,orthogonal_procrustes,5000,,5205,627,scored,
+changed,American Colonial Era,Commonwealth,babae,babae;babai;babaye,babae;babai,0.5911105617698796,0.40888943823012036,orthogonal_procrustes,5000,,3163,349,scored,
+changed,American Colonial Era,Commonwealth,panahon,panahon,panahon,0.5094934968087436,0.49050650319125644,orthogonal_procrustes,5000,,2375,323,scored,
+changed,American Colonial Era,Commonwealth,bayan,bayan,bayan,0.6423485576546609,0.3576514423453391,orthogonal_procrustes,5000,,3300,559,scored,
+changed,American Colonial Era,Commonwealth,kaibigan,kaibigan;caibigan,kaibigan,0.5306505337218549,0.4693494662781451,orthogonal_procrustes,5000,,2785,286,scored,
+changed,American Colonial Era,Commonwealth,kerida,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Commonwealth",0,0,excluded,American_Colonial_Era: not_in_vocab; Commonwealth: not_in_vocab
+changed,American Colonial Era,Commonwealth,bahay,bahay,bahay,0.5669523120958614,0.4330476879041386,orthogonal_procrustes,5000,,6261,525,scored,
+changed,American Colonial Era,Commonwealth,patong,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Commonwealth",12,2,excluded,American_Colonial_Era: below_min_count(12<50); Commonwealth: below_min_count(2<50)
+changed,American Colonial Era,Commonwealth,papel,papel,papel,0.6220868834706096,0.3779131165293904,orthogonal_procrustes,5000,,496,56,scored,
+changed,American Colonial Era,Commonwealth,libre,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Commonwealth",7,0,excluded,American_Colonial_Era: below_min_count(7<50); Commonwealth: not_in_vocab
+changed,American Colonial Era,Commonwealth,siguro,siguro;seguro,,,,orthogonal_procrustes,5000,Commonwealth,101,2,excluded,Commonwealth: below_min_count(2<50)
+same,American Colonial Era,Japanese Occupation,anak,anak;anac,anak,0.28461701393742334,0.7153829860625767,orthogonal_procrustes,4783,,5781,118,scored,
+same,American Colonial Era,Japanese Occupation,buhay,buhay,buhay,0.4764056632508365,0.5235943367491636,orthogonal_procrustes,4783,,5484,125,scored,
+same,American Colonial Era,Japanese Occupation,araw,araw;arao,araw,0.3722784676262012,0.6277215323737988,orthogonal_procrustes,4783,,6596,183,scored,
+same,American Colonial Era,Japanese Occupation,tubig,tubig,tubig,0.37088360671803083,0.6291163932819692,orthogonal_procrustes,4783,,1380,93,scored,
+same,American Colonial Era,Japanese Occupation,langit,langit,langit,0.6155193732241592,0.38448062677584083,orthogonal_procrustes,4783,,2066,68,scored,
+same,American Colonial Era,Japanese Occupation,gabi,gabi,gabi,0.49161893011571905,0.508381069884281,orthogonal_procrustes,4783,,2330,57,scored,
+same,American Colonial Era,Japanese Occupation,gutom,gutom,,,,orthogonal_procrustes,4783,Japanese_Occupation,289,6,excluded,Japanese_Occupation: below_min_count(6<50)
+same,American Colonial Era,Japanese Occupation,katawan,katawan;catauan,katawan,0.5615626913211546,0.43843730867884545,orthogonal_procrustes,4783,,1953,144,scored,
+same,American Colonial Era,Japanese Occupation,ilog,ilog,,,,orthogonal_procrustes,4783,Japanese_Occupation,536,4,excluded,Japanese_Occupation: below_min_count(4<50)
+same,American Colonial Era,Japanese Occupation,taon,taon,,,,orthogonal_procrustes,4783,Japanese_Occupation,1064,21,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,American Colonial Era,Japanese Occupation,tao,tao;tauo,tao,0.41835718706108915,0.5816428129389108,orthogonal_procrustes,4783,,5205,181,scored,
+changed,American Colonial Era,Japanese Occupation,babae,babae;babai;babaye,babae;babai,0.5633270878623741,0.43667291213762593,orthogonal_procrustes,4783,,3163,83,scored,
+changed,American Colonial Era,Japanese Occupation,panahon,panahon,,,,orthogonal_procrustes,4783,Japanese_Occupation,2375,34,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,American Colonial Era,Japanese Occupation,bayan,bayan,,,,orthogonal_procrustes,4783,Japanese_Occupation,3300,20,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,American Colonial Era,Japanese Occupation,kaibigan,kaibigan;caibigan,,,,orthogonal_procrustes,4783,Japanese_Occupation,2785,49,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,American Colonial Era,Japanese Occupation,kerida,,,,,orthogonal_procrustes,4783,"American_Colonial_Era,Japanese_Occupation",0,0,excluded,American_Colonial_Era: not_in_vocab; Japanese_Occupation: not_in_vocab
+changed,American Colonial Era,Japanese Occupation,bahay,bahay,bahay,0.4439782795067221,0.5560217204932779,orthogonal_procrustes,4783,,6261,58,scored,
+changed,American Colonial Era,Japanese Occupation,patong,,,,,orthogonal_procrustes,4783,"American_Colonial_Era,Japanese_Occupation",12,0,excluded,American_Colonial_Era: below_min_count(12<50); Japanese_Occupation: not_in_vocab
+changed,American Colonial Era,Japanese Occupation,papel,papel,,,,orthogonal_procrustes,4783,Japanese_Occupation,496,5,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,American Colonial Era,Japanese Occupation,libre,,,,,orthogonal_procrustes,4783,"American_Colonial_Era,Japanese_Occupation",7,0,excluded,American_Colonial_Era: below_min_count(7<50); Japanese_Occupation: not_in_vocab
+changed,American Colonial Era,Japanese Occupation,siguro,siguro;seguro,,,,orthogonal_procrustes,4783,Japanese_Occupation,101,0,excluded,Japanese_Occupation: not_in_vocab
+same,American Colonial Era,Postwar & National Language Development Era,anak,anak;anac,anak,0.5956703915475972,0.40432960845240284,orthogonal_procrustes,5000,,5781,919,scored,
+same,American Colonial Era,Postwar & National Language Development Era,buhay,buhay,buhay,0.5614719555469841,0.43852804445301585,orthogonal_procrustes,5000,,5484,636,scored,
+same,American Colonial Era,Postwar & National Language Development Era,araw,araw;arao,araw,0.4732566394595795,0.5267433605404205,orthogonal_procrustes,5000,,6596,693,scored,
+same,American Colonial Era,Postwar & National Language Development Era,tubig,tubig,tubig,0.5196268065041353,0.4803731934958647,orthogonal_procrustes,5000,,1380,124,scored,
+same,American Colonial Era,Postwar & National Language Development Era,langit,langit,langit,0.5659386803687294,0.4340613196312706,orthogonal_procrustes,5000,,2066,194,scored,
+same,American Colonial Era,Postwar & National Language Development Era,gabi,gabi,gabi,0.6339775900188017,0.3660224099811983,orthogonal_procrustes,5000,,2330,226,scored,
+same,American Colonial Era,Postwar & National Language Development Era,gutom,gutom,,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,289,33,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,American Colonial Era,Postwar & National Language Development Era,katawan,katawan;catauan,katawan,0.5507563663308644,0.44924363366913556,orthogonal_procrustes,5000,,1953,175,scored,
+same,American Colonial Era,Postwar & National Language Development Era,ilog,ilog,,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,536,33,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,American Colonial Era,Postwar & National Language Development Era,taon,taon,taon,0.6364915803255187,0.36350841967448133,orthogonal_procrustes,5000,,1064,140,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,tao,tao;tauo,tao,0.47371746504304885,0.5262825349569511,orthogonal_procrustes,5000,,5205,477,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,babae,babae;babai;babaye,babae;babai,0.4811372860883659,0.5188627139116341,orthogonal_procrustes,5000,,3163,329,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,panahon,panahon,panahon,0.5201710498871229,0.4798289501128771,orthogonal_procrustes,5000,,2375,245,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,bayan,bayan,bayan,0.7206269366106608,0.2793730633893392,orthogonal_procrustes,5000,,3300,420,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,kaibigan,kaibigan;caibigan,kaibigan,0.6237700284225994,0.37622997157740057,orthogonal_procrustes,5000,,2785,281,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,kerida,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Postwar___National_Language_Development_Era",0,0,excluded,American_Colonial_Era: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,American Colonial Era,Postwar & National Language Development Era,bahay,bahay,bahay,0.561208585284501,0.438791414715499,orthogonal_procrustes,5000,,6261,823,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,patong,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Postwar___National_Language_Development_Era",12,5,excluded,American_Colonial_Era: below_min_count(12<50); Postwar___National_Language_Development_Era: below_min_count(5<50)
+changed,American Colonial Era,Postwar & National Language Development Era,papel,papel,papel,0.6814190180901343,0.3185809819098657,orthogonal_procrustes,5000,,496,59,scored,
+changed,American Colonial Era,Postwar & National Language Development Era,libre,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Postwar___National_Language_Development_Era",7,0,excluded,American_Colonial_Era: below_min_count(7<50); Postwar___National_Language_Development_Era: not_in_vocab
+changed,American Colonial Era,Postwar & National Language Development Era,siguro,siguro;seguro,,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,101,8,excluded,Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,anak,anak;anac,anak,0.5100872216039929,0.4899127783960071,orthogonal_procrustes,5000,,5781,750,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,buhay,buhay,buhay,0.5703516683150853,0.4296483316849147,orthogonal_procrustes,5000,,5484,729,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,araw,araw;arao,araw,0.6928037581252807,0.3071962418747193,orthogonal_procrustes,5000,,6596,703,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,tubig,tubig,tubig,0.5626573777282824,0.4373426222717176,orthogonal_procrustes,5000,,1380,293,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,langit,langit,langit,0.5329023372905175,0.4670976627094825,orthogonal_procrustes,5000,,2066,229,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,gabi,gabi,gabi,0.5350819783839579,0.4649180216160421,orthogonal_procrustes,5000,,2330,496,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,gutom,gutom,gutom,0.515046286955422,0.484953713044578,orthogonal_procrustes,5000,,289,78,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,katawan,katawan;catauan,katawan,0.6164770720578825,0.3835229279421175,orthogonal_procrustes,5000,,1953,436,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,ilog,ilog,ilog,0.44500602906051073,0.5549939709394893,orthogonal_procrustes,5000,,536,92,scored,
+same,American Colonial Era,Martial Law Years & Bilingual Policy Era,taon,taon,taon,0.5394711756778937,0.4605288243221063,orthogonal_procrustes,5000,,1064,341,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,tao,tao;tauo,tao,0.460300072867191,0.539699927132809,orthogonal_procrustes,5000,,5205,615,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,babae,babae;babai;babaye,babae;babai,0.6595052534307624,0.3404947465692376,orthogonal_procrustes,5000,,3163,513,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,panahon,panahon,panahon,0.5445200321134673,0.45547996788653267,orthogonal_procrustes,5000,,2375,549,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,bayan,bayan,bayan,0.646812534336148,0.35318746566385195,orthogonal_procrustes,5000,,3300,312,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigan;caibigan,kaibigan,0.5565631050449521,0.4434368949550479,orthogonal_procrustes,5000,,2785,192,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,kerida,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Martial_Law_Years___Bilingual_Policy_Era",0,8,excluded,American_Colonial_Era: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,bahay,bahay,bahay,0.6365681879122431,0.3634318120877569,orthogonal_procrustes,5000,,6261,720,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,patong,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Martial_Law_Years___Bilingual_Policy_Era",12,14,excluded,American_Colonial_Era: below_min_count(12<50); Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,papel,papel,papel,0.6130566577752422,0.3869433422247578,orthogonal_procrustes,5000,,496,105,scored,
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,libre,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Martial_Law_Years___Bilingual_Policy_Era",7,13,excluded,American_Colonial_Era: below_min_count(7<50); Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,American Colonial Era,Martial Law Years & Bilingual Policy Era,siguro,siguro;seguro,siguro;seguro,0.6314591610743447,0.36854083892565526,orthogonal_procrustes,5000,,101,175,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,anak,anak;anac,anak,0.5100727835945965,0.4899272164054035,orthogonal_procrustes,5000,,5781,328,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.43441504102079503,0.565584958979205,orthogonal_procrustes,5000,,5484,255,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,araw,araw;arao,araw,0.4894279864561438,0.5105720135438562,orthogonal_procrustes,5000,,6596,451,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.39910857574430936,0.6008914242556906,orthogonal_procrustes,5000,,1380,109,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.4533998060860792,0.5466001939139208,orthogonal_procrustes,5000,,2066,95,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.4840666998974997,0.5159333001025004,orthogonal_procrustes,5000,,2330,189,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,gutom,gutom,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,289,36,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,katawan,katawan;catauan,katawan,0.5320872301895699,0.46791276981043006,orthogonal_procrustes,5000,,1953,117,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,ilog,ilog,ilog,0.5160267267449136,0.48397327325508643,orthogonal_procrustes,5000,,536,75,scored,
+same,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,taon,taon,taon,0.504312400804599,0.49568759919540095,orthogonal_procrustes,5000,,1064,129,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,tao,tao;tauo,tao,0.4117586512865784,0.5882413487134216,orthogonal_procrustes,5000,,5205,258,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,babae,babae;babai;babaye,babae,0.5385920399976917,0.4614079600023083,orthogonal_procrustes,5000,,3163,129,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,panahon,panahon,panahon,0.5277398225424513,0.47226017745754867,orthogonal_procrustes,5000,,2375,142,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,bayan,bayan,bayan,0.5914124354748971,0.4085875645251029,orthogonal_procrustes,5000,,3300,116,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigan;caibigan,kaibigan,0.5302817307851465,0.4697182692148535,orthogonal_procrustes,5000,,2785,59,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,American_Colonial_Era: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.5232171011039405,0.4767828988960595,orthogonal_procrustes,5000,,6261,319,scored,
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Democratic_Restoration___Constitutional_Filipino_Era",12,0,excluded,American_Colonial_Era: below_min_count(12<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,papel,papel,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,496,28,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Democratic_Restoration___Constitutional_Filipino_Era",7,19,excluded,American_Colonial_Era: below_min_count(7<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,American Colonial Era,Democratic Restoration & Constitutional Filipino Era,siguro,siguro;seguro,siguro,0.4986415959853014,0.5013584040146986,orthogonal_procrustes,5000,,101,245,scored,
+same,American Colonial Era,Rise of Digital Communication Era,anak,anak;anac,anak;anac,0.6342307110282914,0.3657692889717086,orthogonal_procrustes,5000,,5781,5819,scored,
+same,American Colonial Era,Rise of Digital Communication Era,buhay,buhay,buhay,0.6346909165147766,0.3653090834852234,orthogonal_procrustes,5000,,5484,4994,scored,
+same,American Colonial Era,Rise of Digital Communication Era,araw,araw;arao,araw,0.6545153917187853,0.34548460828121474,orthogonal_procrustes,5000,,6596,6390,scored,
+same,American Colonial Era,Rise of Digital Communication Era,tubig,tubig,tubig,0.6500232833595804,0.3499767166404196,orthogonal_procrustes,5000,,1380,2000,scored,
+same,American Colonial Era,Rise of Digital Communication Era,langit,langit,langit,0.7023822552018771,0.29761774479812286,orthogonal_procrustes,5000,,2066,687,scored,
+same,American Colonial Era,Rise of Digital Communication Era,gabi,gabi,gabi,0.674683301512618,0.325316698487382,orthogonal_procrustes,5000,,2330,2107,scored,
+same,American Colonial Era,Rise of Digital Communication Era,gutom,gutom,gutom,0.6394230326133827,0.36057696738661726,orthogonal_procrustes,5000,,289,297,scored,
+same,American Colonial Era,Rise of Digital Communication Era,katawan,katawan;catauan,katawan,0.6964150441619283,0.30358495583807166,orthogonal_procrustes,5000,,1953,2086,scored,
+same,American Colonial Era,Rise of Digital Communication Era,ilog,ilog,ilog,0.7109340128649237,0.28906598713507625,orthogonal_procrustes,5000,,536,950,scored,
+same,American Colonial Era,Rise of Digital Communication Era,taon,taon,taon,0.6321468291948689,0.36785317080513114,orthogonal_procrustes,5000,,1064,4309,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,tao,tao;tauo,tao,0.5026322005742243,0.4973677994257757,orthogonal_procrustes,5000,,5205,9692,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,babae,babae;babai;babaye,babae;babai;babaye,0.6862376170259923,0.3137623829740077,orthogonal_procrustes,5000,,3163,3574,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,panahon,panahon,panahon,0.5649088063930181,0.4350911936069819,orthogonal_procrustes,5000,,2375,3514,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,bayan,bayan,bayan,0.673488897986803,0.326511102013197,orthogonal_procrustes,5000,,3300,2919,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,kaibigan,kaibigan;caibigan,kaibigan,0.673740544247053,0.326259455752947,orthogonal_procrustes,5000,,2785,1640,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Rise_of_Digital_Communication_Era",0,4,excluded,American_Colonial_Era: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,American Colonial Era,Rise of Digital Communication Era,bahay,bahay,bahay,0.6608704310254241,0.3391295689745759,orthogonal_procrustes,5000,,6261,5085,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"American_Colonial_Era,Rise_of_Digital_Communication_Era",12,29,excluded,American_Colonial_Era: below_min_count(12<50); Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,American Colonial Era,Rise of Digital Communication Era,papel,papel,papel,0.6333948279589225,0.36660517204107745,orthogonal_procrustes,5000,,496,796,scored,
+changed,American Colonial Era,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,American_Colonial_Era,7,199,excluded,American_Colonial_Era: below_min_count(7<50)
+changed,American Colonial Era,Rise of Digital Communication Era,siguro,siguro;seguro,siguro;seguro,0.5942738849596145,0.40572611504038547,orthogonal_procrustes,5000,,101,1680,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,anak,anak;anac,anak;anac,0.7914565657244548,0.20854343427554523,orthogonal_procrustes,5000,,5781,1390206,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.6474201242233621,0.35257987577663785,orthogonal_procrustes,5000,,5484,705462,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,araw,araw;arao,araw;arao,0.6325250848130196,0.3674749151869804,orthogonal_procrustes,5000,,6596,524705,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.6933653201662308,0.30663467983376924,orthogonal_procrustes,5000,,1380,84096,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,langit,langit,langit,0.5897770042019544,0.41022299579804555,orthogonal_procrustes,5000,,2066,44500,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.7475295342456644,0.2524704657543356,orthogonal_procrustes,5000,,2330,127624,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,gutom,gutom,gutom,0.7203744381399761,0.27962556186002385,orthogonal_procrustes,5000,,289,36848,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,katawan,katawan;catauan,katawan,0.7572449655105835,0.2427550344894165,orthogonal_procrustes,5000,,1953,107154,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,ilog,ilog,ilog,0.6316321512168062,0.36836784878319384,orthogonal_procrustes,5000,,536,19557,scored,
+same,American Colonial Era,Digital-Dominant Contemporary Era,taon,taon,taon,0.5941304612899797,0.4058695387100203,orthogonal_procrustes,5000,,1064,143218,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,tao,tao;tauo,tao;tauo,0.5765983939572693,0.4234016060427307,orthogonal_procrustes,5000,,5205,943511,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,babae,babae;babai;babaye,babae;babai;babaye,0.6414641297482921,0.35853587025170786,orthogonal_procrustes,5000,,3163,881441,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.6057166144297929,0.39428338557020715,orthogonal_procrustes,5000,,2375,180270,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.7011037032614243,0.29889629673857565,orthogonal_procrustes,5000,,3300,151780,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,kaibigan,kaibigan;caibigan,kaibigan,0.674227246457617,0.325772753542383,orthogonal_procrustes,5000,,2785,148603,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,American_Colonial_Era,0,464,excluded,American_Colonial_Era: not_in_vocab
+changed,American Colonial Era,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.6834667934140043,0.3165332065859957,orthogonal_procrustes,5000,,6261,532514,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,American_Colonial_Era,12,6732,excluded,American_Colonial_Era: below_min_count(12<50)
+changed,American Colonial Era,Digital-Dominant Contemporary Era,papel,papel,papel,0.6599897938434754,0.34001020615652455,orthogonal_procrustes,5000,,496,25338,scored,
+changed,American Colonial Era,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,American_Colonial_Era,7,34912,excluded,American_Colonial_Era: below_min_count(7<50)
+changed,American Colonial Era,Digital-Dominant Contemporary Era,siguro,siguro;seguro,siguro;seguro,0.6302520560415702,0.3697479439584298,orthogonal_procrustes,5000,,101,272220,scored,
+same,Commonwealth,Japanese Occupation,anak,anak,anak,0.4618195621382468,0.5381804378617532,orthogonal_procrustes,3863,,976,118,scored,
+same,Commonwealth,Japanese Occupation,buhay,buhay,buhay,0.4440406465021354,0.5559593534978646,orthogonal_procrustes,3863,,723,125,scored,
+same,Commonwealth,Japanese Occupation,araw,araw,araw,0.41496126708442116,0.5850387329155788,orthogonal_procrustes,3863,,872,183,scored,
+same,Commonwealth,Japanese Occupation,tubig,tubig,tubig,0.4480039935423463,0.5519960064576537,orthogonal_procrustes,3863,,151,93,scored,
+same,Commonwealth,Japanese Occupation,langit,langit,langit,0.5876607021956015,0.4123392978043985,orthogonal_procrustes,3863,,243,68,scored,
+same,Commonwealth,Japanese Occupation,gabi,gabi,gabi,0.4290760015535088,0.5709239984464912,orthogonal_procrustes,3863,,326,57,scored,
+same,Commonwealth,Japanese Occupation,gutom,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",32,6,excluded,Commonwealth: below_min_count(32<50); Japanese_Occupation: below_min_count(6<50)
+same,Commonwealth,Japanese Occupation,katawan,katawan,katawan,0.5940287904906209,0.40597120950937915,orthogonal_procrustes,3863,,280,144,scored,
+same,Commonwealth,Japanese Occupation,ilog,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",38,4,excluded,Commonwealth: below_min_count(38<50); Japanese_Occupation: below_min_count(4<50)
+same,Commonwealth,Japanese Occupation,taon,taon,,,,orthogonal_procrustes,3863,Japanese_Occupation,131,21,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Commonwealth,Japanese Occupation,tao,tao,tao,0.27896677727584057,0.7210332227241594,orthogonal_procrustes,3863,,627,181,scored,
+changed,Commonwealth,Japanese Occupation,babae,babae;babai,babae;babai,0.5099385185773332,0.4900614814226668,orthogonal_procrustes,3863,,349,83,scored,
+changed,Commonwealth,Japanese Occupation,panahon,panahon,,,,orthogonal_procrustes,3863,Japanese_Occupation,323,34,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Commonwealth,Japanese Occupation,bayan,bayan,,,,orthogonal_procrustes,3863,Japanese_Occupation,559,20,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Commonwealth,Japanese Occupation,kaibigan,kaibigan,,,,orthogonal_procrustes,3863,Japanese_Occupation,286,49,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Commonwealth,Japanese Occupation,kerida,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",0,0,excluded,Commonwealth: not_in_vocab; Japanese_Occupation: not_in_vocab
+changed,Commonwealth,Japanese Occupation,bahay,bahay,bahay,0.49687009782667885,0.5031299021733211,orthogonal_procrustes,3863,,525,58,scored,
+changed,Commonwealth,Japanese Occupation,patong,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",2,0,excluded,Commonwealth: below_min_count(2<50); Japanese_Occupation: not_in_vocab
+changed,Commonwealth,Japanese Occupation,papel,papel,,,,orthogonal_procrustes,3863,Japanese_Occupation,56,5,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,Commonwealth,Japanese Occupation,libre,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",0,0,excluded,Commonwealth: not_in_vocab; Japanese_Occupation: not_in_vocab
+changed,Commonwealth,Japanese Occupation,siguro,,,,,orthogonal_procrustes,3863,"Commonwealth,Japanese_Occupation",2,0,excluded,Commonwealth: below_min_count(2<50); Japanese_Occupation: not_in_vocab
+same,Commonwealth,Postwar & National Language Development Era,anak,anak,anak,0.38114934325670363,0.6188506567432963,orthogonal_procrustes,5000,,976,919,scored,
+same,Commonwealth,Postwar & National Language Development Era,buhay,buhay,buhay,0.5007841816563093,0.49921581834369066,orthogonal_procrustes,5000,,723,636,scored,
+same,Commonwealth,Postwar & National Language Development Era,araw,araw,araw,0.46001632519646446,0.5399836748035356,orthogonal_procrustes,5000,,872,693,scored,
+same,Commonwealth,Postwar & National Language Development Era,tubig,tubig,tubig,0.41922219803970984,0.5807778019602902,orthogonal_procrustes,5000,,151,124,scored,
+same,Commonwealth,Postwar & National Language Development Era,langit,langit,langit,0.5565634543441944,0.4434365456558056,orthogonal_procrustes,5000,,243,194,scored,
+same,Commonwealth,Postwar & National Language Development Era,gabi,gabi,gabi,0.42590137166612996,0.57409862833387,orthogonal_procrustes,5000,,326,226,scored,
+same,Commonwealth,Postwar & National Language Development Era,gutom,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",32,33,excluded,Commonwealth: below_min_count(32<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Commonwealth,Postwar & National Language Development Era,katawan,katawan,katawan,0.5542652446634149,0.44573475533658513,orthogonal_procrustes,5000,,280,175,scored,
+same,Commonwealth,Postwar & National Language Development Era,ilog,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",38,33,excluded,Commonwealth: below_min_count(38<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Commonwealth,Postwar & National Language Development Era,taon,taon,taon,0.437959477803499,0.562040522196501,orthogonal_procrustes,5000,,131,140,scored,
+changed,Commonwealth,Postwar & National Language Development Era,tao,tao,tao,0.4762956292816747,0.5237043707183253,orthogonal_procrustes,5000,,627,477,scored,
+changed,Commonwealth,Postwar & National Language Development Era,babae,babae;babai,babae;babai,0.526924493770193,0.473075506229807,orthogonal_procrustes,5000,,349,329,scored,
+changed,Commonwealth,Postwar & National Language Development Era,panahon,panahon,panahon,0.3648547646580107,0.6351452353419893,orthogonal_procrustes,5000,,323,245,scored,
+changed,Commonwealth,Postwar & National Language Development Era,bayan,bayan,bayan,0.587499380167022,0.41250061983297803,orthogonal_procrustes,5000,,559,420,scored,
+changed,Commonwealth,Postwar & National Language Development Era,kaibigan,kaibigan,kaibigan,0.5696808715852745,0.4303191284147255,orthogonal_procrustes,5000,,286,281,scored,
+changed,Commonwealth,Postwar & National Language Development Era,kerida,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",0,0,excluded,Commonwealth: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Commonwealth,Postwar & National Language Development Era,bahay,bahay,bahay,0.5127769620074099,0.48722303799259015,orthogonal_procrustes,5000,,525,823,scored,
+changed,Commonwealth,Postwar & National Language Development Era,patong,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",2,5,excluded,Commonwealth: below_min_count(2<50); Postwar___National_Language_Development_Era: below_min_count(5<50)
+changed,Commonwealth,Postwar & National Language Development Era,papel,papel,papel,0.5412290787023725,0.45877092129762753,orthogonal_procrustes,5000,,56,59,scored,
+changed,Commonwealth,Postwar & National Language Development Era,libre,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",0,0,excluded,Commonwealth: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Commonwealth,Postwar & National Language Development Era,siguro,,,,,orthogonal_procrustes,5000,"Commonwealth,Postwar___National_Language_Development_Era",2,8,excluded,Commonwealth: below_min_count(2<50); Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,anak,anak,anak,0.5045586899068186,0.4954413100931814,orthogonal_procrustes,5000,,976,750,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,buhay,buhay,buhay,0.46116627223216494,0.538833727767835,orthogonal_procrustes,5000,,723,729,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,araw,araw,araw,0.5581860251280107,0.44181397487198926,orthogonal_procrustes,5000,,872,703,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,tubig,tubig,tubig,0.44481173671065033,0.5551882632893497,orthogonal_procrustes,5000,,151,293,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,langit,langit,langit,0.4680141501960112,0.5319858498039888,orthogonal_procrustes,5000,,243,229,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,gabi,gabi,gabi,0.4533803473789013,0.5466196526210987,orthogonal_procrustes,5000,,326,496,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,gutom,,gutom,,,orthogonal_procrustes,5000,Commonwealth,32,78,excluded,Commonwealth: below_min_count(32<50)
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,katawan,katawan,katawan,0.5163524519608313,0.48364754803916865,orthogonal_procrustes,5000,,280,436,scored,
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,ilog,,ilog,,,orthogonal_procrustes,5000,Commonwealth,38,92,excluded,Commonwealth: below_min_count(38<50)
+same,Commonwealth,Martial Law Years & Bilingual Policy Era,taon,taon,taon,0.5671136365508563,0.43288636344914366,orthogonal_procrustes,5000,,131,341,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,tao,tao,tao,0.3519868271416312,0.6480131728583688,orthogonal_procrustes,5000,,627,615,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,babae,babae;babai,babae;babai,0.49599817902719595,0.5040018209728041,orthogonal_procrustes,5000,,349,513,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,panahon,panahon,panahon,0.5318132100532038,0.4681867899467962,orthogonal_procrustes,5000,,323,549,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,bayan,bayan,bayan,0.5482053336081854,0.45179466639181465,orthogonal_procrustes,5000,,559,312,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigan,kaibigan,0.4773101498710818,0.5226898501289182,orthogonal_procrustes,5000,,286,192,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,kerida,,,,,orthogonal_procrustes,5000,"Commonwealth,Martial_Law_Years___Bilingual_Policy_Era",0,8,excluded,Commonwealth: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,bahay,bahay,bahay,0.45701874563199624,0.5429812543680037,orthogonal_procrustes,5000,,525,720,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,patong,,,,,orthogonal_procrustes,5000,"Commonwealth,Martial_Law_Years___Bilingual_Policy_Era",2,14,excluded,Commonwealth: below_min_count(2<50); Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,papel,papel,papel,0.6383040977159428,0.36169590228405724,orthogonal_procrustes,5000,,56,105,scored,
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,libre,,,,,orthogonal_procrustes,5000,"Commonwealth,Martial_Law_Years___Bilingual_Policy_Era",0,13,excluded,Commonwealth: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Commonwealth,Martial Law Years & Bilingual Policy Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Commonwealth,2,175,excluded,Commonwealth: below_min_count(2<50)
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,anak,anak,anak,0.4430962794822198,0.5569037205177803,orthogonal_procrustes,5000,,976,328,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.42480976679096677,0.5751902332090333,orthogonal_procrustes,5000,,723,255,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,araw,araw,araw,0.3887548058038232,0.6112451941961767,orthogonal_procrustes,5000,,872,451,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.39790955185762344,0.6020904481423766,orthogonal_procrustes,5000,,151,109,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.4674476280405408,0.5325523719594591,orthogonal_procrustes,5000,,243,95,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.37530683813907595,0.624693161860924,orthogonal_procrustes,5000,,326,189,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,gutom,,,,,orthogonal_procrustes,5000,"Commonwealth,Democratic_Restoration___Constitutional_Filipino_Era",32,36,excluded,Commonwealth: below_min_count(32<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,katawan,katawan,katawan,0.5178076951176188,0.4821923048823812,orthogonal_procrustes,5000,,280,117,scored,
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,ilog,,ilog,,,orthogonal_procrustes,5000,Commonwealth,38,75,excluded,Commonwealth: below_min_count(38<50)
+same,Commonwealth,Democratic Restoration & Constitutional Filipino Era,taon,taon,taon,0.4282468735672399,0.5717531264327601,orthogonal_procrustes,5000,,131,129,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,tao,tao,tao,0.3796446876521025,0.6203553123478975,orthogonal_procrustes,5000,,627,258,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,babae,babae;babai,babae,0.55728868268635,0.44271131731365,orthogonal_procrustes,5000,,349,129,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,panahon,panahon,panahon,0.5062037892536511,0.49379621074634894,orthogonal_procrustes,5000,,323,142,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,bayan,bayan,bayan,0.5848108277832973,0.4151891722167027,orthogonal_procrustes,5000,,559,116,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigan,kaibigan,0.3553474043848048,0.6446525956151952,orthogonal_procrustes,5000,,286,59,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,5000,"Commonwealth,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,Commonwealth: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.43788419009883683,0.5621158099011632,orthogonal_procrustes,5000,,525,319,scored,
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,5000,"Commonwealth,Democratic_Restoration___Constitutional_Filipino_Era",2,0,excluded,Commonwealth: below_min_count(2<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,papel,papel,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,56,28,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,5000,"Commonwealth,Democratic_Restoration___Constitutional_Filipino_Era",0,19,excluded,Commonwealth: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Commonwealth,Democratic Restoration & Constitutional Filipino Era,siguro,,siguro,,,orthogonal_procrustes,5000,Commonwealth,2,245,excluded,Commonwealth: below_min_count(2<50)
+same,Commonwealth,Rise of Digital Communication Era,anak,anak,anak;anac,0.47968473580251597,0.520315264197484,orthogonal_procrustes,5000,,976,5819,scored,
+same,Commonwealth,Rise of Digital Communication Era,buhay,buhay,buhay,0.5610250196700162,0.43897498032998383,orthogonal_procrustes,5000,,723,4994,scored,
+same,Commonwealth,Rise of Digital Communication Era,araw,araw,araw,0.4729371060572326,0.5270628939427674,orthogonal_procrustes,5000,,872,6390,scored,
+same,Commonwealth,Rise of Digital Communication Era,tubig,tubig,tubig,0.4906353184828056,0.5093646815171944,orthogonal_procrustes,5000,,151,2000,scored,
+same,Commonwealth,Rise of Digital Communication Era,langit,langit,langit,0.6350166131665702,0.3649833868334298,orthogonal_procrustes,5000,,243,687,scored,
+same,Commonwealth,Rise of Digital Communication Era,gabi,gabi,gabi,0.5879425451565808,0.41205745484341916,orthogonal_procrustes,5000,,326,2107,scored,
+same,Commonwealth,Rise of Digital Communication Era,gutom,,gutom,,,orthogonal_procrustes,5000,Commonwealth,32,297,excluded,Commonwealth: below_min_count(32<50)
+same,Commonwealth,Rise of Digital Communication Era,katawan,katawan,katawan,0.5241448857160035,0.4758551142839965,orthogonal_procrustes,5000,,280,2086,scored,
+same,Commonwealth,Rise of Digital Communication Era,ilog,,ilog,,,orthogonal_procrustes,5000,Commonwealth,38,950,excluded,Commonwealth: below_min_count(38<50)
+same,Commonwealth,Rise of Digital Communication Era,taon,taon,taon,0.5580272357361402,0.4419727642638598,orthogonal_procrustes,5000,,131,4309,scored,
+changed,Commonwealth,Rise of Digital Communication Era,tao,tao,tao,0.46477645798493983,0.5352235420150602,orthogonal_procrustes,5000,,627,9692,scored,
+changed,Commonwealth,Rise of Digital Communication Era,babae,babae;babai,babae;babai;babaye,0.49854288044595085,0.5014571195540491,orthogonal_procrustes,5000,,349,3574,scored,
+changed,Commonwealth,Rise of Digital Communication Era,panahon,panahon,panahon,0.4694863972373064,0.5305136027626935,orthogonal_procrustes,5000,,323,3514,scored,
+changed,Commonwealth,Rise of Digital Communication Era,bayan,bayan,bayan,0.6223819231512732,0.37761807684872684,orthogonal_procrustes,5000,,559,2919,scored,
+changed,Commonwealth,Rise of Digital Communication Era,kaibigan,kaibigan,kaibigan,0.6103533669772477,0.38964663302275226,orthogonal_procrustes,5000,,286,1640,scored,
+changed,Commonwealth,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"Commonwealth,Rise_of_Digital_Communication_Era",0,4,excluded,Commonwealth: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Commonwealth,Rise of Digital Communication Era,bahay,bahay,bahay,0.45698811585131244,0.5430118841486875,orthogonal_procrustes,5000,,525,5085,scored,
+changed,Commonwealth,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"Commonwealth,Rise_of_Digital_Communication_Era",2,29,excluded,Commonwealth: below_min_count(2<50); Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Commonwealth,Rise of Digital Communication Era,papel,papel,papel,0.5207221649246268,0.47927783507537325,orthogonal_procrustes,5000,,56,796,scored,
+changed,Commonwealth,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,Commonwealth,0,199,excluded,Commonwealth: not_in_vocab
+changed,Commonwealth,Rise of Digital Communication Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Commonwealth,2,1680,excluded,Commonwealth: below_min_count(2<50)
+same,Commonwealth,Digital-Dominant Contemporary Era,anak,anak,anak;anac,0.5985134190933087,0.4014865809066913,orthogonal_procrustes,5000,,976,1390206,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.5097508991493214,0.49024910085067863,orthogonal_procrustes,5000,,723,705462,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.5250621995186423,0.4749378004813577,orthogonal_procrustes,5000,,872,524705,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.5552436267837806,0.4447563732162194,orthogonal_procrustes,5000,,151,84096,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,langit,langit,langit,0.6086223421696296,0.3913776578303704,orthogonal_procrustes,5000,,243,44500,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.7152946254851686,0.28470537451483136,orthogonal_procrustes,5000,,326,127624,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,gutom,,gutom,,,orthogonal_procrustes,5000,Commonwealth,32,36848,excluded,Commonwealth: below_min_count(32<50)
+same,Commonwealth,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.5184606643577893,0.48153933564221074,orthogonal_procrustes,5000,,280,107154,scored,
+same,Commonwealth,Digital-Dominant Contemporary Era,ilog,,ilog,,,orthogonal_procrustes,5000,Commonwealth,38,19557,excluded,Commonwealth: below_min_count(38<50)
+same,Commonwealth,Digital-Dominant Contemporary Era,taon,taon,taon,0.5912691256292915,0.40873087437070854,orthogonal_procrustes,5000,,131,143218,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.5308508639109851,0.4691491360890149,orthogonal_procrustes,5000,,627,943511,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,babae,babae;babai,babae;babai;babaye,0.5343286833357246,0.4656713166642754,orthogonal_procrustes,5000,,349,881441,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.5202581565264572,0.47974184347354276,orthogonal_procrustes,5000,,323,180270,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.543164222500545,0.45683577749945503,orthogonal_procrustes,5000,,559,151780,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,kaibigan,kaibigan,kaibigan,0.5636739182217982,0.43632608177820176,orthogonal_procrustes,5000,,286,148603,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Commonwealth,0,464,excluded,Commonwealth: not_in_vocab
+changed,Commonwealth,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.522991103056786,0.477008896943214,orthogonal_procrustes,5000,,525,532514,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Commonwealth,2,6732,excluded,Commonwealth: below_min_count(2<50)
+changed,Commonwealth,Digital-Dominant Contemporary Era,papel,papel,papel,0.5266462145641557,0.4733537854358443,orthogonal_procrustes,5000,,56,25338,scored,
+changed,Commonwealth,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,Commonwealth,0,34912,excluded,Commonwealth: not_in_vocab
+changed,Commonwealth,Digital-Dominant Contemporary Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Commonwealth,2,272220,excluded,Commonwealth: below_min_count(2<50)
+same,Japanese Occupation,Postwar & National Language Development Era,anak,anak,anak,0.23614191394014422,0.7638580860598558,orthogonal_procrustes,3648,,118,919,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,buhay,buhay,buhay,0.25788736677462903,0.7421126332253709,orthogonal_procrustes,3648,,125,636,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,araw,araw,araw,0.5222950873652498,0.47770491263475023,orthogonal_procrustes,3648,,183,693,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,tubig,tubig,tubig,0.36960844273802584,0.6303915572619742,orthogonal_procrustes,3648,,93,124,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,langit,langit,langit,0.5689802390562787,0.4310197609437213,orthogonal_procrustes,3648,,68,194,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,gabi,gabi,gabi,0.5012871800297916,0.49871281997020844,orthogonal_procrustes,3648,,57,226,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,gutom,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",6,33,excluded,Japanese_Occupation: below_min_count(6<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Japanese Occupation,Postwar & National Language Development Era,katawan,katawan,katawan,0.5023549801797591,0.4976450198202409,orthogonal_procrustes,3648,,144,175,scored,
+same,Japanese Occupation,Postwar & National Language Development Era,ilog,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",4,33,excluded,Japanese_Occupation: below_min_count(4<50); Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Japanese Occupation,Postwar & National Language Development Era,taon,,taon,,,orthogonal_procrustes,3648,Japanese_Occupation,21,140,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,tao,tao,tao,0.25276429491692376,0.7472357050830762,orthogonal_procrustes,3648,,181,477,scored,
+changed,Japanese Occupation,Postwar & National Language Development Era,babae,babae;babai,babae;babai,0.3698394202111398,0.6301605797888602,orthogonal_procrustes,3648,,83,329,scored,
+changed,Japanese Occupation,Postwar & National Language Development Era,panahon,,panahon,,,orthogonal_procrustes,3648,Japanese_Occupation,34,245,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,bayan,,bayan,,,orthogonal_procrustes,3648,Japanese_Occupation,20,420,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,kaibigan,,kaibigan,,,orthogonal_procrustes,3648,Japanese_Occupation,49,281,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,kerida,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",0,0,excluded,Japanese_Occupation: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Japanese Occupation,Postwar & National Language Development Era,bahay,bahay,bahay,0.38141015532208933,0.6185898446779107,orthogonal_procrustes,3648,,58,823,scored,
+changed,Japanese Occupation,Postwar & National Language Development Era,patong,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",0,5,excluded,Japanese_Occupation: not_in_vocab; Postwar___National_Language_Development_Era: below_min_count(5<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,papel,,papel,,,orthogonal_procrustes,3648,Japanese_Occupation,5,59,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,Japanese Occupation,Postwar & National Language Development Era,libre,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",0,0,excluded,Japanese_Occupation: not_in_vocab; Postwar___National_Language_Development_Era: not_in_vocab
+changed,Japanese Occupation,Postwar & National Language Development Era,siguro,,,,,orthogonal_procrustes,3648,"Japanese_Occupation,Postwar___National_Language_Development_Era",0,8,excluded,Japanese_Occupation: not_in_vocab; Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,anak,anak,anak,0.2770372796814947,0.7229627203185053,orthogonal_procrustes,3839,,118,750,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,buhay,buhay,buhay,0.51207016287618,0.48792983712382,orthogonal_procrustes,3839,,125,729,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,araw,araw,araw,0.356036258245768,0.643963741754232,orthogonal_procrustes,3839,,183,703,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,tubig,tubig,tubig,0.18249824165037093,0.8175017583496291,orthogonal_procrustes,3839,,93,293,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,langit,langit,langit,0.497719824557427,0.502280175442573,orthogonal_procrustes,3839,,68,229,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,gabi,gabi,gabi,0.3578848733229623,0.6421151266770377,orthogonal_procrustes,3839,,57,496,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,gutom,,gutom,,,orthogonal_procrustes,3839,Japanese_Occupation,6,78,excluded,Japanese_Occupation: below_min_count(6<50)
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,katawan,katawan,katawan,0.6408743565555761,0.3591256434444239,orthogonal_procrustes,3839,,144,436,scored,
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,ilog,,ilog,,,orthogonal_procrustes,3839,Japanese_Occupation,4,92,excluded,Japanese_Occupation: below_min_count(4<50)
+same,Japanese Occupation,Martial Law Years & Bilingual Policy Era,taon,,taon,,,orthogonal_procrustes,3839,Japanese_Occupation,21,341,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,tao,tao,tao,0.33842933790057383,0.6615706620994262,orthogonal_procrustes,3839,,181,615,scored,
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,babae,babae;babai,babae;babai,0.4433827089187513,0.5566172910812487,orthogonal_procrustes,3839,,83,513,scored,
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,panahon,,panahon,,,orthogonal_procrustes,3839,Japanese_Occupation,34,549,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,bayan,,bayan,,,orthogonal_procrustes,3839,Japanese_Occupation,20,312,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,kaibigan,,kaibigan,,,orthogonal_procrustes,3839,Japanese_Occupation,49,192,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,kerida,,,,,orthogonal_procrustes,3839,"Japanese_Occupation,Martial_Law_Years___Bilingual_Policy_Era",0,8,excluded,Japanese_Occupation: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,bahay,bahay,bahay,0.5200428367054402,0.47995716329455984,orthogonal_procrustes,3839,,58,720,scored,
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,patong,,,,,orthogonal_procrustes,3839,"Japanese_Occupation,Martial_Law_Years___Bilingual_Policy_Era",0,14,excluded,Japanese_Occupation: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,papel,,papel,,,orthogonal_procrustes,3839,Japanese_Occupation,5,105,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,libre,,,,,orthogonal_procrustes,3839,"Japanese_Occupation,Martial_Law_Years___Bilingual_Policy_Era",0,13,excluded,Japanese_Occupation: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Japanese Occupation,Martial Law Years & Bilingual Policy Era,siguro,,siguro;seguro,,,orthogonal_procrustes,3839,Japanese_Occupation,0,175,excluded,Japanese_Occupation: not_in_vocab
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,anak,anak,anak,0.4039395014381495,0.5960604985618505,orthogonal_procrustes,2680,,118,328,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.4938050875327391,0.5061949124672609,orthogonal_procrustes,2680,,125,255,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,araw,araw,araw,0.37280076901997544,0.6271992309800245,orthogonal_procrustes,2680,,183,451,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.4791796556201053,0.5208203443798947,orthogonal_procrustes,2680,,93,109,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.4275276350972517,0.5724723649027483,orthogonal_procrustes,2680,,68,95,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.47923577877532786,0.5207642212246721,orthogonal_procrustes,2680,,57,189,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,gutom,,,,,orthogonal_procrustes,2680,"Japanese_Occupation,Democratic_Restoration___Constitutional_Filipino_Era",6,36,excluded,Japanese_Occupation: below_min_count(6<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,katawan,katawan,katawan,0.5406324343381458,0.4593675656618542,orthogonal_procrustes,2680,,144,117,scored,
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,ilog,,ilog,,,orthogonal_procrustes,2680,Japanese_Occupation,4,75,excluded,Japanese_Occupation: below_min_count(4<50)
+same,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,taon,,taon,,,orthogonal_procrustes,2680,Japanese_Occupation,21,129,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,tao,tao,tao,0.4237190597928044,0.5762809402071956,orthogonal_procrustes,2680,,181,258,scored,
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,babae,babae;babai,babae,0.4375430554154472,0.5624569445845529,orthogonal_procrustes,2680,,83,129,scored,
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,panahon,,panahon,,,orthogonal_procrustes,2680,Japanese_Occupation,34,142,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,bayan,,bayan,,,orthogonal_procrustes,2680,Japanese_Occupation,20,116,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,kaibigan,,kaibigan,,,orthogonal_procrustes,2680,Japanese_Occupation,49,59,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,2680,"Japanese_Occupation,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,Japanese_Occupation: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.49482954310632143,0.5051704568936786,orthogonal_procrustes,2680,,58,319,scored,
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,2680,"Japanese_Occupation,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,Japanese_Occupation: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,papel,,,,,orthogonal_procrustes,2680,"Japanese_Occupation,Democratic_Restoration___Constitutional_Filipino_Era",5,28,excluded,Japanese_Occupation: below_min_count(5<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,2680,"Japanese_Occupation,Democratic_Restoration___Constitutional_Filipino_Era",0,19,excluded,Japanese_Occupation: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Japanese Occupation,Democratic Restoration & Constitutional Filipino Era,siguro,,siguro,,,orthogonal_procrustes,2680,Japanese_Occupation,0,245,excluded,Japanese_Occupation: not_in_vocab
+same,Japanese Occupation,Rise of Digital Communication Era,anak,anak,anak;anac,0.42925196088741785,0.5707480391125821,orthogonal_procrustes,4485,,118,5819,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,buhay,buhay,buhay,0.42640472027070525,0.5735952797292947,orthogonal_procrustes,4485,,125,4994,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,araw,araw,araw,0.46185499169824495,0.538145008301755,orthogonal_procrustes,4485,,183,6390,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,tubig,tubig,tubig,0.34288887139290186,0.6571111286070981,orthogonal_procrustes,4485,,93,2000,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,langit,langit,langit,0.562818394093957,0.43718160590604305,orthogonal_procrustes,4485,,68,687,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,gabi,gabi,gabi,0.501397002308288,0.498602997691712,orthogonal_procrustes,4485,,57,2107,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,gutom,,gutom,,,orthogonal_procrustes,4485,Japanese_Occupation,6,297,excluded,Japanese_Occupation: below_min_count(6<50)
+same,Japanese Occupation,Rise of Digital Communication Era,katawan,katawan,katawan,0.5530883654013059,0.4469116345986941,orthogonal_procrustes,4485,,144,2086,scored,
+same,Japanese Occupation,Rise of Digital Communication Era,ilog,,ilog,,,orthogonal_procrustes,4485,Japanese_Occupation,4,950,excluded,Japanese_Occupation: below_min_count(4<50)
+same,Japanese Occupation,Rise of Digital Communication Era,taon,,taon,,,orthogonal_procrustes,4485,Japanese_Occupation,21,4309,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,tao,tao,tao,0.4274071921507912,0.5725928078492089,orthogonal_procrustes,4485,,181,9692,scored,
+changed,Japanese Occupation,Rise of Digital Communication Era,babae,babae;babai,babae;babai;babaye,0.32655779454927875,0.6734422054507212,orthogonal_procrustes,4485,,83,3574,scored,
+changed,Japanese Occupation,Rise of Digital Communication Era,panahon,,panahon,,,orthogonal_procrustes,4485,Japanese_Occupation,34,3514,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,bayan,,bayan,,,orthogonal_procrustes,4485,Japanese_Occupation,20,2919,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,kaibigan,,kaibigan,,,orthogonal_procrustes,4485,Japanese_Occupation,49,1640,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,4485,"Japanese_Occupation,Rise_of_Digital_Communication_Era",0,4,excluded,Japanese_Occupation: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,bahay,bahay,bahay,0.3888334132390896,0.6111665867609104,orthogonal_procrustes,4485,,58,5085,scored,
+changed,Japanese Occupation,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,4485,"Japanese_Occupation,Rise_of_Digital_Communication_Era",0,29,excluded,Japanese_Occupation: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,papel,,papel,,,orthogonal_procrustes,4485,Japanese_Occupation,5,796,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,Japanese Occupation,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,4485,Japanese_Occupation,0,199,excluded,Japanese_Occupation: not_in_vocab
+changed,Japanese Occupation,Rise of Digital Communication Era,siguro,,siguro;seguro,,,orthogonal_procrustes,4485,Japanese_Occupation,0,1680,excluded,Japanese_Occupation: not_in_vocab
+same,Japanese Occupation,Digital-Dominant Contemporary Era,anak,anak,anak;anac,0.4769819034237807,0.5230180965762192,orthogonal_procrustes,4297,,118,1390206,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.4479808701551563,0.5520191298448437,orthogonal_procrustes,4297,,125,705462,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.5500701112773201,0.4499298887226799,orthogonal_procrustes,4297,,183,524705,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.3993204050606146,0.6006795949393854,orthogonal_procrustes,4297,,93,84096,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,langit,langit,langit,0.5514518940967217,0.4485481059032783,orthogonal_procrustes,4297,,68,44500,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.46009701131599057,0.5399029886840094,orthogonal_procrustes,4297,,57,127624,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,gutom,,gutom,,,orthogonal_procrustes,4297,Japanese_Occupation,6,36848,excluded,Japanese_Occupation: below_min_count(6<50)
+same,Japanese Occupation,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.4837142473997973,0.5162857526002027,orthogonal_procrustes,4297,,144,107154,scored,
+same,Japanese Occupation,Digital-Dominant Contemporary Era,ilog,,ilog,,,orthogonal_procrustes,4297,Japanese_Occupation,4,19557,excluded,Japanese_Occupation: below_min_count(4<50)
+same,Japanese Occupation,Digital-Dominant Contemporary Era,taon,,taon,,,orthogonal_procrustes,4297,Japanese_Occupation,21,143218,excluded,Japanese_Occupation: below_min_count(21<50)
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.28959824007964813,0.7104017599203518,orthogonal_procrustes,4297,,181,943511,scored,
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,babae,babae;babai,babae;babai;babaye,0.487206550441218,0.512793449558782,orthogonal_procrustes,4297,,83,881441,scored,
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,panahon,,panahon,,,orthogonal_procrustes,4297,Japanese_Occupation,34,180270,excluded,Japanese_Occupation: below_min_count(34<50)
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,bayan,,bayan,,,orthogonal_procrustes,4297,Japanese_Occupation,20,151780,excluded,Japanese_Occupation: below_min_count(20<50)
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,kaibigan,,kaibigan,,,orthogonal_procrustes,4297,Japanese_Occupation,49,148603,excluded,Japanese_Occupation: below_min_count(49<50)
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,4297,Japanese_Occupation,0,464,excluded,Japanese_Occupation: not_in_vocab
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.5626888934694777,0.4373111065305223,orthogonal_procrustes,4297,,58,532514,scored,
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,4297,Japanese_Occupation,0,6732,excluded,Japanese_Occupation: not_in_vocab
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,papel,,papel,,,orthogonal_procrustes,4297,Japanese_Occupation,5,25338,excluded,Japanese_Occupation: below_min_count(5<50)
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,4297,Japanese_Occupation,0,34912,excluded,Japanese_Occupation: not_in_vocab
+changed,Japanese Occupation,Digital-Dominant Contemporary Era,siguro,,siguro;seguro,,,orthogonal_procrustes,4297,Japanese_Occupation,0,272220,excluded,Japanese_Occupation: not_in_vocab
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,anak,anak,anak,0.43827991049073856,0.5617200895092614,orthogonal_procrustes,5000,,919,750,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,buhay,buhay,buhay,0.44380592402500796,0.556194075974992,orthogonal_procrustes,5000,,636,729,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,araw,araw,araw,0.5728820393717394,0.4271179606282606,orthogonal_procrustes,5000,,693,703,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,tubig,tubig,tubig,0.2822307935688554,0.7177692064311446,orthogonal_procrustes,5000,,124,293,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,langit,langit,langit,0.5106917606973347,0.4893082393026653,orthogonal_procrustes,5000,,194,229,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,gabi,gabi,gabi,0.5062520018421627,0.4937479981578373,orthogonal_procrustes,5000,,226,496,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,gutom,,gutom,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,78,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,katawan,katawan,katawan,0.593395903699565,0.40660409630043504,orthogonal_procrustes,5000,,175,436,scored,
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,ilog,,ilog,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,92,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,taon,taon,taon,0.6001848567162633,0.3998151432837367,orthogonal_procrustes,5000,,140,341,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,tao,tao,tao,0.43893887111052526,0.5610611288894747,orthogonal_procrustes,5000,,477,615,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,babae,babae;babai,babae;babai,0.39836909582592867,0.6016309041740713,orthogonal_procrustes,5000,,329,513,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,panahon,panahon,panahon,0.3311651441201068,0.6688348558798932,orthogonal_procrustes,5000,,245,549,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,bayan,bayan,bayan,0.5910884118489084,0.40891158815109163,orthogonal_procrustes,5000,,420,312,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,kaibigan,kaibigan,kaibigan,0.4408707285050459,0.5591292714949541,orthogonal_procrustes,5000,,281,192,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,kerida,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Martial_Law_Years___Bilingual_Policy_Era",0,8,excluded,Postwar___National_Language_Development_Era: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,bahay,bahay,bahay,0.4685599847593706,0.5314400152406293,orthogonal_procrustes,5000,,823,720,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,patong,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Martial_Law_Years___Bilingual_Policy_Era",5,14,excluded,Postwar___National_Language_Development_Era: below_min_count(5<50); Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,papel,papel,papel,0.5632663637896667,0.43673363621033334,orthogonal_procrustes,5000,,59,105,scored,
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,libre,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Martial_Law_Years___Bilingual_Policy_Era",0,13,excluded,Postwar___National_Language_Development_Era: not_in_vocab; Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Postwar & National Language Development Era,Martial Law Years & Bilingual Policy Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,8,175,excluded,Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,anak,anak,anak,0.4102181234027879,0.589781876597212,orthogonal_procrustes,5000,,919,328,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.46226070031619826,0.5377392996838017,orthogonal_procrustes,5000,,636,255,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,araw,araw,araw,0.36333289125020324,0.6366671087497968,orthogonal_procrustes,5000,,693,451,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.43667803992056414,0.5633219600794359,orthogonal_procrustes,5000,,124,109,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.37266499560038097,0.6273350043996191,orthogonal_procrustes,5000,,194,95,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.4561342104093211,0.5438657895906789,orthogonal_procrustes,5000,,226,189,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,gutom,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Democratic_Restoration___Constitutional_Filipino_Era",33,36,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,katawan,katawan,katawan,0.44617545670810144,0.5538245432918986,orthogonal_procrustes,5000,,175,117,scored,
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,ilog,,ilog,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,75,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,taon,taon,taon,0.5247185475177292,0.4752814524822708,orthogonal_procrustes,5000,,140,129,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,tao,tao,tao,0.38505416742824433,0.6149458325717556,orthogonal_procrustes,5000,,477,258,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,babae,babae;babai,babae,0.4177982862813712,0.5822017137186288,orthogonal_procrustes,5000,,329,129,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,panahon,panahon,panahon,0.46733519317604344,0.5326648068239566,orthogonal_procrustes,5000,,245,142,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,bayan,bayan,bayan,0.5541688972287406,0.44583110277125937,orthogonal_procrustes,5000,,420,116,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigan,kaibigan,0.33336916528145977,0.6666308347185402,orthogonal_procrustes,5000,,281,59,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Democratic_Restoration___Constitutional_Filipino_Era",0,0,excluded,Postwar___National_Language_Development_Era: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.3391773333190849,0.6608226666809152,orthogonal_procrustes,5000,,823,319,scored,
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Democratic_Restoration___Constitutional_Filipino_Era",5,0,excluded,Postwar___National_Language_Development_Era: below_min_count(5<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,papel,papel,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,59,28,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Democratic_Restoration___Constitutional_Filipino_Era",0,19,excluded,Postwar___National_Language_Development_Era: not_in_vocab; Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Postwar & National Language Development Era,Democratic Restoration & Constitutional Filipino Era,siguro,,siguro,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,8,245,excluded,Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,anak,anak,anak;anac,0.4364076957142821,0.5635923042857178,orthogonal_procrustes,5000,,919,5819,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,buhay,buhay,buhay,0.5365210503982228,0.46347894960177716,orthogonal_procrustes,5000,,636,4994,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,araw,araw,araw,0.44747924773963177,0.5525207522603682,orthogonal_procrustes,5000,,693,6390,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,tubig,tubig,tubig,0.36244085430406103,0.637559145695939,orthogonal_procrustes,5000,,124,2000,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,langit,langit,langit,0.5166146999105969,0.48338530008940306,orthogonal_procrustes,5000,,194,687,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,gabi,gabi,gabi,0.633818565803776,0.36618143419622395,orthogonal_procrustes,5000,,226,2107,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,gutom,,gutom,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,297,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,katawan,katawan,katawan,0.5001077207714887,0.4998922792285113,orthogonal_procrustes,5000,,175,2086,scored,
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,ilog,,ilog,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,950,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Rise of Digital Communication Era,taon,taon,taon,0.6079479318999149,0.3920520681000851,orthogonal_procrustes,5000,,140,4309,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,tao,tao,tao,0.4669788526900694,0.5330211473099307,orthogonal_procrustes,5000,,477,9692,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,babae,babae;babai,babae;babai;babaye,0.5433685459508246,0.4566314540491754,orthogonal_procrustes,5000,,329,3574,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,panahon,panahon,panahon,0.4174680114305141,0.582531988569486,orthogonal_procrustes,5000,,245,3514,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,bayan,bayan,bayan,0.5450430636198598,0.45495693638014023,orthogonal_procrustes,5000,,420,2919,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,kaibigan,kaibigan,kaibigan,0.40251736835542545,0.5974826316445745,orthogonal_procrustes,5000,,281,1640,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Rise_of_Digital_Communication_Era",0,4,excluded,Postwar___National_Language_Development_Era: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,bahay,bahay,bahay,0.5032945532018699,0.4967054467981301,orthogonal_procrustes,5000,,823,5085,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"Postwar___National_Language_Development_Era,Rise_of_Digital_Communication_Era",5,29,excluded,Postwar___National_Language_Development_Era: below_min_count(5<50); Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,papel,papel,papel,0.5292229950950926,0.47077700490490737,orthogonal_procrustes,5000,,59,796,scored,
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,0,199,excluded,Postwar___National_Language_Development_Era: not_in_vocab
+changed,Postwar & National Language Development Era,Rise of Digital Communication Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,8,1680,excluded,Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,anak,anak,anak;anac,0.4930842373496648,0.5069157626503352,orthogonal_procrustes,5000,,919,1390206,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.650947311005718,0.349052688994282,orthogonal_procrustes,5000,,636,705462,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.5309478870931313,0.46905211290686866,orthogonal_procrustes,5000,,693,524705,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.457330613845628,0.542669386154372,orthogonal_procrustes,5000,,124,84096,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,langit,langit,langit,0.5201912674898086,0.4798087325101914,orthogonal_procrustes,5000,,194,44500,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.6429280263521757,0.3570719736478243,orthogonal_procrustes,5000,,226,127624,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,gutom,,gutom,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,36848,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.507356206231928,0.492643793768072,orthogonal_procrustes,5000,,175,107154,scored,
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,ilog,,ilog,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,33,19557,excluded,Postwar___National_Language_Development_Era: below_min_count(33<50)
+same,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,taon,taon,taon,0.7166103872022029,0.28338961279779706,orthogonal_procrustes,5000,,140,143218,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.5846450675162433,0.41535493248375666,orthogonal_procrustes,5000,,477,943511,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,babae,babae;babai,babae;babai;babaye,0.5440877882327374,0.4559122117672626,orthogonal_procrustes,5000,,329,881441,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.4477866701177923,0.5522133298822077,orthogonal_procrustes,5000,,245,180270,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.6086443053373434,0.39135569466265663,orthogonal_procrustes,5000,,420,151780,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,kaibigan,kaibigan,kaibigan,0.5440148130462613,0.4559851869537387,orthogonal_procrustes,5000,,281,148603,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,0,464,excluded,Postwar___National_Language_Development_Era: not_in_vocab
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.5577020733296058,0.44229792667039425,orthogonal_procrustes,5000,,823,532514,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,5,6732,excluded,Postwar___National_Language_Development_Era: below_min_count(5<50)
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,papel,papel,papel,0.5794139269392781,0.42058607306072193,orthogonal_procrustes,5000,,59,25338,scored,
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,0,34912,excluded,Postwar___National_Language_Development_Era: not_in_vocab
+changed,Postwar & National Language Development Era,Digital-Dominant Contemporary Era,siguro,,siguro;seguro,,,orthogonal_procrustes,5000,Postwar___National_Language_Development_Era,8,272220,excluded,Postwar___National_Language_Development_Era: below_min_count(8<50)
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,anak,anak,anak,0.46787715425226484,0.5321228457477352,orthogonal_procrustes,5000,,750,328,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,buhay,buhay,buhay,0.4696255867089207,0.5303744132910793,orthogonal_procrustes,5000,,729,255,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,araw,araw,araw,0.5135685652498352,0.4864314347501648,orthogonal_procrustes,5000,,703,451,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,tubig,tubig,tubig,0.3622736435341404,0.6377263564658596,orthogonal_procrustes,5000,,293,109,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,langit,langit,langit,0.5711247967795617,0.42887520322043826,orthogonal_procrustes,5000,,229,95,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,gabi,gabi,gabi,0.4183079322352177,0.5816920677647823,orthogonal_procrustes,5000,,496,189,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,gutom,gutom,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,78,36,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,katawan,katawan,katawan,0.6505529617397316,0.34944703826026835,orthogonal_procrustes,5000,,436,117,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,ilog,ilog,ilog,0.45334258396904165,0.5466574160309583,orthogonal_procrustes,5000,,92,75,scored,
+same,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,taon,taon,taon,0.5526398024266825,0.44736019757331746,orthogonal_procrustes,5000,,341,129,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,tao,tao,tao,0.3653014974141284,0.6346985025858716,orthogonal_procrustes,5000,,615,258,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,babae,babae;babai,babae,0.5694797114074216,0.4305202885925784,orthogonal_procrustes,5000,,513,129,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,panahon,panahon,panahon,0.5605273275646551,0.43947267243534494,orthogonal_procrustes,5000,,549,142,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,bayan,bayan,bayan,0.5346900624248317,0.46530993757516825,orthogonal_procrustes,5000,,312,116,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,kaibigan,kaibigan,kaibigan,0.5097576145802623,0.49024238541973775,orthogonal_procrustes,5000,,192,59,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,kerida,,,,,orthogonal_procrustes,5000,"Martial_Law_Years___Bilingual_Policy_Era,Democratic_Restoration___Constitutional_Filipino_Era",8,0,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,bahay,bahay,bahay,0.4922492114295282,0.5077507885704717,orthogonal_procrustes,5000,,720,319,scored,
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,patong,,,,,orthogonal_procrustes,5000,"Martial_Law_Years___Bilingual_Policy_Era,Democratic_Restoration___Constitutional_Filipino_Era",14,0,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50); Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,papel,papel,,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,105,28,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,libre,,,,,orthogonal_procrustes,5000,"Martial_Law_Years___Bilingual_Policy_Era,Democratic_Restoration___Constitutional_Filipino_Era",13,19,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50); Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Martial Law Years & Bilingual Policy Era,Democratic Restoration & Constitutional Filipino Era,siguro,siguro;seguro,siguro,0.5325035601103782,0.46749643988962175,orthogonal_procrustes,5000,,175,245,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,anak,anak,anak;anac,0.5674395896542699,0.4325604103457301,orthogonal_procrustes,5000,,750,5819,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,buhay,buhay,buhay,0.52958946549494,0.47041053450506,orthogonal_procrustes,5000,,729,4994,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,araw,araw,araw,0.5417779853224044,0.4582220146775956,orthogonal_procrustes,5000,,703,6390,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,tubig,tubig,tubig,0.5887677128912411,0.4112322871087589,orthogonal_procrustes,5000,,293,2000,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,langit,langit,langit,0.4994857020176373,0.5005142979823627,orthogonal_procrustes,5000,,229,687,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,gabi,gabi,gabi,0.5155884836073794,0.4844115163926206,orthogonal_procrustes,5000,,496,2107,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,gutom,gutom,gutom,0.5006785939681654,0.4993214060318346,orthogonal_procrustes,5000,,78,297,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,katawan,katawan,katawan,0.5497873862124535,0.4502126137875465,orthogonal_procrustes,5000,,436,2086,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,ilog,ilog,ilog,0.6777395570918576,0.3222604429081424,orthogonal_procrustes,5000,,92,950,scored,
+same,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,taon,taon,taon,0.5813005850653936,0.4186994149346064,orthogonal_procrustes,5000,,341,4309,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,tao,tao,tao,0.37646063858443213,0.6235393614155679,orthogonal_procrustes,5000,,615,9692,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,babae,babae;babai,babae;babai;babaye,0.4848799903792776,0.5151200096207225,orthogonal_procrustes,5000,,513,3574,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,panahon,panahon,panahon,0.5420499967951143,0.45795000320488566,orthogonal_procrustes,5000,,549,3514,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,bayan,bayan,bayan,0.6193301477357925,0.38066985226420746,orthogonal_procrustes,5000,,312,2919,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,kaibigan,kaibigan,kaibigan,0.46851920632097543,0.5314807936790246,orthogonal_procrustes,5000,,192,1640,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"Martial_Law_Years___Bilingual_Policy_Era,Rise_of_Digital_Communication_Era",8,4,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50); Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,bahay,bahay,bahay,0.5492650721679032,0.4507349278320968,orthogonal_procrustes,5000,,720,5085,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"Martial_Law_Years___Bilingual_Policy_Era,Rise_of_Digital_Communication_Era",14,29,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50); Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,papel,papel,papel,0.5689546540084337,0.4310453459915663,orthogonal_procrustes,5000,,105,796,scored,
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,Martial_Law_Years___Bilingual_Policy_Era,13,199,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Martial Law Years & Bilingual Policy Era,Rise of Digital Communication Era,siguro,siguro;seguro,siguro;seguro,0.5286253305297216,0.4713746694702784,orthogonal_procrustes,5000,,175,1680,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,anak,anak,anak;anac,0.6069412154926985,0.3930587845073015,orthogonal_procrustes,5000,,750,1390206,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.5022064822761312,0.4977935177238688,orthogonal_procrustes,5000,,729,705462,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.4966094382383166,0.5033905617616834,orthogonal_procrustes,5000,,703,524705,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.5139571176729637,0.4860428823270363,orthogonal_procrustes,5000,,293,84096,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,langit,langit,langit,0.3798696553798645,0.6201303446201355,orthogonal_procrustes,5000,,229,44500,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.609685957221133,0.39031404277886705,orthogonal_procrustes,5000,,496,127624,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,gutom,gutom,gutom,0.4640552944583784,0.5359447055416215,orthogonal_procrustes,5000,,78,36848,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.5102748434322089,0.48972515656779114,orthogonal_procrustes,5000,,436,107154,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,ilog,ilog,ilog,0.4750321797546306,0.5249678202453694,orthogonal_procrustes,5000,,92,19557,scored,
+same,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,taon,taon,taon,0.6289641969790618,0.3710358030209382,orthogonal_procrustes,5000,,341,143218,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.44679640446134594,0.5532035955386541,orthogonal_procrustes,5000,,615,943511,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,babae,babae;babai,babae;babai;babaye,0.5146457625753784,0.4853542374246216,orthogonal_procrustes,5000,,513,881441,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.4378040521819989,0.5621959478180011,orthogonal_procrustes,5000,,549,180270,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.5744558087546376,0.42554419124536236,orthogonal_procrustes,5000,,312,151780,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,kaibigan,kaibigan,kaibigan,0.5535397801007054,0.44646021989929463,orthogonal_procrustes,5000,,192,148603,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Martial_Law_Years___Bilingual_Policy_Era,8,464,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(8<50)
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.5887337454097261,0.4112662545902739,orthogonal_procrustes,5000,,720,532514,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Martial_Law_Years___Bilingual_Policy_Era,14,6732,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(14<50)
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,papel,papel,papel,0.5889606922232277,0.41103930777677233,orthogonal_procrustes,5000,,105,25338,scored,
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,Martial_Law_Years___Bilingual_Policy_Era,13,34912,excluded,Martial_Law_Years___Bilingual_Policy_Era: below_min_count(13<50)
+changed,Martial Law Years & Bilingual Policy Era,Digital-Dominant Contemporary Era,siguro,siguro;seguro,siguro;seguro,0.5020089296541875,0.49799107034581247,orthogonal_procrustes,5000,,175,272220,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,anak,anak,anak;anac,0.4689510135659479,0.5310489864340521,orthogonal_procrustes,5000,,328,5819,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,buhay,buhay,buhay,0.4615336991370426,0.5384663008629573,orthogonal_procrustes,5000,,255,4994,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,araw,araw,araw,0.5341040562766209,0.46589594372337906,orthogonal_procrustes,5000,,451,6390,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,tubig,tubig,tubig,0.3863563115593166,0.6136436884406834,orthogonal_procrustes,5000,,109,2000,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,langit,langit,langit,0.3745716712024101,0.6254283287975899,orthogonal_procrustes,5000,,95,687,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,gabi,gabi,gabi,0.4822335266332731,0.5177664733667269,orthogonal_procrustes,5000,,189,2107,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,gutom,,gutom,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,36,297,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,katawan,katawan,katawan,0.5983151440618296,0.4016848559381704,orthogonal_procrustes,5000,,117,2086,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,ilog,ilog,ilog,0.5523775794175049,0.44762242058249513,orthogonal_procrustes,5000,,75,950,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,taon,taon,taon,0.527040779927439,0.47295922007256097,orthogonal_procrustes,5000,,129,4309,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,tao,tao,tao,0.35843694300079026,0.6415630569992097,orthogonal_procrustes,5000,,258,9692,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,babae,babae,babae;babai;babaye,0.441893475131043,0.558106524868957,orthogonal_procrustes,5000,,129,3574,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,panahon,panahon,panahon,0.5586665645906063,0.44133343540939374,orthogonal_procrustes,5000,,142,3514,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,bayan,bayan,bayan,0.55899580083726,0.44100419916274003,orthogonal_procrustes,5000,,116,2919,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,kaibigan,kaibigan,kaibigan,0.6170869378285843,0.38291306217141574,orthogonal_procrustes,5000,,59,1640,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,kerida,,,,,orthogonal_procrustes,5000,"Democratic_Restoration___Constitutional_Filipino_Era,Rise_of_Digital_Communication_Era",0,4,excluded,Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,bahay,bahay,bahay,0.4414516449599774,0.5585483550400225,orthogonal_procrustes,5000,,319,5085,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,patong,,,,,orthogonal_procrustes,5000,"Democratic_Restoration___Constitutional_Filipino_Era,Rise_of_Digital_Communication_Era",0,29,excluded,Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab; Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,papel,,papel,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,28,796,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,libre,,libre,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,19,199,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Rise of Digital Communication Era,siguro,siguro,siguro;seguro,0.5042474926781962,0.49575250732180376,orthogonal_procrustes,5000,,245,1680,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,anak,anak,anak;anac,0.47140266082967197,0.528597339170328,orthogonal_procrustes,5000,,328,1390206,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.4236614803468482,0.5763385196531519,orthogonal_procrustes,5000,,255,705462,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.5294189964769779,0.4705810035230221,orthogonal_procrustes,5000,,451,524705,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.5565848418296495,0.4434151581703505,orthogonal_procrustes,5000,,109,84096,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,langit,langit,langit,0.5101898096560001,0.48981019034399986,orthogonal_procrustes,5000,,95,44500,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.5403117208246816,0.4596882791753184,orthogonal_procrustes,5000,,189,127624,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,gutom,,gutom,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,36,36848,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(36<50)
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.532845066625312,0.46715493337468805,orthogonal_procrustes,5000,,117,107154,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,ilog,ilog,ilog,0.5690657299295648,0.43093427007043517,orthogonal_procrustes,5000,,75,19557,scored,
+same,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,taon,taon,taon,0.5300806350520749,0.4699193649479251,orthogonal_procrustes,5000,,129,143218,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.4623768154092489,0.5376231845907511,orthogonal_procrustes,5000,,258,943511,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,babae,babae,babae;babai;babaye,0.4834320781214952,0.5165679218785049,orthogonal_procrustes,5000,,129,881441,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.4202731648184217,0.5797268351815783,orthogonal_procrustes,5000,,142,180270,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.5731978696343598,0.4268021303656402,orthogonal_procrustes,5000,,116,151780,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,kaibigan,kaibigan,kaibigan,0.5904955753524034,0.4095044246475966,orthogonal_procrustes,5000,,59,148603,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,0,464,excluded,Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.5096585072585617,0.49034149274143835,orthogonal_procrustes,5000,,319,532514,scored,
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,0,6732,excluded,Democratic_Restoration___Constitutional_Filipino_Era: not_in_vocab
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,papel,,papel,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,28,25338,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(28<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,libre,,libre,,,orthogonal_procrustes,5000,Democratic_Restoration___Constitutional_Filipino_Era,19,34912,excluded,Democratic_Restoration___Constitutional_Filipino_Era: below_min_count(19<50)
+changed,Democratic Restoration & Constitutional Filipino Era,Digital-Dominant Contemporary Era,siguro,siguro,siguro;seguro,0.45341128006638187,0.5465887199336181,orthogonal_procrustes,5000,,245,272220,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,anak,anak;anac,anak;anac,0.7542845233404478,0.24571547665955218,orthogonal_procrustes,5000,,5819,1390206,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,buhay,buhay,buhay;buhai,0.6951694336877359,0.30483056631226413,orthogonal_procrustes,5000,,4994,705462,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,araw,araw,araw;arao,0.6055806444389551,0.3944193555610449,orthogonal_procrustes,5000,,6390,524705,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,tubig,tubig,tubig,0.7252026751851323,0.27479732481486774,orthogonal_procrustes,5000,,2000,84096,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,langit,langit,langit,0.5908754674981618,0.4091245325018382,orthogonal_procrustes,5000,,687,44500,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,gabi,gabi,gabi,0.7319958192804459,0.2680041807195541,orthogonal_procrustes,5000,,2107,127624,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,gutom,gutom,gutom,0.7124700783365389,0.28752992166346114,orthogonal_procrustes,5000,,297,36848,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,katawan,katawan,katawan,0.6828247266380983,0.31717527336190166,orthogonal_procrustes,5000,,2086,107154,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,ilog,ilog,ilog,0.655160770695709,0.344839229304291,orthogonal_procrustes,5000,,950,19557,scored,
+same,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,taon,taon,taon,0.7115918960558784,0.28840810394412164,orthogonal_procrustes,5000,,4309,143218,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,tao,tao,tao;tauo,0.6429709931728222,0.35702900682717775,orthogonal_procrustes,5000,,9692,943511,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,babae,babae;babai;babaye,babae;babai;babaye,0.7228090870607005,0.27719091293929954,orthogonal_procrustes,5000,,3574,881441,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,panahon,panahon,panahon,0.6591044924584472,0.34089550754155284,orthogonal_procrustes,5000,,3514,180270,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,bayan,bayan,bayan,0.6606570632301528,0.33934293676984717,orthogonal_procrustes,5000,,2919,151780,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,kaibigan,kaibigan,kaibigan,0.6517894701221117,0.34821052987788825,orthogonal_procrustes,5000,,1640,148603,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,kerida,,kerida;querida,,,orthogonal_procrustes,5000,Rise_of_Digital_Communication_Era,4,464,excluded,Rise_of_Digital_Communication_Era: below_min_count(4<50)
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,bahay,bahay,bahay;bahai,0.781885438568661,0.218114561431339,orthogonal_procrustes,5000,,5085,532514,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,patong,,patong,,,orthogonal_procrustes,5000,Rise_of_Digital_Communication_Era,29,6732,excluded,Rise_of_Digital_Communication_Era: below_min_count(29<50)
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,papel,papel,papel,0.675635174133282,0.324364825866718,orthogonal_procrustes,5000,,796,25338,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,libre,libre,libre,0.7628360147652222,0.23716398523477777,orthogonal_procrustes,5000,,199,34912,scored,
+changed,Rise of Digital Communication Era,Digital-Dominant Contemporary Era,siguro,siguro;seguro,siguro;seguro,0.676491091132622,0.32350890886737804,orthogonal_procrustes,5000,,1680,272220,scored,

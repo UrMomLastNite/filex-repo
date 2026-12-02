@@ -1,0 +1,535 @@
+rule,form_a,form_b,keep,group
+c → k,cung,kung,y,c → k
+c → k,aco,ako,y,c → k
+c → k,canyang,kanyang,y,c → k
+c → k,cong,kong,y,c → k
+c → k,caniyang,kaniyang,y,c → k
+c → k,canilang,kanilang,y,c → k
+c → k,anac,anak,y,c → k
+c → k,acong,akong,y,c → k
+c → k,canya,kanya,y,c → k
+c → k,cahit,kahit,y,c → k
+c → k,saca,saka,y,c → k
+c → k,camay,kamay,y,c → k
+c → k,casama,kasama,y,c → k
+c → k,cundi,kundi,y,c → k
+c → k,capatid,kapatid,y,c → k
+c → k,cang,kang,y,c → k
+c → k,baca,baka,y,c → k
+c → k,capag,kapag,y,c → k
+c → k,sapagcat,sapagkat,y,c → k
+c → k,cailangan,kailangan,y,c → k
+c → k,sapagca,sapagka,y,c → k
+c → k,caibigan,kaibigan,y,c → k
+c → k,pagcatapos,pagkatapos,y,c → k
+c → k,pagca,pagka,y,c → k
+c → k,tungcol,tungkol,y,c → k
+c → k,malacas,malakas,y,c → k
+c → k,sucat,sukat,y,c → k
+c → k,lacas,lakas,y,c → k
+c → k,cailan,kailan,y,c → k
+c → k,bundoc,bundok,y,c → k
+c → k,cayong,kayong,y,c → k
+c → k,camatayan,kamatayan,y,c → k
+c → k,caniya,kaniya,y,c → k
+c → k,catulad,katulad,y,c → k
+c → k,acala,akala,y,c → k
+c → k,caming,kaming,y,c → k
+c → k,cahoy,kahoy,y,c → k
+c → k,licod,likod,y,c → k
+c → k,cailangang,kailangang,y,c → k
+c → k,bucas,bukas,y,c → k
+c → k,calooban,kalooban,y,c → k
+c → k,cun,kun,y,c → k
+c → k,malungcot,malungkot,y,c → k
+c → k,casalanan,kasalanan,y,c → k
+c → k,catotohanan,katotohanan,y,c → k
+c → k,pagcain,pagkain,y,c → k
+c → k,culay,kulay,y,c → k
+c → k,pagcat,pagkat,y,c → k
+c → k,bucod,bukod,y,c → k
+c → k,cabilang,kabilang,y,c → k
+c → k,buhoc,buhok,y,c → k
+c → k,tacot,takot,y,c → k
+c → k,capalaran,kapalaran,y,c → k
+c → k,calagayan,kalagayan,y,c → k
+c → k,cayang,kayang,y,c → k
+c → k,capitan,kapitan,y,c → k
+c → k,nagcaroon,nagkaroon,y,c → k
+c → k,capangyarihan,kapangyarihan,y,c → k
+c → k,dacong,dakong,y,c → k
+c → k,castila,kastila,y,c → k
+c → k,tahimic,tahimik,y,c → k
+c → k,sicat,sikat,y,c → k
+c → k,pooc,pook,y,c → k
+c → k,magcaroon,magkaroon,y,c → k
+c → k,cawal,kawal,y,c → k
+c → k,ucol,ukol,y,c → k
+c → k,caunti,kaunti,y,c → k
+c → k,bangcay,bangkay,y,c → k
+c → k,suloc,sulok,y,c → k
+c → k,culang,kulang,y,c → k
+c → k,cahulugan,kahulugan,y,c → k
+c → k,campus,kampus,y,c → k
+c → k,cura,kura,y,c → k
+c → k,doctor,doktor,y,c → k
+c → k,cumain,kumain,y,c → k
+c → k,cahi,kahi,y,c → k
+c → k,caligayahan,kaligayahan,y,c → k
+c → k,cabuhayan,kabuhayan,y,c → k
+c → k,caramihan,karamihan,y,c → k
+c → k,caharap,kaharap,y,c → k
+c → k,caunting,kaunting,y,c → k
+c → k,inaacala,inaakala,y,c → k
+c → k,balicat,balikat,y,c → k
+c → k,hucom,hukom,y,c → k
+c → k,hucuman,hukuman,y,c → k
+c → k,cayamanan,kayamanan,y,c → k
+c → k,sacali,sakali,y,c → k
+c → k,carapatan,karapatan,y,c → k
+c → k,calabaw,kalabaw,y,c → k
+c → k,casamang,kasamang,y,c → k
+c → k,bacal,bakal,y,c → k
+c → k,alac,alak,y,c → k
+c → k,paglacad,paglakad,y,c → k
+c → k,director,direktor,y,c → k
+c → k,cabataan,kabataan,y,c → k
+c → k,cahirapan,kahirapan,y,c → k
+c → k,americano,amerikano,y,c → k
+c → k,lumacad,lumakad,y,c → k
+c → k,nacaraan,nakaraan,y,c → k
+c → k,natatacot,natatakot,y,c → k
+c → k,manoc,manok,y,c → k
+c → k,caugalian,kaugalian,y,c → k
+c → k,cumuha,kumuha,y,c → k
+c → k,cahapon,kahapon,y,c → k
+c → k,carunungan,karunungan,y,c → k
+c → k,papasoc,papasok,y,c → k
+c → k,pangaco,pangako,y,c → k
+c → k,casamahan,kasamahan,y,c → k
+c → k,matahimic,matahimik,y,c → k
+c → k,criminal,kriminal,y,c → k
+c → k,pagpasoc,pagpasok,y,c → k
+c → k,bacuran,bakuran,y,c → k
+c → k,capitang,kapitang,y,c → k
+c → k,bangca,bangka,y,c → k
+c → k,icatlong,ikatlong,y,c → k
+c → k,capayapaan,kapayapaan,y,c → k
+c → k,cristo,kristo,y,c → k
+c → k,nacuha,nakuha,y,c → k
+c → k,casayahan,kasayahan,y,c → k
+c → k,cabayanan,kabayanan,y,c → k
+c → k,cabayo,kabayo,y,c → k
+c → k,catapusan,katapusan,y,c → k
+c → k,macaraan,makaraan,y,c → k
+c → k,macarating,makarating,y,c → k
+c → k,catulong,katulong,y,c → k
+c → k,cusang,kusang,y,c → k
+c → k,cabanalan,kabanalan,y,c → k
+c → k,pagcamatay,pagkamatay,y,c → k
+c → k,maycapal,maykapal,y,c → k
+c → k,nagbalic,nagbalik,y,c → k
+c → k,cagandahan,kagandahan,y,c → k
+c → k,cautusan,kautusan,y,c → k
+c → k,usoc,usok,y,c → k
+c → k,calahati,kalahati,y,c → k
+c → k,cahihiyan,kahihiyan,y,c → k
+c → k,canan,kanan,y,c → k
+c → k,nacarating,nakarating,y,c → k
+c → k,america,amerika,y,c → k
+c → k,capirasong,kapirasong,y,c → k
+c → k,macapangyarihan,makapangyarihan,y,c → k
+c → k,cababayan,kababayan,y,c → k
+c → k,hamac,hamak,y,c → k
+c → k,magcapatid,magkapatid,y,c → k
+c → k,putoc,putok,y,c → k
+c → k,pangcat,pangkat,y,c → k
+c → k,bagcus,bagkus,y,c → k
+c → k,bacod,bakod,y,c → k
+c → k,castil,kastil,y,c → k
+c → k,casing,kasing,y,c → k
+c → k,alcalde,alkalde,y,c → k
+c → k,calahating,kalahating,y,c → k
+c → k,sicmura,sikmura,y,c → k
+c → k,culog,kulog,y,c → k
+c → k,acalain,akalain,y,c → k
+c → k,casulatan,kasulatan,y,c → k
+c → k,bucal,bukal,y,c → k
+c → k,canyng,kanyng,y,c → k
+c → k,tabaco,tabako,y,c → k
+c → k,tinic,tinik,y,c → k
+c → k,caramdaman,karamdaman,y,c → k
+c → k,nauucol,nauukol,y,c → k
+c → k,local,lokal,y,c → k
+c → k,cabuluhan,kabuluhan,y,c → k
+c → k,casamaan,kasamaan,y,c → k
+c → k,pilac,pilak,y,c → k
+c → k,bulacan,bulakan,y,c → k
+c → k,hucay,hukay,y,c → k
+c → k,canino,kanino,y,c → k
+c → k,nacalimutan,nakalimutan,y,c → k
+c → k,palacol,palakol,y,c → k
+c → k,cusina,kusina,y,c → k
+c → k,capighatian,kapighatian,y,c → k
+c → k,catibayan,katibayan,y,c → k
+c → k,panucala,panukala,y,c → k
+c → k,sacdal,sakdal,y,c → k
+c → k,catunayan,katunayan,y,c → k
+c → k,capangyarihang,kapangyarihang,y,c → k
+c → k,pagcatapus,pagkatapus,y,c → k
+c → k,cabaitan,kabaitan,y,c → k
+c → k,canin,kanin,y,c → k
+c → k,club,klub,y,c → k
+c → k,macapangyarihang,makapangyarihang,y,c → k
+c → k,pagdaca,pagdaka,y,c → k
+c → k,capal,kapal,y,c → k
+c → k,macuha,makuha,y,c → k
+c → k,inacal,inakal,y,c → k
+c → k,palayoc,palayok,y,c → k
+c → k,inacay,inakay,y,c → k
+c → k,pagtataca,pagtataka,y,c → k
+c → k,magbabalic,magbabalik,y,c → k
+c → k,actor,aktor,y,c → k
+c → k,capurihan,kapurihan,y,c → k
+c → k,macaalis,makaalis,y,c → k
+c → k,cristal,kristal,y,c → k
+c → k,cristiano,kristiano,y,c → k
+c → k,cadahilanan,kadahilanan,y,c → k
+c → k,catapusa,katapusa,y,c → k
+c → k,inacala,inakala,y,c → k
+c → k,calapit,kalapit,y,c → k
+c → k,maca,maka,y,c → k
+c → k,cahinaan,kahinaan,y,c → k
+c → k,cagalingan,kagalingan,y,c → k
+c → k,plastic,plastik,y,c → k
+c → k,capanganiban,kapanganiban,y,c → k
+c → k,lamoc,lamok,y,c → k
+c → k,medico,mediko,y,c → k
+c → k,caisipan,kaisipan,y,c → k
+c → k,cahabaghabag,kahabaghabag,y,c → k
+c → k,pagcaing,pagkaing,y,c → k
+c → k,cusa,kusa,y,c → k
+c → k,nagcataon,nagkataon,y,c → k
+c → k,carayom,karayom,y,c → k
+c → k,camahalan,kamahalan,y,c → k
+c → k,corona,korona,y,c → k
+c → k,ipinagcaloob,ipinagkaloob,y,c → k
+c → k,casulatang,kasulatang,y,c → k
+c → k,pintacasi,pintakasi,y,c → k
+c → k,casagutan,kasagutan,y,c → k
+c → k,carapatdapat,karapatdapat,y,c → k
+c → k,castilang,kastilang,y,c → k
+c → k,nagbabalic,nagbabalik,y,c → k
+c → k,catoto,katoto,y,c → k
+c → k,pinapasucan,pinapasukan,y,c → k
+c → k,casipagan,kasipagan,y,c → k
+c → k,catagang,katagang,y,c → k
+c → k,camalian,kamalian,y,c → k
+c → k,caralitaan,karalitaan,y,c → k
+c → k,capital,kapital,y,c → k
+c → k,capaguran,kapaguran,y,c → k
+c → k,tacsil,taksil,y,c → k
+c → k,catandaan,katandaan,y,c → k
+c → k,casiraan,kasiraan,y,c → k
+c → k,nasasacupan,nasasakupan,y,c → k
+c → k,canal,kanal,y,c → k
+c → k,macain,makain,y,c → k
+c → k,capit,kapit,y,c → k
+c → k,record,rekord,y,c → k
+c → k,control,kontrol,y,c → k
+c → k,icagagaling,ikagagaling,y,c → k
+c → k,documento,dokumento,y,c → k
+c → k,crisis,krisis,y,c → k
+c → k,tabac,tabak,y,c → k
+c → k,magcagayon,magkagayon,y,c → k
+c → k,udyoc,udyok,y,c → k
+c → k,cainitan,kainitan,y,c → k
+c → k,napahamac,napahamak,y,c → k
+c → k,nasasacop,nasasakop,y,c → k
+c → k,nacaaalam,nakaaalam,y,c → k
+c → k,pagcabuhay,pagkabuhay,y,c → k
+c → k,sector,sektor,y,c → k
+c → k,cahalili,kahalili,y,c → k
+c → k,tangcay,tangkay,y,c → k
+c → k,calaunan,kalaunan,y,c → k
+c → k,icapitong,ikapitong,y,c → k
+c → k,cati,kati,y,c → k
+c → k,casera,kasera,y,c → k
+c → k,catunaya,katunaya,y,c → k
+c → k,ipagcaloob,ipagkaloob,y,c → k
+c → k,calumbayan,kalumbayan,y,c → k
+c → k,carunungang,karunungang,y,c → k
+c → k,capantay,kapantay,y,c → k
+c → k,macamtan,makamtan,y,c → k
+c → k,bicol,bikol,y,c → k
+c → k,cahusayan,kahusayan,y,c → k
+c → k,sacunang,sakunang,y,c → k
+c → k,cahima,kahima,y,c → k
+c → k,mercado,merkado,y,c → k
+c → k,calamigan,kalamigan,y,c → k
+c → k,cadahilanang,kadahilanang,y,c → k
+c → k,curang,kurang,y,c → k
+c → k,mamagcanong,mamagkanong,y,c → k
+c → k,cahirapang,kahirapang,y,c → k
+c → k,magculang,magkulang,y,c → k
+c → k,nagcapalad,nagkapalad,y,c → k
+c → k,caasalan,kaasalan,y,c → k
+c → k,licat,likat,y,c → k
+c → k,paghucay,paghukay,y,c → k
+c → k,catedral,katedral,y,c → k
+c → k,magcamit,magkamit,y,c → k
+c → s,celo,selo,y,c → s
+c → s,central,sentral,y,c → s
+c → s,ciudad,siudad,y,c → s
+c → s,princesa,prinsesa,y,c → s
+c → s,principe,prinsipe,y,c → s
+c → s,principal,prinsipal,y,c → s
+c → s,sacerdote,saserdote,y,c → s
+c → s,municipal,munisipal,y,c → s
+c → s,centro,sentro,y,c → s
+ch → ts,china,tsina,y,ch → ts
+ch → ts,marcha,martsa,y,ch → ts
+ch → ts,derecho,deretso,y,ch → ts
+f → p,filipino,pilipino,y,f → p
+f → p,filipinas,pilipinas,y,f → p
+f → p,febrero,pebrero,y,f → p
+f → p,filipina,pilipina,y,f → p
+f → p,federal,pederal,y,f → p
+i → e,nito,neto,y,"i → e (e spelling, other words)"
+i → e,sarili,sarile,y,"i → e (e spelling, other words)"
+i → e,babai,babae,y,i → e (older i spelling)
+i → e,itong,etong,y,"i → e (e spelling, other words)"
+i → e,lalaki,lalake,y,"i → e (e spelling, other words)"
+i → e,nangyari,nangyare,y,"i → e (e spelling, other words)"
+i → e,babaing,babaeng,y,i → e (older i spelling)
+i → e,ulit,ulet,y,"i → e (e spelling, other words)"
+i → e,huli,hule,y,"i → e (e spelling, other words)"
+i → e,aling,aleng,y,"i → e (e spelling, other words)"
+i → e,pangit,panget,y,"i → e (e spelling, other words)"
+i → e,dami,dame,y,"i → e (e spelling, other words)"
+i → e,mali,male,y,"i → e (e spelling, other words)"
+i → e,lupit,lupet,y,"i → e (e spelling, other words)"
+i → e,malupit,malupet,y,"i → e (e spelling, other words)"
+i → e,putik,putek,y,"i → e (e spelling, other words)"
+i → e,grabi,grabe,y,"i → e (e spelling, other words)"
+i → e,kabisang,kabesang,y,i → e (older i spelling)
+i → e,sakin,saken,y,"i → e (e spelling, other words)"
+i → e,babayi,babaye,y,i → e (older i spelling)
+i → e,shit,shet,y,"i → e (e spelling, other words)"
+i → e,ndi,nde,y,"i → e (e spelling, other words)"
+i → e,babaying,babayeng,y,i → e (older i spelling)
+i → e,dini,dine,y,"i → e (e spelling, other words)"
+i → e,virgin,virgen,y,"i → e (e spelling, other words)"
+i → e,titi,tite,y,"i → e (e spelling, other words)"
+i → e,babaiy,babaey,y,i → e (older i spelling)
+i → e,pagkababai,pagkababae,y,i → e (older i spelling)
+i → e,kabisa,kabesa,y,i → e (older i spelling)
+i → e,kabibi,kabibe,y,"i → e (e spelling, other words)"
+ia → iya,iang,iyang,y,ia → iya
+ia → iya,diata,diyata,y,ia → iya
+ia → iya,piano,piyano,y,ia → iya
+ia → iya,kristiano,kristiyano,y,ia → iya
+ia → iya,biblia,bibliya,y,ia → iya
+ia → iya,tia,tiya,y,ia → iya
+ia → iya,diablo,diyablo,y,ia → iya
+ia → iya,kristianismo,kristiyanismo,y,ia → iya
+ia → iya,tiang,tiyang,y,ia → iya
+ie → iye,impierno,impiyerno,y,ie → iye
+io → iyo,dios,diyos,y,io → iyo
+io → iyo,niong,niyong,y,io → iyo
+io → iyo,nio,niyo,y,io → iyo
+io → iyo,kolehio,kolehiyo,y,io → iyo
+io → iyo,relihion,relihiyon,y,io → iyo
+io → iyo,tio,tiyo,y,io → iyo
+j → h,jesus,hesus,y,j → h
+j → h,jardin,hardin,y,j → h
+j → h,jerusalem,herusalem,y,j → h
+ll → ly,silla,silya,y,ll → ly
+ll → ly,brillante,brilyante,y,ll → ly
+ll → ly,estrella,estrelya,y,ll → ly
+o → u,tao,tau,y,"o → u (u spelling, other words)"
+o → u,akong,akung,y,"o → u (u spelling, other words)"
+o → u,mong,mung,y,"o → u (u spelling, other words)"
+o → u,howag,huwag,y,o → u (older o spelling)
+o → u,boong,buong,y,o → u (older o spelling)
+o → u,noon,nuon,y,"o → u (u spelling, other words)"
+o → u,gayong,gayung,y,"o → u (u spelling, other words)"
+o → u,buong,buung,y,"o → u (u spelling, other words)"
+o → u,anong,anung,y,"o → u (u spelling, other words)"
+o → u,pagkatapos,pagkatapus,y,"o → u (u spelling, other words)"
+o → u,matapos,matapus,y,"o → u (u spelling, other words)"
+o → u,ayon,ayun,y,"o → u (u spelling, other words)"
+o → u,hayop,hayup,y,"o → u (u spelling, other words)"
+o → u,anomang,anumang,y,o → u (older o spelling)
+o → u,tapos,tapus,y,"o → u (u spelling, other words)"
+o → u,nong,nung,y,"o → u (u spelling, other words)"
+o → u,pong,pung,y,"o → u (u spelling, other words)"
+o → u,apoy,apuy,y,"o → u (u spelling, other words)"
+o → u,pook,puok,y,"o → u (u spelling, other words)"
+o → u,ayos,ayus,y,"o → u (u spelling, other words)"
+o → u,doktor,duktor,y,o → u (loanwords)
+o → u,opisyal,upisyal,y,o → u (loanwords)
+o → u,sampong,sampung,y,o → u (older o spelling)
+o → u,abogado,abugado,y,o → u (loanwords)
+o → u,nako,naku,y,"o → u (u spelling, other words)"
+o → u,gago,gagu,y,"o → u (u spelling, other words)"
+o → u,non,nun,y,"o → u (u spelling, other words)"
+o → u,anoman,anuman,y,o → u (older o spelling)
+o → u,suot,suut,y,"o → u (u spelling, other words)"
+o → u,natapos,natapus,y,"o → u (u spelling, other words)"
+o → u,monang,munang,y,o → u (older o spelling)
+o → u,potang,putang,y,"o → u (u spelling, other words)"
+o → u,boo,buo,y,o → u (older o spelling)
+o → u,sinomang,sinumang,y,o → u (older o spelling)
+o → u,kombento,kumbento,y,o → u (loanwords)
+o → u,pota,puta,y,"o → u (u spelling, other words)"
+o → u,ganon,ganun,y,"o → u (u spelling, other words)"
+o → u,anopa,anupa,y,o → u (older o spelling)
+o → u,sinoman,sinuman,y,o → u (older o spelling)
+o → u,pagcatapos,pagcatapus,y,"o → u (u spelling, other words)"
+o → u,sapol,sapul,y,"o → u (u spelling, other words)"
+o → u,politika,pulitika,y,o → u (loanwords)
+o → u,moog,muog,y,o → u (older o spelling)
+o → u,panoorin,panuorin,y,"o → u (u spelling, other words)"
+o → u,antipolo,antipulo,y,"o → u (u spelling, other words)"
+o → u,opisina,upisina,y,o → u (loanwords)
+o → u,politiko,pulitiko,y,o → u (loanwords)
+o → u,bobong,bubong,y,o → u (older o spelling)
+o → u,natatapos,natatapus,y,"o → u (u spelling, other words)"
+o → u,kotsero,kutsero,y,o → u (loanwords)
+o → u,tondo,tundo,y,"o → u (u spelling, other words)"
+o → u,kompanya,kumpanya,y,o → u (loanwords)
+o → u,sombrero,sumbrero,y,o → u (loanwords)
+o → u,pamunoan,pamunuan,y,o → u (older o spelling)
+o → u,oy,uy,y,"o → u (u spelling, other words)"
+o → u,punongkahoy,punungkahoy,y,o → u (older o spelling)
+o → u,lipos,lipus,y,"o → u (u spelling, other words)"
+o → u,isinuot,isinuut,y,"o → u (u spelling, other words)"
+o → u,kondisyon,kundisyon,y,o → u (loanwords)
+o → u,poong,puong,y,o → u (older o spelling)
+o → u,pampolitika,pampulitika,y,o → u (loanwords)
+o → u,abogadong,abugadong,y,o → u (loanwords)
+o → u,koryente,kuryente,y,o → u (loanwords)
+o → u,ganong,ganung,y,"o → u (u spelling, other words)"
+o → u,poblasyon,publasyon,y,o → u (loanwords)
+o → u,hocom,hucom,y,"o → u (u spelling, other words)"
+o → u,buntonghininga,buntunghininga,y,"o → u (u spelling, other words)"
+o → u,ampota,amputa,y,"o → u (u spelling, other words)"
+o → u,cno,cnu,y,"o → u (u spelling, other words)"
+o → u,sampon,sampun,y,o → u (older o spelling)
+o → u,kompetisyon,kumpetisyon,y,o → u (loanwords)
+o → u,kasuotang,kasuutang,y,"o → u (u spelling, other words)"
+o → u,pamunoang,pamunuang,y,o → u (older o spelling)
+o → u,anopat,anupat,y,o → u (older o spelling)
+o → w,arao,araw,y,o → w
+o → w,ayao,ayaw,y,o → w
+o → w,ibabao,ibabaw,y,o → w
+o → w,sigao,sigaw,y,o → w
+o → w,ilao,ilaw,y,o → w
+o → w,mindanao,mindanaw,y,o → w
+o → w,icao,icaw,y,o → w
+o → w,malinao,malinaw,y,o → w
+o → w,sumigao,sumigaw,y,o → w
+o → w,singao,singaw,y,o → w
+o → w,halimao,halimaw,y,o → w
+o → w,langao,langaw,y,o → w
+o → w,calabao,calabaw,y,o → w
+ou → u,datapoua,datapua,y,ou → u
+ou → u,houag,huag,y,ou → u
+ou → u,catouiran,catuiran,y,ou → u
+ou → u,bouan,buan,y,ou → u
+ou → u,matouid,matuid,y,ou → u
+que → ke,queso,keso,y,que → ke
+qui → ki,baquit,bakit,y,qui → ki
+qui → ki,malaquing,malaking,y,qui → ki
+qui → ki,naquita,nakita,y,qui → ki
+qui → ki,lalaqui,lalaki,y,qui → ki
+qui → ki,quita,kita,y,qui → ki
+qui → ki,saquit,sakit,y,qui → ki
+qui → ki,maquita,makita,y,qui → ki
+qui → ki,malaqui,malaki,y,qui → ki
+qui → ki,lalaquing,lalaking,y,qui → ki
+qui → ki,buquid,bukid,y,qui → ki
+qui → ki,quinuha,kinuha,y,qui → ki
+qui → ki,daquilang,dakilang,y,qui → ki
+qui → ki,maquitang,makitang,y,qui → ki
+qui → ki,laqui,laki,y,qui → ki
+qui → ki,malalaquing,malalaking,y,qui → ki
+qui → ki,maysaquit,maysakit,y,qui → ki
+qui → ki,daquila,dakila,y,qui → ki
+qui → ki,masaquit,masakit,y,qui → ki
+qui → ki,lumaqui,lumaki,y,qui → ki
+qui → ki,mariquit,marikit,y,qui → ki
+qui → ki,malalaqui,malalaki,y,qui → ki
+qui → ki,quidlat,kidlat,y,qui → ki
+qui → ki,laquing,laking,y,qui → ki
+qui → ki,anaqui,anaki,y,qui → ki
+qui → ki,maririquit,maririkit,y,qui → ki
+qui → ki,pagquilala,pagkilala,y,qui → ki
+qui → ki,paquinabangan,pakinabangan,y,qui → ki
+qui → ki,paquinabang,pakinabang,y,qui → ki
+qui → ki,quinain,kinain,y,qui → ki
+qui → ki,quiapo,kiapo,y,qui → ki
+qui → ki,paquingan,pakingan,y,qui → ki
+qui → ki,quinasapitan,kinasapitan,y,qui → ki
+u → w,ualang,walang,y,u → w
+u → w,uala,wala,y,u → w
+u → w,dalauang,dalawang,y,u → w
+u → w,bauat,bawat,y,u → w
+u → w,asaua,asawa,y,u → w
+u → w,dalaua,dalawa,y,u → w
+u → w,liuanag,liwanag,y,u → w
+u → w,tauag,tawag,y,u → w
+u → w,pauang,pawang,y,u → w
+u → w,gumaua,gumawa,y,u → w
+u → w,tinatauag,tinatawag,y,u → w
+u → w,magagaua,magagawa,y,u → w
+u → w,baua,bawa,y,u → w
+u → w,gaua,gawa,y,u → w
+u → w,houag,howag,y,u → w
+u → w,tinauag,tinawag,y,u → w
+u → w,halimbaua,halimbawa,y,u → w
+u → w,aua,awa,y,u → w
+u → w,iniuan,iniwan,y,u → w
+u → w,maliuanag,maliwanag,y,u → w
+u → w,datapua,datapwa,y,u → w
+u → w,paggaua,paggawa,y,u → w
+u → w,auto,awto,y,u → w
+u → w,patauarin,patawarin,y,u → w
+u → w,baual,bawal,y,u → w
+u → w,maniuala,maniwala,y,u → w
+u → w,huag,hwag,y,u → w
+u → w,ualong,walong,y,u → w
+u → w,mauala,mawala,y,u → w
+u → w,gauang,gawang,y,u → w
+u → w,kagauad,kagawad,y,u → w
+u → w,pangalauang,pangalawang,y,u → w
+u → w,tauad,tawad,y,u → w
+u → w,maualan,mawalan,y,u → w
+u → w,naualang,nawalang,y,u → w
+u → w,restauran,restawran,y,u → w
+u → w,paniualaan,paniwalaan,y,u → w
+u → w,maauain,maawain,y,u → w
+u → w,magauang,magawang,y,u → w
+u → w,ualo,walo,y,u → w
+u → w,maauaing,maawaing,y,u → w
+u → w,baliuag,baliwag,y,u → w
+u → w,halimbau,halimbaw,y,u → w
+ui → wi,gagauin,gagawin,y,ui → wi
+ui → wi,gauin,gawin,y,ui → wi
+ui → wi,lalauigan,lalawigan,y,ui → wi
+ui → wi,gauing,gawing,y,ui → wi
+ui → wi,auit,awit,y,ui → wi
+ui → wi,gagauing,gagawing,y,ui → wi
+ui → wi,matuid,matwid,y,ui → wi
+v → b,novela,nobela,y,v → b
+v → b,universidad,unibersidad,y,v → b
+v → b,avenida,abenida,y,v → b
+z → s,luzon,luson,y,z → s
+z → s,arzobispo,arsobispo,y,z → s
+z → s,feliza,felisa,y,z → s
+z → s,gonzalez,gonzales,y,z → s
+z → s,plaza,plasa,y,z → s
+z → s,ganza,gansa,y,z → s
+z → s,zero,sero,y,z → s
+z → s,razon,rason,y,z → s

@@ -1,0 +1,178 @@
+word,era,sense,lines
+araw,American Colonial Era,day,27
+araw,American Colonial Era,sun,3
+araw,Commonwealth,day,14
+araw,Commonwealth,sun,1
+araw,Democratic Restoration & Constitutional Filipino Era,day,7
+araw,Democratic Restoration & Constitutional Filipino Era,sun,8
+araw,Digital-Dominant Contemporary Era,day,15
+araw,Era of Reform and Revolution,day,26
+araw,Era of Reform and Revolution,sun,3
+araw,Japanese Occupation,day,6
+araw,Japanese Occupation,sun,9
+araw,Martial Law Years & Bilingual Policy Era,day,13
+araw,Martial Law Years & Bilingual Policy Era,sun,2
+araw,Postwar & National Language Development Era,day,13
+araw,Postwar & National Language Development Era,sun,2
+araw,Rise of Digital Communication Era,day,8
+araw,Rise of Digital Communication Era,sun,7
+ate,American Colonial Era,sister,11
+ate,Commonwealth,sister,3
+ate,Digital-Dominant Contemporary Era,sister,15
+ate,Era of Reform and Revolution,sister,1
+ate,Japanese Occupation,sister,8
+ate,Martial Law Years & Bilingual Policy Era,sister,13
+ate,Postwar & National Language Development Era,sister,1
+ate,Rise of Digital Communication Era,sister,15
+bata,American Colonial Era,child,13
+bata,American Colonial Era,robe,1
+bata,Commonwealth,child,15
+bata,Democratic Restoration & Constitutional Filipino Era,child,14
+bata,Digital-Dominant Contemporary Era,child,15
+bata,Era of Reform and Revolution,child,15
+bata,Japanese Occupation,child,13
+bata,Martial Law Years & Bilingual Policy Era,child,14
+bata,Martial Law Years & Bilingual Policy Era,other,1
+bata,Postwar & National Language Development Era,child,15
+bata,Rise of Digital Communication Era,child,15
+gabi,American Colonial Era,night,15
+gabi,Commonwealth,night,15
+gabi,Democratic Restoration & Constitutional Filipino Era,night,15
+gabi,Digital-Dominant Contemporary Era,night,14
+gabi,Digital-Dominant Contemporary Era,unclear,1
+gabi,Era of Reform and Revolution,night,15
+gabi,Japanese Occupation,night,14
+gabi,Martial Law Years & Bilingual Policy Era,night,15
+gabi,Postwar & National Language Development Era,night,15
+gabi,Rise of Digital Communication Era,night,15
+hapon,American Colonial Era,afternoon,15
+hapon,Commonwealth,afternoon,14
+hapon,Democratic Restoration & Constitutional Filipino Era,afternoon,9
+hapon,Democratic Restoration & Constitutional Filipino Era,japanese,4
+hapon,Digital-Dominant Contemporary Era,afternoon,11
+hapon,Digital-Dominant Contemporary Era,japanese,4
+hapon,Era of Reform and Revolution,afternoon,15
+hapon,Japanese Occupation,afternoon,9
+hapon,Martial Law Years & Bilingual Policy Era,afternoon,5
+hapon,Martial Law Years & Bilingual Policy Era,japanese,10
+hapon,Postwar & National Language Development Era,afternoon,8
+hapon,Postwar & National Language Development Era,japanese,7
+hapon,Rise of Digital Communication Era,afternoon,7
+hapon,Rise of Digital Communication Era,japanese,7
+hapon,Rise of Digital Communication Era,unclear,1
+kaibigan,American Colonial Era,friend,29
+kaibigan,Commonwealth,friend,15
+kaibigan,Democratic Restoration & Constitutional Filipino Era,friend,15
+kaibigan,Digital-Dominant Contemporary Era,friend,15
+kaibigan,Era of Reform and Revolution,friend,29
+kaibigan,Japanese Occupation,friend,13
+kaibigan,Martial Law Years & Bilingual Policy Era,friend,15
+kaibigan,Postwar & National Language Development Era,friend,15
+kaibigan,Rise of Digital Communication Era,friend,15
+lalaki,American Colonial Era,male,29
+lalaki,Commonwealth,male,15
+lalaki,Democratic Restoration & Constitutional Filipino Era,male,14
+lalaki,Digital-Dominant Contemporary Era,male,15
+lalaki,Era of Reform and Revolution,male,28
+lalaki,Japanese Occupation,male,12
+lalaki,Martial Law Years & Bilingual Policy Era,male,14
+lalaki,Postwar & National Language Development Era,grow,1
+lalaki,Postwar & National Language Development Era,male,14
+lalaki,Rise of Digital Communication Era,male,15
+manga,American Colonial Era,plural,15
+manga,Commonwealth,plural,15
+manga,Digital-Dominant Contemporary Era,comics,2
+manga,Digital-Dominant Contemporary Era,mango,2
+manga,Digital-Dominant Contemporary Era,other,3
+manga,Digital-Dominant Contemporary Era,plural,8
+manga,Era of Reform and Revolution,plural,15
+manga,Rise of Digital Communication Era,comics,2
+manga,Rise of Digital Communication Era,other,1
+manga,Rise of Digital Communication Era,plural,2
+manga,Rise of Digital Communication Era,unclear,1
+me,American Colonial Era,english,1
+me,American Colonial Era,latin/spanish,13
+me,Commonwealth,latin/spanish,6
+me,Commonwealth,unclear,1
+me,Democratic Restoration & Constitutional Filipino Era,english,1
+me,Democratic Restoration & Constitutional Filipino Era,may,14
+me,Digital-Dominant Contemporary Era,english,14
+me,Digital-Dominant Contemporary Era,may,1
+me,Era of Reform and Revolution,latin/spanish,2
+me,Martial Law Years & Bilingual Policy Era,may,15
+me,Postwar & National Language Development Era,latin/spanish,2
+me,Postwar & National Language Development Era,may,10
+me,Rise of Digital Communication Era,english,8
+me,Rise of Digital Communication Era,latin/spanish,1
+me,Rise of Digital Communication Era,may,5
+mukha,American Colonial Era,face,28
+mukha,Commonwealth,face,15
+mukha,Democratic Restoration & Constitutional Filipino Era,face,13
+mukha,Democratic Restoration & Constitutional Filipino Era,seems,2
+mukha,Digital-Dominant Contemporary Era,face,15
+mukha,Era of Reform and Revolution,face,3
+mukha,Japanese Occupation,face,13
+mukha,Martial Law Years & Bilingual Policy Era,face,14
+mukha,Postwar & National Language Development Era,face,15
+mukha,Rise of Digital Communication Era,face,14
+mukha,Rise of Digital Communication Era,seems,1
+panahon,American Colonial Era,time,12
+panahon,American Colonial Era,weather,2
+panahon,Commonwealth,time,14
+panahon,Commonwealth,weather,1
+panahon,Democratic Restoration & Constitutional Filipino Era,time,14
+panahon,Democratic Restoration & Constitutional Filipino Era,weather,1
+panahon,Digital-Dominant Contemporary Era,time,15
+panahon,Era of Reform and Revolution,time,13
+panahon,Era of Reform and Revolution,weather,2
+panahon,Japanese Occupation,time,11
+panahon,Japanese Occupation,weather,2
+panahon,Martial Law Years & Bilingual Policy Era,time,10
+panahon,Martial Law Years & Bilingual Policy Era,weather,4
+panahon,Postwar & National Language Development Era,time,12
+panahon,Postwar & National Language Development Era,weather,2
+panahon,Rise of Digital Communication Era,time,14
+panahon,Rise of Digital Communication Era,weather,1
+tubo,American Colonial Era,growth,1
+tubo,American Colonial Era,native,6
+tubo,American Colonial Era,pipe,1
+tubo,American Colonial Era,profit,3
+tubo,American Colonial Era,sugarcane,4
+tubo,Commonwealth,native,2
+tubo,Commonwealth,profit,4
+tubo,Democratic Restoration & Constitutional Filipino Era,growth,2
+tubo,Democratic Restoration & Constitutional Filipino Era,pipe,5
+tubo,Democratic Restoration & Constitutional Filipino Era,profit,2
+tubo,Digital-Dominant Contemporary Era,pipe,6
+tubo,Digital-Dominant Contemporary Era,unclear,1
+tubo,Era of Reform and Revolution,growth,1
+tubo,Era of Reform and Revolution,native,5
+tubo,Era of Reform and Revolution,pipe,2
+tubo,Japanese Occupation,native,1
+tubo,Martial Law Years & Bilingual Policy Era,pipe,6
+tubo,Martial Law Years & Bilingual Policy Era,profit,3
+tubo,Martial Law Years & Bilingual Policy Era,sugarcane,3
+tubo,Postwar & National Language Development Era,native,2
+tubo,Postwar & National Language Development Era,profit,7
+tubo,Postwar & National Language Development Era,sugarcane,3
+tubo,Rise of Digital Communication Era,native,3
+tubo,Rise of Digital Communication Era,pipe,3
+tubo,Rise of Digital Communication Era,profit,4
+tubo,Rise of Digital Communication Era,sugarcane,4
+wika,American Colonial Era,language,1
+wika,American Colonial Era,said,14
+wika,Commonwealth,language,1
+wika,Commonwealth,said,14
+wika,Democratic Restoration & Constitutional Filipino Era,language,2
+wika,Democratic Restoration & Constitutional Filipino Era,said,11
+wika,Digital-Dominant Contemporary Era,language,8
+wika,Digital-Dominant Contemporary Era,said,5
+wika,Era of Reform and Revolution,said,1
+wika,Japanese Occupation,language,1
+wika,Japanese Occupation,said,14
+wika,Martial Law Years & Bilingual Policy Era,language,8
+wika,Martial Law Years & Bilingual Policy Era,said,7
+wika,Postwar & National Language Development Era,language,1
+wika,Postwar & National Language Development Era,said,14
+wika,Rise of Digital Communication Era,language,11
+wika,Rise of Digital Communication Era,said,4

@@ -1,0 +1,6 @@
+# Only needed for tools/export_semantic_map.py (run where the era FastText models are).
+# The other scripts in tools/ need only requirements.txt.
+-r requirements.txt
+numpy>=1.26
+gensim>=4.3
+scikit-learn>=1.4
