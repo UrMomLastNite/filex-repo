@@ -1,0 +1,24 @@
+# Raw corpora and SQLite databases (not redistributed)
+*.db
+*.db-shm
+*.db-wal
+raw_data/
+backups/
+
+# Large model binaries (host on Hugging Face / Zenodo instead of GitHub)
+lid.176.bin
+*.bin
+*.vec
+*.model
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
